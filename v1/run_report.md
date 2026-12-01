@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-01T15:03:04.0408836Z
+**Generated At:** 2026-12-01T19:02:58.1947807Z
 **Total Scrapers Run:** 41
 
 ## ✅ Successful Scrapers
@@ -11,7 +11,7 @@
 - **MinardScraper**: Found 109 events across 7 monthly files.
 - **NtGentScraper**: Found 80 events across 7 monthly files.
 - **ToneelhuisScraper**: Found 183 events across 8 monthly files.
-- **CcAntwerpenScraper**: Found 132 events across 9 monthly files.
+- **CcAntwerpenScraper**: Found 131 events across 9 monthly files.
 - **CcBruggeScraper**: Found 12 events across 2 monthly files.
 - **CCHetSpoorScraper**: Found 10 events across 3 monthly files.
 - **CcNovaWetterenScraper**: Found 33 events across 4 monthly files.
@@ -20,7 +20,7 @@
 - **CultuurKnokkeHeistScraper**: Found 34 events across 6 monthly files.
 - **DeGrotePostScraper**: Found 20 events across 2 monthly files.
 - **DeKluizeScraper**: Found 58 events across 7 monthly files.
-- **DeMeentScraper**: Found 139 events across 6 monthly files.
+- **DeMeentScraper**: Found 141 events across 6 monthly files.
 - **DeSpilScraper**: Found 9 events across 2 monthly files.
 - **DeWerfScraper**: Found 101 events across 8 monthly files.
 - **EmotiaScraper**: Found 83 events across 9 monthly files.
@@ -29,7 +29,7 @@
 - **SintLievensHoutemScraper**: Found 29 events across 5 monthly files.
 - **AbConcertsScraper**: Found 221 events across 11 monthly files.
 - **AffScraper**: Found 10 events across 4 monthly files.
-- **BotaniqueScraper**: Found 163 events across 9 monthly files.
+- **BotaniqueScraper**: Found 164 events across 9 monthly files.
 - **CactusMusicScraper**: Found 49 events across 8 monthly files.
 - **DeCasinoScraper**: Found 61 events across 11 monthly files.
 - **DemocrazyScraper**: Found 57 events across 8 monthly files.
