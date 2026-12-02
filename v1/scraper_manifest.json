@@ -1,16 +1,16 @@
 {
-  "Version": "2026.11.27.1025",
-  "GeneratedAt": "2026-12-02T07:01:37.9940601Z",
-  "StartedAt": "2026-12-02T07:00:01.3141145Z",
-  "FinishedAt": "2026-12-02T07:01:34.7768304Z",
-  "LastUploadAt": "2026-12-02T07:01:38.0039244Z",
+  "Version": "2026.12.02.1041",
+  "GeneratedAt": "2026-12-02T11:01:44.6535456Z",
+  "StartedAt": "2026-12-02T11:00:02.5602746Z",
+  "FinishedAt": "2026-12-02T11:01:42.7935855Z",
+  "LastUploadAt": "2026-12-02T11:01:44.6736698Z",
   "Venues": [
     {
       "VenueId": "FourAD",
       "VenueName": "4AD, Diksmuide",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5400506Z",
-      "FinishedAt": "2026-12-02T07:00:04.51662Z",
+      "StartedAt": "2026-12-02T11:00:03.0454364Z",
+      "FinishedAt": "2026-12-02T11:00:07.5893644Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/fourad.png",
       "Files": [
         {
@@ -79,8 +79,8 @@
       "VenueId": "AbConcerts",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.538046Z",
-      "FinishedAt": "2026-12-02T07:00:14.437319Z",
+      "StartedAt": "2026-12-02T11:00:02.9449488Z",
+      "FinishedAt": "2026-12-02T11:00:20.6558001Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/abconcerts.png",
       "Files": [
         {
@@ -88,7 +88,7 @@
           "Year": 2026,
           "FileName": "abconcerts-12-2026.json",
           "FilePath": "events/concerts/abconcerts/abconcerts-12-2026.json",
-          "Hash": "02a09e4d145b8ce1d1d085296e597b99a1c6538c10081bee43f82420eb19148b",
+          "Hash": "b0b3549eee504ecb5dd8c8de5aa8bc30a19957ee17947a4888f02f838f864f9d",
           "DescriptionsFilePath": "events/concerts/abconcerts/abconcerts-12-2026.descriptions.json",
           "DescriptionsHash": "f9d65c63a55a86851ebf351864a9b3097adecad1412e5fdc8bce973d9b34523d",
           "EventCount": 41,
@@ -168,6 +168,18 @@
           "ErrorMessage": null
         },
         {
+          "Month": 7,
+          "Year": 2027,
+          "FileName": "abconcerts-07-2027.json",
+          "FilePath": "events/concerts/abconcerts/abconcerts-07-2027.json",
+          "Hash": "638c66c2a765d1d093d3da9c4604913e328ac6eab07b48d024d1065dc7c73d95",
+          "DescriptionsFilePath": "events/concerts/abconcerts/abconcerts-07-2027.descriptions.json",
+          "DescriptionsHash": "b373cfe5cf5e37e20c43333c162ac7e8ef32715ec09eef6a0f3580d87a395d24",
+          "EventCount": 1,
+          "Status": "Unknown",
+          "ErrorMessage": null
+        },
+        {
           "Month": 9,
           "Year": 2027,
           "FileName": "abconcerts-09-2027.json",
@@ -221,8 +233,8 @@
       "VenueId": "CcAntwerpen",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.3252935Z",
-      "FinishedAt": "2026-12-02T07:00:12.1438016Z",
+      "StartedAt": "2026-12-02T11:00:02.798554Z",
+      "FinishedAt": "2026-12-02T11:00:16.6727003Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -336,11 +348,33 @@
       ]
     },
     {
+      "VenueId": "BestKeptSecret",
+      "VenueName": "Best Kept Secret",
+      "Category": "Festival",
+      "StartedAt": "2026-12-02T11:00:02.7926485Z",
+      "FinishedAt": "2026-12-02T11:00:20.2990426Z",
+      "FaviconUrl": "https://www.bestkeptsecret.nl/assets/website/components/favicon/images/favicon-96x96.4553324c.png",
+      "Files": [
+        {
+          "Month": 6,
+          "Year": 2027,
+          "FileName": "bestkeptsecret-06-2027.json",
+          "FilePath": "events/festival/bestkeptsecret/bestkeptsecret-06-2027.json",
+          "Hash": "1f658bce388679a3d73680bedada475f2b7807ca2a2ec7abcb4641778d27d18b",
+          "DescriptionsFilePath": "events/festival/bestkeptsecret/bestkeptsecret-06-2027.descriptions.json",
+          "DescriptionsHash": "4438ff1835e6f16e4b845e96f4459d0b249564fae4489c9e17e0f4c9131f34eb",
+          "EventCount": 65,
+          "Status": "Unknown",
+          "ErrorMessage": null
+        }
+      ]
+    },
+    {
       "VenueId": "Botanique",
       "VenueName": "Botanique, Brussels",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5385994Z",
-      "FinishedAt": "2026-12-02T07:00:26.975169Z",
+      "StartedAt": "2026-12-02T11:00:02.9672392Z",
+      "FinishedAt": "2026-12-02T11:01:19.556365Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/botanique.png",
       "Files": [
         {
@@ -396,10 +430,10 @@
           "Year": 2027,
           "FileName": "botanique-04-2027.json",
           "FilePath": "events/concerts/botanique/botanique-04-2027.json",
-          "Hash": "545b6075c531dcf6b1cd00763e9e87180c7af62dac6cba89014da66db7e722c5",
+          "Hash": "829dfef617e18190c55adeb9532f6b46c6c8eced382af8d6fdc7ea009eaa1d9c",
           "DescriptionsFilePath": "events/concerts/botanique/botanique-04-2027.descriptions.json",
-          "DescriptionsHash": "4c2fe3d638ecb071d6a1f5830f52549ff97c44899f5e7502bf33f0550d2444d3",
-          "EventCount": 22,
+          "DescriptionsHash": "8b171ddc723ef900996c679729d2b3bd4028989e7c43fc16b435f1dc582dfaf6",
+          "EventCount": 23,
           "Status": "Unknown",
           "ErrorMessage": null
         },
@@ -457,8 +491,8 @@
       "VenueId": "CactusMusic",
       "VenueName": "Cactus Muziekcentrum, Brugge",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5388154Z",
-      "FinishedAt": "2026-12-02T07:00:07.639789Z",
+      "StartedAt": "2026-12-02T11:00:02.9765837Z",
+      "FinishedAt": "2026-12-02T11:00:10.3611159Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/cactusmusic.png",
       "Files": [
         {
@@ -563,8 +597,8 @@
       "VenueId": "CcBrugge",
       "VenueName": "CC Brugge",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.3257097Z",
-      "FinishedAt": "2026-12-02T07:00:06.7944926Z",
+      "StartedAt": "2026-12-02T11:00:02.8077517Z",
+      "FinishedAt": "2026-12-02T11:00:10.7626415Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -597,8 +631,8 @@
       "VenueId": "SintLievensHoutem",
       "VenueName": "CC De Fabriek, Sint-Lievens-Houtem",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5378122Z",
-      "FinishedAt": "2026-12-02T07:00:09.7546645Z",
+      "StartedAt": "2026-12-02T11:00:02.9374109Z",
+      "FinishedAt": "2026-12-02T11:00:12.6230083Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/slh.png",
       "Files": [
         {
@@ -667,8 +701,8 @@
       "VenueId": "Gildhof",
       "VenueName": "CC Gildhof, Tielt",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5371802Z",
-      "FinishedAt": "2026-12-02T07:00:25.5789609Z",
+      "StartedAt": "2026-12-02T11:00:02.9185739Z",
+      "FinishedAt": "2026-12-02T11:00:31.7180173Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -761,8 +795,8 @@
       "VenueId": "CCHetSpoor",
       "VenueName": "CC Het Spoor",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.3265865Z",
-      "FinishedAt": "2026-12-02T07:00:06.5249483Z",
+      "StartedAt": "2026-12-02T11:00:02.8182599Z",
+      "FinishedAt": "2026-12-02T11:00:11.3662334Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -807,8 +841,8 @@
       "VenueId": "CcNovaWetteren",
       "VenueName": "CC Nova, Wetteren",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.3274466Z",
-      "FinishedAt": "2026-12-02T07:00:07.7876777Z",
+      "StartedAt": "2026-12-02T11:00:02.8285751Z",
+      "FinishedAt": "2026-12-02T11:00:11.6098285Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -865,8 +899,8 @@
       "VenueId": "CcZoetegem",
       "VenueName": "CC Zoetegem",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.3279858Z",
-      "FinishedAt": "2026-12-02T07:00:07.7322354Z",
+      "StartedAt": "2026-12-02T11:00:02.8374Z",
+      "FinishedAt": "2026-12-02T11:00:10.1847505Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/cczoetegem.ico",
       "Files": [
         {
@@ -947,8 +981,8 @@
       "VenueId": "Aff",
       "VenueName": "Club AFF / Absolutely Free Festival",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5383876Z",
-      "FinishedAt": "2026-12-02T07:00:09.2850077Z",
+      "StartedAt": "2026-12-02T11:00:02.9577658Z",
+      "FinishedAt": "2026-12-02T11:00:13.1185198Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/aff.png",
       "Files": [
         {
@@ -1005,8 +1039,8 @@
       "VenueId": "Cecilia",
       "VenueName": "Compagnie Cecilia, Gent",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3141145Z",
-      "FinishedAt": "2026-12-02T07:01:26.443118Z",
+      "StartedAt": "2026-12-02T11:00:02.5602746Z",
+      "FinishedAt": "2026-12-02T11:01:26.0555741Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/cecilia.png",
       "Files": [
         {
@@ -1111,8 +1145,8 @@
       "VenueId": "CultuurKnokkeHeist",
       "VenueName": "Cultuur Knokke-Heist",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.32886Z",
-      "FinishedAt": "2026-12-02T07:00:04.7826502Z",
+      "StartedAt": "2026-12-02T11:00:02.8555544Z",
+      "FinishedAt": "2026-12-02T11:00:09.3827218Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -1193,8 +1227,8 @@
       "VenueId": "DeWerf",
       "VenueName": "Cultuurhuis De Werf",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5367416Z",
-      "FinishedAt": "2026-12-02T07:00:14.397894Z",
+      "StartedAt": "2026-12-02T11:00:02.9020051Z",
+      "FinishedAt": "2026-12-02T11:00:19.0119866Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/dewerf.png",
       "Files": [
         {
@@ -1299,8 +1333,8 @@
       "VenueId": "Emotia",
       "VenueName": "Cultuurhuis EMotia, Erpe-Mere",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5369783Z",
-      "FinishedAt": "2026-12-02T07:00:10.3161649Z",
+      "StartedAt": "2026-12-02T11:00:02.9099783Z",
+      "FinishedAt": "2026-12-02T11:00:15.0558715Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/emotia.png",
       "Files": [
         {
@@ -1417,8 +1451,8 @@
       "VenueId": "CultuurhuisMerelbeke",
       "VenueName": "Cultuurhuis Merelbeke",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.3287289Z",
-      "FinishedAt": "2026-12-02T07:00:18.7386864Z",
+      "StartedAt": "2026-12-02T11:00:02.8458786Z",
+      "FinishedAt": "2026-12-02T11:00:25.8460177Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/merelbeke.png",
       "Files": [
         {
@@ -1499,8 +1533,8 @@
       "VenueId": "DeCasino",
       "VenueName": "De Casino",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5390047Z",
-      "FinishedAt": "2026-12-02T07:00:04.9094212Z",
+      "StartedAt": "2026-12-02T11:00:02.9845314Z",
+      "FinishedAt": "2026-12-02T11:00:07.5804001Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/decasino.svg",
       "Files": [
         {
@@ -1641,8 +1675,8 @@
       "VenueId": "DeGrotePost",
       "VenueName": "De Grote Post, Oostende",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5204962Z",
-      "FinishedAt": "2026-12-02T07:00:09.3587451Z",
+      "StartedAt": "2026-12-02T11:00:02.8635107Z",
+      "FinishedAt": "2026-12-02T11:00:13.2877395Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -1675,8 +1709,8 @@
       "VenueId": "DeRoma",
       "VenueName": "De Roma",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5394228Z",
-      "FinishedAt": "2026-12-02T07:00:07.7532399Z",
+      "StartedAt": "2026-12-02T11:00:03.0005435Z",
+      "FinishedAt": "2026-12-02T11:00:13.7280824Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/deroma.svg",
       "Files": [
         {
@@ -1805,8 +1839,8 @@
       "VenueId": "DeSpil",
       "VenueName": "De Spil, Roeselare",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5364061Z",
-      "FinishedAt": "2026-12-02T07:00:06.9461538Z",
+      "StartedAt": "2026-12-02T11:00:02.8928921Z",
+      "FinishedAt": "2026-12-02T11:00:10.0507972Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -1839,8 +1873,8 @@
       "VenueId": "Steenoven",
       "VenueName": "De Steenoven, Herzele",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5396428Z",
-      "FinishedAt": "2026-12-02T07:00:05.7035496Z",
+      "StartedAt": "2026-12-02T11:00:03.0119065Z",
+      "FinishedAt": "2026-12-02T11:00:08.825848Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/steenoven.png",
       "Files": [
         {
@@ -2133,8 +2167,8 @@
       "VenueId": "DeKluize",
       "VenueName": "GC De Kluize, Oosterzele",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5207564Z",
-      "FinishedAt": "2026-12-02T07:00:06.6434578Z",
+      "StartedAt": "2026-12-02T11:00:02.8736669Z",
+      "FinishedAt": "2026-12-02T11:00:09.0264785Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/dekluize.png",
       "Files": [
         {
@@ -2227,8 +2261,8 @@
       "VenueId": "DeMeent",
       "VenueName": "GC De Meent",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5210541Z",
-      "FinishedAt": "2026-12-02T07:00:04.7399488Z",
+      "StartedAt": "2026-12-02T11:00:02.881769Z",
+      "FinishedAt": "2026-12-02T11:00:08.9885112Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -2309,8 +2343,8 @@
       "VenueId": "HaConcerts",
       "VenueName": "Ha Concerts, Gent",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5402807Z",
-      "FinishedAt": "2026-12-02T07:00:04.5253078Z",
+      "StartedAt": "2026-12-02T11:00:03.0536693Z",
+      "FinishedAt": "2026-12-02T11:00:07.4929804Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/haconcerts.png",
       "Files": [
         {
@@ -2331,8 +2365,8 @@
       "VenueId": "HetDepot",
       "VenueName": "Het Depot, Leuven",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5403725Z",
-      "FinishedAt": "2026-12-02T07:00:39.2490454Z",
+      "StartedAt": "2026-12-02T11:00:03.0646933Z",
+      "FinishedAt": "2026-12-02T11:00:46.9199416Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/hetdepot.png",
       "Files": [
         {
@@ -2449,8 +2483,8 @@
       "VenueId": "Hetpaleis",
       "VenueName": "HETPALEIS, Antwerpen",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3167174Z",
-      "FinishedAt": "2026-12-02T07:00:16.9387415Z",
+      "StartedAt": "2026-12-02T11:00:02.6875906Z",
+      "FinishedAt": "2026-12-02T11:00:25.102239Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -2543,8 +2577,8 @@
       "VenueId": "Kaaitheater",
       "VenueName": "Kaaitheater, Brussel",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3193026Z",
-      "FinishedAt": "2026-12-02T07:00:29.2329405Z",
+      "StartedAt": "2026-12-02T11:00:02.7073942Z",
+      "FinishedAt": "2026-12-02T11:00:36.4937393Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -2552,7 +2586,7 @@
           "Year": 2026,
           "FileName": "kaaitheater-12-2026.json",
           "FilePath": "events/theatre/kaaitheater/kaaitheater-12-2026.json",
-          "Hash": "aafe8aa89f9d8667202d8fe25e8c3ff86b28307993405d362a002bdba6769284",
+          "Hash": "2d00af2deb47b3c71ecd6a867dd0648805dc7012b3be2592fffaa6cf1f109a11",
           "DescriptionsFilePath": "events/theatre/kaaitheater/kaaitheater-12-2026.descriptions.json",
           "DescriptionsHash": "24b60de5843697f14dc72e03b21d52bfec272002f439c91afe9fe9776c924d73",
           "EventCount": 27,
@@ -2589,8 +2623,8 @@
       "VenueId": "Kvs",
       "VenueName": "KVS, Brussel",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3213454Z",
-      "FinishedAt": "2026-12-02T07:00:26.8540482Z",
+      "StartedAt": "2026-12-02T11:00:02.7251671Z",
+      "FinishedAt": "2026-12-02T11:00:28.422677Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -2622,9 +2656,9 @@
           "Year": 2027,
           "FileName": "kvs-03-2027.json",
           "FilePath": "events/theatre/kvs/kvs-03-2027.json",
-          "Hash": "63141349734603a9b5da402c1f2064cad22584d597345546e8f4f9ea24e5bbe2",
+          "Hash": "edf2ba9e592c7a8949dc6e3578fe23462e70542a07c20f10ea9ba3ec22a5593d",
           "DescriptionsFilePath": "events/theatre/kvs/kvs-03-2027.descriptions.json",
-          "DescriptionsHash": "6ec10f52824c1384704481bc85f49abe2721a680309cc5573ae38cd61f01f1ba",
+          "DescriptionsHash": "babbc612a74f6e08cf9b135dd84151b17cd915b9ae033897d8b13cbddfd71b99",
           "EventCount": 18,
           "Status": "Unknown",
           "ErrorMessage": null
@@ -2658,10 +2692,22 @@
           "Year": 2027,
           "FileName": "kvs-02-2027.json",
           "FilePath": "events/theatre/kvs/kvs-02-2027.json",
-          "Hash": "72f6a58cad899a52a83f5ef4d91ab15307bdbfb0caf55e32f548aac21ef3e3a5",
+          "Hash": "d1737878bfb441314dc3ab1ea6a900a57c3a9ec8216c3ee82f0d91c65cabe5f3",
           "DescriptionsFilePath": "events/theatre/kvs/kvs-02-2027.descriptions.json",
-          "DescriptionsHash": "9620e88df30531b824eca17891d46e5696b449c61568e14e82e0553885c6c3df",
+          "DescriptionsHash": "a836056ce5820e788890df3114fa43587dec66d77d1747349a4b225049582431",
           "EventCount": 28,
+          "Status": "Unknown",
+          "ErrorMessage": null
+        },
+        {
+          "Month": 11,
+          "Year": 2027,
+          "FileName": "kvs-11-2027.json",
+          "FilePath": "events/theatre/kvs/kvs-11-2027.json",
+          "Hash": "882734f0dd332e9c5aa763713b05babaf43795baada234b67c1886c0bc17a6ae",
+          "DescriptionsFilePath": "events/theatre/kvs/kvs-11-2027.descriptions.json",
+          "DescriptionsHash": "be8606a9ffc9e07b761d093dcdc01ce0d4e36f9ff67e16e6e85591f90d5b39c2",
+          "EventCount": 3,
           "Status": "Unknown",
           "ErrorMessage": null
         },
@@ -2683,8 +2729,8 @@
       "VenueId": "Leietheater",
       "VenueName": "Leietheater, Deinze",
       "Category": "CultuurCentra",
-      "StartedAt": "2026-12-02T07:00:01.5375228Z",
-      "FinishedAt": "2026-12-02T07:00:09.9282962Z",
+      "StartedAt": "2026-12-02T11:00:02.927495Z",
+      "FinishedAt": "2026-12-02T11:00:15.3048147Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -2777,8 +2823,8 @@
       "VenueId": "Minard",
       "VenueName": "Minardschouwburg, Gent",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3223534Z",
-      "FinishedAt": "2026-12-02T07:00:17.8151635Z",
+      "StartedAt": "2026-12-02T11:00:02.7364225Z",
+      "FinishedAt": "2026-12-02T11:00:24.8082351Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -2798,10 +2844,10 @@
           "Year": 2027,
           "FileName": "minard-01-2027.json",
           "FilePath": "events/theatre/minard/minard-01-2027.json",
-          "Hash": "0323d0de21d8ed7702006ca4715fcff1d68bd24c3ccbdd6f7bbc26205f287379",
+          "Hash": "977d3d049b48d70bfba0b6a515ab7edf8b241ea45c8e104094057d9cca22d906",
           "DescriptionsFilePath": "events/theatre/minard/minard-01-2027.descriptions.json",
-          "DescriptionsHash": "814f0ba63c0b18f15406b31f7be55fc99060b065b38401ae71ac83c4480ff09a",
-          "EventCount": 24,
+          "DescriptionsHash": "3761178f158d26560f0f2a5e6fab692fe318b44cf990c35b5273206135215adf",
+          "EventCount": 26,
           "Status": "Unknown",
           "ErrorMessage": null
         },
@@ -2848,7 +2894,7 @@
           "FilePath": "events/theatre/minard/minard-05-2027.json",
           "Hash": "62c34116efcbb0ca04800724a075e056109a6fddfaa2dbfd2b125fc7a81884d1",
           "DescriptionsFilePath": "events/theatre/minard/minard-05-2027.descriptions.json",
-          "DescriptionsHash": "66182ae295d373fc907a98ebbc8f2863b87d0345ff80ba264a1bc71573c470fa",
+          "DescriptionsHash": "ff1c1c17ffe5e781aa78d64217d5a779cc212e16a07d007113e0c563f8e603ee",
           "EventCount": 12,
           "Status": "Unknown",
           "ErrorMessage": null
@@ -2941,8 +2987,8 @@
       "VenueId": "NtGent",
       "VenueName": "NTGent, Gent",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3233122Z",
-      "FinishedAt": "2026-12-02T07:00:12.4233144Z",
+      "StartedAt": "2026-12-02T11:00:02.7482505Z",
+      "FinishedAt": "2026-12-02T11:00:14.5887042Z",
       "FaviconUrl": null,
       "Files": [
         {
@@ -3055,8 +3101,8 @@
       "VenueId": "Toneelhuis",
       "VenueName": "Toneelhuis, Antwerpen",
       "Category": "Theatre",
-      "StartedAt": "2026-12-02T07:00:01.3241469Z",
-      "FinishedAt": "2026-12-02T07:00:39.6035047Z",
+      "StartedAt": "2026-12-02T11:00:02.7787237Z",
+      "FinishedAt": "2026-12-02T11:00:47.610335Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/toneelhuis.png",
       "Files": [
         {
@@ -3161,8 +3207,8 @@
       "VenueId": "Trix",
       "VenueName": "Trix",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5406219Z",
-      "FinishedAt": "2026-12-02T07:00:05.3723729Z",
+      "StartedAt": "2026-12-02T11:00:03.0919967Z",
+      "FinishedAt": "2026-12-02T11:00:09.7748343Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/trix.svg",
       "Files": [
         {
@@ -3267,8 +3313,8 @@
       "VenueId": "VaartKapoen",
       "VenueName": "Vaartkapoen",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5407053Z",
-      "FinishedAt": "2026-12-02T07:00:08.5019628Z",
+      "StartedAt": "2026-12-02T11:00:03.1021436Z",
+      "FinishedAt": "2026-12-02T11:00:13.6294506Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/vaartkapoen.png",
       "Files": [
         {
@@ -3349,8 +3395,8 @@
       "VenueId": "WildeWesten",
       "VenueName": "Wilde Westen, Kortrijk",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5410874Z",
-      "FinishedAt": "2026-12-02T07:01:34.7768304Z",
+      "StartedAt": "2026-12-02T11:00:03.110591Z",
+      "FinishedAt": "2026-12-02T11:01:42.7935855Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/wildewesten.png",
       "Files": [
         {
@@ -3443,8 +3489,8 @@
       "VenueId": "Wintercircus",
       "VenueName": "Wintercircus, Gent",
       "Category": "Concerts",
-      "StartedAt": "2026-12-02T07:00:01.5413066Z",
-      "FinishedAt": "2026-12-02T07:00:11.1958322Z",
+      "StartedAt": "2026-12-02T11:00:03.1285746Z",
+      "FinishedAt": "2026-12-02T11:00:19.4253057Z",
       "FaviconUrl": "_content/CultureConnect.Ui.Shared/images/icons/wintercircus.png",
       "Files": [
         {
