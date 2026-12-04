@@ -1,16 +1,16 @@
 {
-  "GeneratedAt": "2026-12-03T06:00:17.5233171Z",
-  "ValidatedAt": "2026-12-03T06:00:17.5234403Z",
+  "GeneratedAt": "2026-12-04T06:00:14.2188393Z",
+  "ValidatedAt": "2026-12-04T06:00:14.2188393Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2973,
+  "TotalEvents": 2997,
   "TotalErrors": 0,
-  "TotalWarnings": 928,
+  "TotalWarnings": 942,
   "Results": [
     {
       "ScraperId": "FourAD",
       "ScraperName": "FourADScraper",
       "VenueName": "4AD, Diksmuide",
-      "TotalEvents": 16,
+      "TotalEvents": 17,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -20,63 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 217,
+      "TotalEvents": 213,
       "ErrorCount": 0,
-      "WarningCount": 224,
+      "WarningCount": 220,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Group Atelier w/Paulo Rietjens (ASTROFISIKS)",
-          "EventDate": "2026-12-03T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/group-atelier-wpaulo-rietjens-astrofisiks/a10Qw00000ONIuUIAX",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Kaat Van Stralen + Camilo Donoso",
-          "EventDate": "2026-12-03T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/kaat-van-stralen/a10Qw00000H1KJ3IAN",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Elmiene + Jahson Paynter",
-          "EventDate": "2026-12-03T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/elmiene/a10Qw00000FKcbZIAT",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Listening Session: Divee presents 'Little Miss Lost' + Divee",
-          "EventDate": "2026-12-03T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/listening-session-divee-presents-little-miss-lost/a10Qw00000T2XqPIAV",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "SLIFT + GROS COEUR",
           "EventDate": "2026-12-04T00:00:00.0000000",
@@ -1070,9 +1018,9 @@
           ]
         },
         {
-          "EventTitle": "Isaac Roux",
+          "EventTitle": "Noa Lee",
           "EventDate": "2027-02-06T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/isaac-roux/a10Qw00000Dte8cIAB",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/noa-lee/a10Qw00000HfJzNIAV",
           "Issues": [
             {
               "Field": "DateString",
@@ -1083,9 +1031,9 @@
           ]
         },
         {
-          "EventTitle": "Noa Lee",
+          "EventTitle": "Isaac Roux",
           "EventDate": "2027-02-06T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/noa-lee/a10Qw00000HfJzNIAV",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/isaac-roux/a10Qw00000Dte8cIAB",
           "Issues": [
             {
               "Field": "DateString",
@@ -2894,13 +2842,13 @@
       "ScraperId": "CcAntwerpen",
       "ScraperName": "CcAntwerpenScraper",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
-      "TotalEvents": 130,
+      "TotalEvents": 128,
       "ErrorCount": 0,
-      "WarningCount": 131,
+      "WarningCount": 129,
       "Issues": [
         {
           "Field": "Description",
-          "Description": "More than 50% of events (130/130) have missing, short, or fallback descriptions — check body DOM selector.",
+          "Description": "More than 50% of events (128/128) have missing, short, or fallback descriptions — check body DOM selector.",
           "Severity": 1,
           "ActualValue": null
         }
@@ -3011,19 +2959,6 @@
           ]
         },
         {
-          "EventTitle": "Er Is Leven Na De Dood: Warren Zevon",
-          "EventDate": "2026-12-03T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (55 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Er Is Leven Na De Dood: Warren Zevon at ZUIDERPERSHUIS."
-            }
-          ]
-        },
-        {
           "EventTitle": "Excel (basis)",
           "EventDate": "2026-12-01T13:30:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
@@ -3085,19 +3020,6 @@
               "Description": "Description is short (32 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Memory Lane De Lux at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: MARC NECHELPUT",
-          "EventDate": "2026-12-03T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (48 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: MARC NECHELPUT at Cultuurhuis Hof De Bist."
             }
           ]
         },
@@ -4626,7 +4548,7 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 161,
+      "TotalEvents": 162,
       "ErrorCount": 0,
       "WarningCount": 6,
       "Issues": [],
@@ -5410,7 +5332,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 108,
+      "TotalEvents": 112,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -5425,19 +5347,6 @@
       "WarningCount": 10,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Jazzlab - Ola Tunji",
-          "EventDate": "2026-12-03",
-          "EventUrl": "https://www.cchetspoor.be/programmatie?cdbid=2ee85868-b0c9-43f7-8d63-e57a854fe965&amp;utm_source=&amp;utm_medium=referral&amp;utm_campaign=widgets",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03"
-            }
-          ]
-        },
         {
           "EventTitle": "Tweeklank: Sander Boury, Albumrelease",
           "EventDate": "2026-12-11",
@@ -5554,6 +5463,19 @@
               "ActualValue": "2027-02-06"
             }
           ]
+        },
+        {
+          "EventTitle": "Dag van het Woord - Poëziewandeling 4",
+          "EventDate": "2027-02-06",
+          "EventUrl": "https://www.cchetspoor.be/programmatie?cdbid=f22a359b-ea0a-43d3-82ec-ffbdc865ad23&amp;utm_source=&amp;utm_medium=referral&amp;utm_campaign=widgets",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-06'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-06"
+            }
+          ]
         }
       ]
     },
@@ -5561,7 +5483,7 @@
       "ScraperId": "CcNovaWetteren",
       "ScraperName": "CcNovaWetterenScraper",
       "VenueName": "CC Nova, Wetteren",
-      "TotalEvents": 32,
+      "TotalEvents": 31,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -5571,24 +5493,11 @@
       "ScraperId": "CcZoetegem",
       "ScraperName": "CcZoetegemScraper",
       "VenueName": "CC Zoetegem",
-      "TotalEvents": 86,
+      "TotalEvents": 84,
       "ErrorCount": 0,
-      "WarningCount": 86,
+      "WarningCount": 84,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Mohsin Abbas - Moh?! - UITVERKOCHT!",
-          "EventDate": "2026-12-03",
-          "EventUrl": "https://cczoetegem.be/programma/mohsin-abbas-moh-2.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03"
-            }
-          ]
-        },
         {
           "EventTitle": "Gili - Machtig!",
           "EventDate": "2026-12-04",
@@ -5755,19 +5664,6 @@
               "Description": "Event has no start time — only a date was scraped: '2026-12-20'.",
               "Severity": 1,
               "ActualValue": "2026-12-20"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Ciné Local openingsfilm: Coward",
-          "EventDate": "2027-01-05",
-          "EventUrl": "https://cczoetegem.be/programma/cine-local-openingsfilm-coward.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-01-05'.",
-              "Severity": 1,
-              "ActualValue": "2027-01-05"
             }
           ]
         },
@@ -6841,7 +6737,7 @@
       "ScraperId": "Cecilia",
       "ScraperName": "CeciliaScraper",
       "VenueName": "Compagnie Cecilia, Gent",
-      "TotalEvents": 89,
+      "TotalEvents": 88,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8191,7 +8087,7 @@
       "ScraperId": "Emotia",
       "ScraperName": "EmotiaScraper",
       "VenueName": "Cultuurhuis EMotia, Erpe-Mere",
-      "TotalEvents": 83,
+      "TotalEvents": 84,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8201,9 +8097,9 @@
       "ScraperId": "CultuurhuisMerelbeke",
       "ScraperName": "CultuurhuisMerelbekeScraper",
       "VenueName": "Cultuurhuis Merelbeke",
-      "TotalEvents": 65,
+      "TotalEvents": 92,
       "ErrorCount": 0,
-      "WarningCount": 72,
+      "WarningCount": 99,
       "Issues": [],
       "EventDetails": [
         {
@@ -8229,6 +8125,19 @@
               "Description": "Event has no start time — only a date was scraped: '2026-12-09'.",
               "Severity": 1,
               "ActualValue": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Start voorjaarsverkoop 2027",
+          "EventDate": "2026-12-10",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/start-voorjaarsverkoop-2027",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-10'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-10"
             }
           ]
         },
@@ -8414,9 +8323,35 @@
           ]
         },
         {
+          "EventTitle": "Coward",
+          "EventDate": "2027-01-13",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/coward",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-13'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-13"
+            }
+          ]
+        },
+        {
           "EventTitle": "Nickenik",
           "EventDate": "2027-01-14",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/nickenik",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-14'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-14"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Coward",
+          "EventDate": "2027-01-14",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/coward-0",
           "Issues": [
             {
               "Field": "DateString",
@@ -8475,6 +8410,58 @@
               "Description": "Event has no start time — only a date was scraped: '2027-01-22'.",
               "Severity": 1,
               "ActualValue": "2027-01-22"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Beeldlabo 2de en 3de kleuterklas - groep 1",
+          "EventDate": "2027-01-27",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/beeldlabo-2de-en-3de-kleuterklas-groep-1-3",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-27'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-27"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Beeldlabo 2de en 3de kleuterklas - groep 2",
+          "EventDate": "2027-01-27",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/beeldlabo-2de-en-3de-kleuterklas-groep-2-3",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-27'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-27"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Acteren voor beginners: de scène op",
+          "EventDate": "2027-01-27",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/acteren-voor-beginners-de-scene-op",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-27'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-27"
+            }
+          ]
+        },
+        {
+          "EventTitle": "The Invite",
+          "EventDate": "2027-01-27",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/invite",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-27'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-27"
             }
           ]
         },
@@ -8570,6 +8557,32 @@
           ]
         },
         {
+          "EventTitle": "Open sessie Voices United",
+          "EventDate": "2027-02-04",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/open-sessie-voices-united",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-04'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-04"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Voices United: samen zingen verbindt",
+          "EventDate": "2027-02-04",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/voices-united-samen-zingen-verbindt",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-04'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-04"
+            }
+          ]
+        },
+        {
           "EventTitle": "Nachtgasten",
           "EventDate": "2027-02-05",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/nachtgasten",
@@ -8592,6 +8605,45 @@
               "Description": "Event has no start time — only a date was scraped: '2027-02-07'.",
               "Severity": 1,
               "ActualValue": "2027-02-07"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Blue Heron",
+          "EventDate": "2027-02-10",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/blue-heron",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-10'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-10"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Improviseren met backingtracks",
+          "EventDate": "2027-02-15",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/improviseren-met-backingtracks",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-15'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-15"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Zing mee met Marie",
+          "EventDate": "2027-02-16",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/zing-mee-met-marie-1",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-16'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-16"
             }
           ]
         },
@@ -8674,6 +8726,32 @@
           ]
         },
         {
+          "EventTitle": "Voorjaarsbloemstukken",
+          "EventDate": "2027-02-22",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/voorjaarsbloemstukken",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-22'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-22"
+            }
+          ]
+        },
+        {
+          "EventTitle": "La Gradiva",
+          "EventDate": "2027-02-24",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/la-gradiva",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-24'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-24"
+            }
+          ]
+        },
+        {
           "EventTitle": "VIEREN",
           "EventDate": "2027-02-26",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/vieren",
@@ -8703,6 +8781,19 @@
           "EventTitle": "Pluche",
           "EventDate": "2027-03-01",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/pluche",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-01'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-01"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Op pad met je camera",
+          "EventDate": "2027-03-01",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/op-pad-met-je-camera-0",
           "Issues": [
             {
               "Field": "DateString",
@@ -8760,6 +8851,32 @@
               "Description": "Event has no start time — only a date was scraped: '2027-03-05'.",
               "Severity": 1,
               "ActualValue": "2027-03-05"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Waarnemingstekenen",
+          "EventDate": "2027-03-10",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/waarnemingstekenen-0",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-10'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-10"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Primetime",
+          "EventDate": "2027-03-10",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/primetime",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-10'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-10"
             }
           ]
         },
@@ -8868,6 +8985,19 @@
           ]
         },
         {
+          "EventTitle": "Queen at Sea",
+          "EventDate": "2027-03-24",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/queen-sea",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-24'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-24"
+            }
+          ]
+        },
+        {
           "EventTitle": "VAAS",
           "EventDate": "2027-03-27",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/vaas",
@@ -8890,6 +9020,84 @@
               "Description": "Event has no start time — only a date was scraped: '2027-04-04'.",
               "Severity": 1,
               "ActualValue": "2027-04-04"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Fjord",
+          "EventDate": "2027-04-07",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/fjord",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-07'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-07"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Porselein inkleuren en draaien",
+          "EventDate": "2027-04-12",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/porselein-inkleuren-en-draaien",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-12'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-12"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Kurinuki en Sgraffito, de kunst van het weghalen",
+          "EventDate": "2027-04-13",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/kurinuki-en-sgraffito-de-kunst-van-het-weghalen",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-13'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-13"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Sta- en hanglampen draaien",
+          "EventDate": "2027-04-14",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/sta-en-hanglampen-draaien",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-14'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-14"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Aquarel: verdieping",
+          "EventDate": "2027-04-14",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/aquarel-verdieping",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-14'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-14"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Servies zonder draaien",
+          "EventDate": "2027-04-15",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/servies-zonder-draaien-1",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-15'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-15"
             }
           ]
         },
@@ -8948,6 +9156,32 @@
               "Description": "Event has no start time — only a date was scraped: '2027-04-20'.",
               "Severity": 1,
               "ActualValue": "2027-04-20"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Theepotten draaien",
+          "EventDate": "2027-04-21",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/theepotten-draaien-0",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-21'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-21"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Minotaur",
+          "EventDate": "2027-04-21",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/minotaur",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-21'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-21"
             }
           ]
         },
@@ -9092,6 +9326,19 @@
               "ActualValue": "2027-05-13"
             }
           ]
+        },
+        {
+          "EventTitle": "Duoworkshop: Griekse vazen met een verhaal",
+          "EventDate": "2027-05-22",
+          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/duoworkshop-griekse-vazen-met-een-verhaal",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-22'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-22"
+            }
+          ]
         }
       ]
     },
@@ -9099,24 +9346,11 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 60,
+      "TotalEvents": 59,
       "ErrorCount": 0,
-      "WarningCount": 60,
+      "WarningCount": 59,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "EMF + Kn/ghts",
-          "EventDate": "2026-12-03T00:00:00",
-          "EventUrl": "https://decasino.be/concert/emf/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03T00:00:00"
-            }
-          ]
-        },
         {
           "EventTitle": "Club Casino",
           "EventDate": "2026-12-04T00:00:00",
@@ -9956,19 +10190,6 @@
           ]
         },
         {
-          "EventTitle": "An Evening with - Lambchop",
-          "EventDate": "2026-12-03T00:00:00.0000000",
-          "EventUrl": "https://www.despil.be/agenda/an-evening-with-y3pd",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03T00:00:00.0000000"
-            }
-          ]
-        },
-        {
           "EventTitle": "Tiramisu - theater arsenaal",
           "EventDate": "2026-12-04T00:00:00.0000000",
           "EventUrl": "https://www.despil.be/agenda/tiramisu-518d",
@@ -10043,6 +10264,19 @@
               "Description": "Event has no start time — only a date was scraped: '2026-12-09T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2026-12-09T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "DJ Loebas - Piv Huvluv",
+          "EventDate": "2026-12-11T00:00:00.0000000",
+          "EventUrl": "https://www.despil.be/agenda/dj-loebas-j4k9",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-11T00:00:00.0000000"
             }
           ]
         }
@@ -10771,6 +11005,19 @@
           ]
         },
         {
+          "EventTitle": "STEVE",
+          "EventDate": "2027-02-06T00:00:00",
+          "EventUrl": "https://www.dezwerver.be/agenda/293-steve/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-06T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-06T00:00:00"
+            }
+          ]
+        },
+        {
           "EventTitle": "KARATE BOOGALOO + Alpha Whale",
           "EventDate": "2027-02-12T00:00:00",
           "EventUrl": "https://www.dezwerver.be/agenda/283-karate-boogaloo/",
@@ -10899,19 +11146,6 @@
               "ActualValue": "2027-05-23T00:00:00"
             }
           ]
-        },
-        {
-          "EventTitle": "LEFFINGELEUREN 2027",
-          "EventDate": "2026-09-10T00:00:00",
-          "EventUrl": "https://www.dezwerver.be/event/leffingeleuren/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-09-10T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-09-10T00:00:00"
-            }
-          ]
         }
       ]
     },
@@ -10919,50 +11153,11 @@
       "ScraperId": "Democrazy",
       "ScraperName": "DemocrazyScraper",
       "VenueName": "Democrazy, Gent",
-      "TotalEvents": 57,
+      "TotalEvents": 55,
       "ErrorCount": 0,
-      "WarningCount": 57,
+      "WarningCount": 55,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "The Scratch",
-          "EventDate": "2026-12-02",
-          "EventUrl": "https://www.democrazy.be/agenda/3196-the-scratch/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-02'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "EventTitle": "BIG NEXT: Aghogho",
-          "EventDate": "2026-12-03",
-          "EventUrl": "https://www.democrazy.be/agenda/3243-big-next-aghogho/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Modestep",
-          "EventDate": "2026-12-03",
-          "EventUrl": "https://www.democrazy.be/agenda/3217-modestep/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-03'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-03"
-            }
-          ]
-        },
         {
           "EventTitle": "Dis Fig",
           "EventDate": "2026-12-04",
@@ -11354,6 +11549,19 @@
           ]
         },
         {
+          "EventTitle": "MCR-T presents IRL",
+          "EventDate": "2027-03-12",
+          "EventUrl": "https://www.democrazy.be/agenda/3283-mcr-t/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-12'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-12"
+            }
+          ]
+        },
+        {
           "EventTitle": "Orchestra Baobab",
           "EventDate": "2027-03-12",
           "EventUrl": "https://www.democrazy.be/agenda/3269-orchestra-baobab/",
@@ -11681,7 +11889,7 @@
       "ScraperId": "DeMeent",
       "ScraperName": "DeMeentScraper",
       "VenueName": "GC De Meent",
-      "TotalEvents": 141,
+      "TotalEvents": 139,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11751,7 +11959,7 @@
       "ScraperId": "Hetpaleis",
       "ScraperName": "HetpaleisScraper",
       "VenueName": "HETPALEIS, Antwerpen",
-      "TotalEvents": 84,
+      "TotalEvents": 85,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11761,7 +11969,7 @@
       "ScraperId": "Kaaitheater",
       "ScraperName": "KaaitheaterScraper",
       "VenueName": "Kaaitheater, Brussel",
-      "TotalEvents": 64,
+      "TotalEvents": 61,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11771,7 +11979,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 151,
+      "TotalEvents": 149,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11781,7 +11989,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 128,
+      "TotalEvents": 129,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11791,7 +11999,7 @@
       "ScraperId": "LokerseFeesten",
       "ScraperName": "LokerseFeestenScraper",
       "VenueName": "Lokerse Feesten",
-      "TotalEvents": 2,
+      "TotalEvents": 6,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11801,7 +12009,7 @@
       "ScraperId": "Minard",
       "ScraperName": "MinardScraper",
       "VenueName": "Minardschouwburg, Gent",
-      "TotalEvents": 110,
+      "TotalEvents": 111,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11811,7 +12019,7 @@
       "ScraperId": "N9",
       "ScraperName": "N9Scraper",
       "VenueName": "N9, Eeklo",
-      "TotalEvents": 16,
+      "TotalEvents": 19,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11821,7 +12029,7 @@
       "ScraperId": "NtGent",
       "ScraperName": "NtGentScraper",
       "VenueName": "NTGent, Gent",
-      "TotalEvents": 79,
+      "TotalEvents": 82,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11865,7 +12073,7 @@
       "ScraperId": "Trix",
       "ScraperName": "TrixScraper",
       "VenueName": "Trix",
-      "TotalEvents": 96,
+      "TotalEvents": 94,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12156,9 +12364,9 @@
       "ScraperId": "Wintercircus",
       "ScraperName": "WintercircusScraper",
       "VenueName": "Wintercircus, Gent",
-      "TotalEvents": 53,
+      "TotalEvents": 52,
       "ErrorCount": 0,
-      "WarningCount": 19,
+      "WarningCount": 17,
       "Issues": [],
       "EventDetails": [
         {
@@ -12262,19 +12470,6 @@
               "Description": "Description is short (75 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Dag van de Wetenschap: Wetenschapsfestival Gent live at Wintercircus, Gent."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Candela Capitán - The Death at the Club",
-          "EventDate": "2026-12-09T20:00:00",
-          "EventUrl": "https://tickets.ticketsgent.be/nl/buyingflow/tickets/45084/91594",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (74 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Candela Capitán - The Death at the Club live at Wintercircus - Club, Gent."
             }
           ]
         },
@@ -12392,19 +12587,6 @@
               "Description": "Description is short (45 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Frans Kalf live at Wintercircus - Club, Gent."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Codeine",
-          "EventDate": "2027-05-26T19:30:00",
-          "EventUrl": "https://tinyurl.com/CodeineTix",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (42 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Codeine live at Wintercircus - Club, Gent."
             }
           ]
         }
