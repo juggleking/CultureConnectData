@@ -1,19 +1,19 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-05T15:02:58.8190490Z
+**Generated At:** 2026-12-05T19:03:04.1607068Z
 **Total Scrapers Run:** 43
 
 ## ✅ Successful Scrapers
 - **CeciliaScraper**: Found 88 events across 8 monthly files.
-- **HetpaleisScraper**: Found 83 events across 7 monthly files.
+- **HetpaleisScraper**: Found 82 events across 7 monthly files.
 - **KaaitheaterScraper**: Found 60 events across 3 monthly files.
 - **KvsScraper**: Found 148 events across 8 monthly files.
-- **MinardScraper**: Found 112 events across 7 monthly files.
+- **MinardScraper**: Found 106 events across 7 monthly files.
 - **NtGentScraper**: Found 82 events across 7 monthly files.
 - **ToneelhuisScraper**: Found 167 events across 8 monthly files.
 - **BestKeptSecretScraper**: Found 65 events across 1 monthly files.
 - **LokerseFeestenScraper**: Found 6 events across 1 monthly files.
-- **CcAntwerpenScraper**: Found 126 events across 9 monthly files.
+- **CcAntwerpenScraper**: Found 124 events across 9 monthly files.
 - **CcBruggeScraper**: Found 12 events across 2 monthly files.
 - **CCHetSpoorScraper**: Found 10 events across 3 monthly files.
 - **CcNovaWetterenScraper**: Found 30 events across 4 monthly files.
@@ -22,9 +22,9 @@
 - **CultuurKnokkeHeistScraper**: Found 34 events across 6 monthly files.
 - **DeGrotePostScraper**: Found 20 events across 2 monthly files.
 - **DeKluizeScraper**: Found 57 events across 7 monthly files.
-- **DeMeentScraper**: Found 139 events across 6 monthly files.
-- **DeSpilScraper**: Found 8 events across 2 monthly files.
-- **DeWerfScraper**: Found 100 events across 8 monthly files.
+- **DeMeentScraper**: Found 137 events across 6 monthly files.
+- **DeSpilScraper**: Found 7 events across 2 monthly files.
+- **DeWerfScraper**: Found 99 events across 8 monthly files.
 - **EmotiaScraper**: Found 83 events across 9 monthly files.
 - **GildhofScraper**: Found 112 events across 7 monthly files.
 - **LeietheaterScraper**: Found 130 events across 7 monthly files.
