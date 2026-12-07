@@ -1,16 +1,16 @@
 {
-  "GeneratedAt": "2026-12-06T06:00:17.8275587Z",
-  "ValidatedAt": "2026-12-06T06:00:17.8275588Z",
+  "GeneratedAt": "2026-12-07T06:00:00.4720695Z",
+  "ValidatedAt": "2026-12-07T06:00:00.4721299Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2934,
+  "TotalEvents": 2912,
   "TotalErrors": 0,
-  "TotalWarnings": 927,
+  "TotalWarnings": 918,
   "Results": [
     {
       "ScraperId": "FourAD",
       "ScraperName": "FourADScraper",
       "VenueName": "4AD, Diksmuide",
-      "TotalEvents": 16,
+      "TotalEvents": 15,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -20,50 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 210,
+      "TotalEvents": 207,
       "ErrorCount": 0,
-      "WarningCount": 217,
+      "WarningCount": 214,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Brunch Listening Session: Susobrino personally presents his new album + Susobrino",
-          "EventDate": "2026-12-06T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/brunch-listening-session-susobrino-personally-presents-his-new-album/a10Qu00000ZfMZvIAN",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Resonate curated by NiXiE - DAY 2 in Pilar + NiXiE, Shorlax, DIAN, dot tape dot, Orphan Fairytale, Yeye",
-          "EventDate": "2026-12-06T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/resonate-curated-by-nixie-day-2-in-pilar/a10Qw00000SweOLIAZ",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Trixie Whitley + Bianca Steck",
-          "EventDate": "2026-12-06T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/trixie-whitley/a10Qw00000F5xEwIAJ",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Polyphia + Perturbator, RJ Pasin",
           "EventDate": "2026-12-07T00:00:00.0000000",
@@ -2803,13 +2764,13 @@
       "ScraperId": "CcAntwerpen",
       "ScraperName": "CcAntwerpenScraper",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
-      "TotalEvents": 123,
+      "TotalEvents": 119,
       "ErrorCount": 0,
-      "WarningCount": 124,
+      "WarningCount": 120,
       "Issues": [
         {
           "Field": "Description",
-          "Description": "More than 50% of events (123/123) have missing, short, or fallback descriptions — check body DOM selector.",
+          "Description": "More than 50% of events (119/119) have missing, short, or fallback descriptions — check body DOM selector.",
           "Severity": 1,
           "ActualValue": null
         }
@@ -2920,19 +2881,6 @@
           ]
         },
         {
-          "EventTitle": "Familiedag, Sinterklaasfeest",
-          "EventDate": "2026-12-06T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (44 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Familiedag, Sinterklaasfeest at Nova gebouw."
-            }
-          ]
-        },
-        {
           "EventTitle": "Leesclub • Het leugenachtige leven van volwassenen",
           "EventDate": "2026-12-10T20:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
@@ -2942,32 +2890,6 @@
               "Description": "Description is short (63 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Leesclub • Het leugenachtige leven van volwassenen at Bib Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Paniek in de Pietenfabriek",
-          "EventDate": "2026-12-06T10:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (66 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Paniek in de Pietenfabriek at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Paniek in de Pietenfabriek",
-          "EventDate": "2026-12-06T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (66 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Paniek in de Pietenfabriek at VC De Schelde Concertzaal genummerd."
             }
           ]
         },
@@ -3072,19 +2994,6 @@
               "Description": "Description is short (45 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Tussen de sterren (8 - 12 jaar) at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "WARRE BORGMANS | Rozeke",
-          "EventDate": "2026-12-06T15:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (46 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "WARRE BORGMANS | Rozeke at Ekerse Theaterzaal."
             }
           ]
         },
@@ -4444,7 +4353,7 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 158,
+      "TotalEvents": 156,
       "ErrorCount": 0,
       "WarningCount": 6,
       "Issues": [],
@@ -9268,24 +9177,11 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 55,
+      "TotalEvents": 54,
       "ErrorCount": 0,
-      "WarningCount": 55,
+      "WarningCount": 54,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Dominum + Edge of Paradise + The Night Flight Orchestra",
-          "EventDate": "2026-12-06T00:00:00",
-          "EventUrl": "https://decasino.be/concert/dominum/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00"
-            }
-          ]
-        },
         {
           "EventTitle": "Dylan LeBlanc + Barbara Forstner",
           "EventDate": "2026-12-10T00:00:00",
@@ -9300,9 +9196,9 @@
           ]
         },
         {
-          "EventTitle": "Doodseskader + Olga + Kleine Kova",
+          "EventTitle": "Club Casino",
           "EventDate": "2026-12-11T00:00:00",
-          "EventUrl": "https://decasino.be/concert/doodseskader/",
+          "EventUrl": "https://decasino.be/concert/club-casino-4/",
           "Issues": [
             {
               "Field": "DateString",
@@ -9313,9 +9209,9 @@
           ]
         },
         {
-          "EventTitle": "Club Casino",
+          "EventTitle": "Doodseskader + Olga + Kleine Kova",
           "EventDate": "2026-12-11T00:00:00",
-          "EventUrl": "https://decasino.be/concert/club-casino-4/",
+          "EventUrl": "https://decasino.be/concert/doodseskader/",
           "Issues": [
             {
               "Field": "DateString",
@@ -10031,7 +9927,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 130,
+      "TotalEvents": 129,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10041,7 +9937,7 @@
       "ScraperId": "DeSpil",
       "ScraperName": "DeSpilScraper",
       "VenueName": "De Spil, Roeselare",
-      "TotalEvents": 7,
+      "TotalEvents": 9,
       "ErrorCount": 0,
       "WarningCount": 7,
       "Issues": [],
@@ -10056,19 +9952,6 @@
               "Description": "Event has no start time — only a date was scraped: '2026-10-18T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2026-10-18T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Backstage Producties",
-          "EventDate": "2026-12-06T00:00:00.0000000",
-          "EventUrl": "https://www.despil.be/agenda/backstage-producties-m58g",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00.0000000"
             }
           ]
         },
@@ -10136,6 +10019,19 @@
               "ActualValue": "2026-12-13T00:00:00.0000000"
             }
           ]
+        },
+        {
+          "EventTitle": "Filmkus - Silent Friend",
+          "EventDate": "2026-12-15T00:00:00.0000000",
+          "EventUrl": "https://www.despil.be/agenda/filmkus-9cl7",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-15T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-15T00:00:00.0000000"
+            }
+          ]
         }
       ]
     },
@@ -10143,24 +10039,11 @@
       "ScraperId": "Steenoven",
       "ScraperName": "SteenovenScraper",
       "VenueName": "De Steenoven, Herzele",
-      "TotalEvents": 52,
+      "TotalEvents": 51,
       "ErrorCount": 0,
-      "WarningCount": 52,
+      "WarningCount": 51,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Concertband Vivace - Lichtpuntjes",
-          "EventDate": "2026-12-06T00:00:00.0000000",
-          "EventUrl": "https://steenoven.herzele.be/concerband-vivace---lichtpuntjes-te-gast?th=4047",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Han Solo | Psycho Solo, Lof Der Zotheid",
           "EventDate": "2026-12-10T00:00:00.0000000",
@@ -11697,7 +11580,7 @@
       "ScraperId": "DeKluize",
       "ScraperName": "DeKluizeScraper",
       "VenueName": "GC De Kluize, Oosterzele",
-      "TotalEvents": 57,
+      "TotalEvents": 56,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11707,7 +11590,7 @@
       "ScraperId": "DeMeent",
       "ScraperName": "DeMeentScraper",
       "VenueName": "GC De Meent",
-      "TotalEvents": 137,
+      "TotalEvents": 135,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11722,19 +11605,6 @@
       "WarningCount": 3,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Thelonious (6+)",
-          "EventDate": "2026-12-06T00:00:00.0000000",
-          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/thelonious-6-06-12-26",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-06T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-06T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Interlinie met Ola Tunji & Mother Tongue",
           "EventDate": "2026-12-09T00:00:00.0000000",
@@ -11760,6 +11630,19 @@
               "ActualValue": "2026-12-09T00:00:00.0000000"
             }
           ]
+        },
+        {
+          "EventTitle": "Bright Lights Session",
+          "EventDate": "2026-12-10T00:00:00.0000000",
+          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/bright-lights-session-10-12-26",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-10T00:00:00.0000000"
+            }
+          ]
         }
       ]
     },
@@ -11767,7 +11650,7 @@
       "ScraperId": "HetDepot",
       "ScraperName": "HetDepotScraper",
       "VenueName": "Het Depot, Leuven",
-      "TotalEvents": 98,
+      "TotalEvents": 97,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11777,7 +11660,7 @@
       "ScraperId": "Hetpaleis",
       "ScraperName": "HetpaleisScraper",
       "VenueName": "HETPALEIS, Antwerpen",
-      "TotalEvents": 82,
+      "TotalEvents": 79,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11807,7 +11690,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 129,
+      "TotalEvents": 127,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11827,7 +11710,7 @@
       "ScraperId": "Minard",
       "ScraperName": "MinardScraper",
       "VenueName": "Minardschouwburg, Gent",
-      "TotalEvents": 111,
+      "TotalEvents": 110,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12159,7 +12042,7 @@
       "ScraperId": "WildeWesten",
       "ScraperName": "WildeWestenScraper",
       "VenueName": "Wilde Westen, Kortrijk",
-      "TotalEvents": 53,
+      "TotalEvents": 52,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
