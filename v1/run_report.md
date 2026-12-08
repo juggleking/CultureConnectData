@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-08T03:02:47.3403391Z
+**Generated At:** 2026-12-08T07:02:41.7415190Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -47,6 +47,6 @@
 - **N9Scraper**: Found 0 events across 0 monthly files.
 - **RivierenhofScraper**: Found 1 events across 1 monthly files.
 - **TrixScraper**: Found 91 events across 9 monthly files.
-- **VaartKapoenScraper**: Found 19 events across 6 monthly files.
+- **VaartKapoenScraper**: Found 0 events across 0 monthly files.
 - **WildeWestenScraper**: Found 53 events across 7 monthly files.
 - **WintercircusScraper**: Found 50 events across 13 monthly files.
