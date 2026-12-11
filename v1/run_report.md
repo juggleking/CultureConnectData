@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-10T23:03:36.9369733Z
+**Generated At:** 2026-12-11T03:02:41.7340380Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -10,7 +10,7 @@
 ## ✅ Successful Scrapers
 - **CeciliaScraper**: Found 87 events across 8 monthly files.
 - **HetpaleisScraper**: Found 81 events across 7 monthly files.
-- **KaaitheaterScraper**: Found 53 events across 3 monthly files.
+- **KaaitheaterScraper**: Found 49 events across 3 monthly files.
 - **KvsScraper**: Found 150 events across 8 monthly files.
 - **NtGentScraper**: Found 81 events across 7 monthly files.
 - **ToneelhuisScraper**: Found 137 events across 9 monthly files.
@@ -36,9 +36,9 @@
 - **AffScraper**: Found 10 events across 4 monthly files.
 - **BotaniqueScraper**: Found 158 events across 9 monthly files.
 - **CactusMusicScraper**: Found 50 events across 9 monthly files.
-- **DeCasinoScraper**: Found 56 events across 11 monthly files.
+- **DeCasinoScraper**: Found 55 events across 11 monthly files.
 - **DemocrazyScraper**: Found 0 events across 0 monthly files.
-- **DeRomaScraper**: Found 96 events across 5 monthly files.
+- **DeRomaScraper**: Found 133 events across 10 monthly files.
 - **DeSteenovenScraper**: Found 50 events across 8 monthly files.
 - **DeZwerverScraper**: Found 0 events across 0 monthly files.
 - **FourAdScraper**: Found 16 events across 6 monthly files.
@@ -47,6 +47,6 @@
 - **N9Scraper**: Found 0 events across 0 monthly files.
 - **RivierenhofScraper**: Found 1 events across 1 monthly files.
 - **TrixScraper**: Found 112 events across 9 monthly files.
-- **VaartKapoenScraper**: Found 21 events across 7 monthly files.
+- **VaartKapoenScraper**: Found 20 events across 7 monthly files.
 - **WildeWestenScraper**: Found 50 events across 7 monthly files.
 - **WintercircusScraper**: Found 50 events across 13 monthly files.

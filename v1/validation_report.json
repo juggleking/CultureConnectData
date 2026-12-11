@@ -1,16 +1,16 @@
 {
-  "GeneratedAt": "2026-12-10T06:00:00.7798768Z",
-  "ValidatedAt": "2026-12-10T06:00:00.7798769Z",
+  "GeneratedAt": "2026-12-11T06:00:00.7595608Z",
+  "ValidatedAt": "2026-12-11T06:00:00.7595609Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2959,
+  "TotalEvents": 2932,
   "TotalErrors": 0,
-  "TotalWarnings": 952,
+  "TotalWarnings": 937,
   "Results": [
     {
       "ScraperId": "FourAD",
       "ScraperName": "FourADScraper",
       "VenueName": "4AD, Diksmuide",
-      "TotalEvents": 15,
+      "TotalEvents": 16,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -20,50 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 209,
+      "TotalEvents": 208,
       "ErrorCount": 0,
-      "WarningCount": 216,
+      "WarningCount": 214,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "The Black Wizards (PT) + Tranen (BE) + TRANEN",
-          "EventDate": "2026-12-10T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/the-black-wizards-pt-tranen-be/a10Qu00000ZsA4fIAF",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Channel Zero",
-          "EventDate": "2026-12-10T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/channel-zero/a10Qw000003bNiLIAU",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "BRUX",
-          "EventDate": "2026-12-10T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/brux/a10Qw00000M9xFVIAZ",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Channel Zero",
           "EventDate": "2026-12-11T00:00:00.0000000",
@@ -376,9 +337,9 @@
           ]
         },
         {
-          "EventTitle": "Joe Yorke + Mad Codiouf",
+          "EventTitle": "Suzane",
           "EventDate": "2027-01-14T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/joe-yorke/a10Qw00000PRtYHIA1",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/suzane/a10Qw00000G0L1hIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -389,9 +350,9 @@
           ]
         },
         {
-          "EventTitle": "Suzane",
+          "EventTitle": "Joe Yorke + Mad Codiouf",
           "EventDate": "2027-01-14T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/suzane/a10Qw00000G0L1hIAF",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/joe-yorke/a10Qw00000PRtYHIA1",
           "Issues": [
             {
               "Field": "DateString",
@@ -1135,9 +1096,9 @@
           ]
         },
         {
-          "EventTitle": "Alice Mae",
+          "EventTitle": "Compro Oro feat. Bouton Kalanda",
           "EventDate": "2027-02-18T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/alice-mae/a10Qw00000FRfw6IAD",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/compro-oro-feat-bouton-kalanda/a10Qw00000K3JyhIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -1148,9 +1109,9 @@
           ]
         },
         {
-          "EventTitle": "Compro Oro feat. Bouton Kalanda",
+          "EventTitle": "Alice Mae",
           "EventDate": "2027-02-18T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/compro-oro-feat-bouton-kalanda/a10Qw00000K3JyhIAF",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/alice-mae/a10Qw00000FRfw6IAD",
           "Issues": [
             {
               "Field": "DateString",
@@ -1375,7 +1336,7 @@
           ]
         },
         {
-          "EventTitle": "Saxon",
+          "EventTitle": "Saxon + Blaze Bayley",
           "EventDate": "2027-03-01T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/saxon/a10Qw00000HaO0PIAV",
           "Issues": [
@@ -1444,12 +1405,6 @@
           "EventDate": "2027-03-04T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/green-crow-collective/a10Qw00000Fr8q1IAB",
           "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (62 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Second album release from the country’s craziest Eurodada band"
-            },
             {
               "Field": "DateString",
               "Description": "Event has no start time — only a date was scraped: '2027-03-04T00:00:00.0000000'.",
@@ -2369,6 +2324,19 @@
           ]
         },
         {
+          "EventTitle": "Vitalic",
+          "EventDate": "2027-05-09T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/vitalic/a10Qw00000HxOVyIAN",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-09T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-09T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Gelukkig Zijn Sessie @ Nekkersdal",
           "EventDate": "2027-05-14T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/gelukkig-zijn-sessie-nekkersdal/a10Qw00000Py0pzIAB",
@@ -2720,6 +2688,19 @@
           ]
         },
         {
+          "EventTitle": "Iseo & Dodosound",
+          "EventDate": "2027-11-04T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/iseo-dodosound/a10Qw00000Rl2wVIAR",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-11-04T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-11-04T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Pleymo",
           "EventDate": "2027-11-13T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/pleymo/a10Qw00000J9QpxIAF",
@@ -2790,13 +2771,13 @@
       "ScraperId": "CcAntwerpen",
       "ScraperName": "CcAntwerpenScraper",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
-      "TotalEvents": 146,
+      "TotalEvents": 141,
       "ErrorCount": 0,
-      "WarningCount": 147,
+      "WarningCount": 142,
       "Issues": [
         {
           "Field": "Description",
-          "Description": "More than 50% of events (146/146) have missing, short, or fallback descriptions — check body DOM selector.",
+          "Description": "More than 50% of events (141/141) have missing, short, or fallback descriptions — check body DOM selector.",
           "Severity": 1,
           "ActualValue": null
         }
@@ -2812,19 +2793,6 @@
               "Description": "Description is short (21 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "(H)oops at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Aan tafel met Toni Coppers",
-          "EventDate": "2026-12-10T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (50 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Aan tafel met Toni Coppers at Bibliotheek Hoboken."
             }
           ]
         },
@@ -2877,45 +2845,6 @@
               "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "CROQUE MUSIQUE / FEW BITS at FOYER STADSMAGAZIJN."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cultuurcafé met Anke Jochems en Michael Vergauwen",
-          "EventDate": "2026-12-10T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (69 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cultuurcafé met Anke Jochems en Michael Vergauwen at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Leesclub • Het leugenachtige leven van volwassenen",
-          "EventDate": "2026-12-10T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (63 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Leesclub • Het leugenachtige leven van volwassenen at Bib Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Prijsbeest",
-          "EventDate": "2026-12-10T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (31 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Prijsbeest at Het Oude Badhuis."
             }
           ]
         },
@@ -3488,19 +3417,6 @@
               "Description": "Description is short (46 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Beurtenkaart Dance Fitness at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Bewegen in het ochtendgloren",
-          "EventDate": "2026-09-10T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Bewegen in het ochtendgloren at Concertzaal Vc De Schelde - Ongenummerd."
             }
           ]
         },
@@ -5492,22 +5408,9 @@
       "VenueName": "CC De Fabriek, Sint-Lievens-Houtem",
       "TotalEvents": 29,
       "ErrorCount": 0,
-      "WarningCount": 3,
+      "WarningCount": 2,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Sentimental Value",
-          "EventDate": "2026-12-10T20:00:00.0000000",
-          "EventUrl": "https://www.sint-lievens-houtem.be/activiteiten/sentimental-value-noors-tragikomisch-familiedrama",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (41 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Sentimental Value at Sint-Lievens-Houtem."
-            }
-          ]
-        },
         {
           "EventTitle": "The Brutalist",
           "EventDate": "2027-01-28T20:00:00.0000000",
@@ -5540,7 +5443,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 109,
+      "TotalEvents": 107,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -5701,24 +5604,11 @@
       "ScraperId": "CcZoetegem",
       "ScraperName": "CcZoetegemScraper",
       "VenueName": "CC Zoetegem",
-      "TotalEvents": 89,
+      "TotalEvents": 88,
       "ErrorCount": 0,
-      "WarningCount": 89,
+      "WarningCount": 88,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Pieter Verelst - Altijd Aan - LAATSTE KAARTEN!",
-          "EventDate": "2026-12-10",
-          "EventUrl": "https://cczoetegem.be/programma/pieter-verelst-altijd-aan.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10"
-            }
-          ]
-        },
         {
           "EventTitle": "Someone Like Her - A tribute to Adele",
           "EventDate": "2026-12-11",
@@ -7032,7 +6922,7 @@
       "VenueName": "Cultuurhuis De Werf",
       "TotalEvents": 98,
       "ErrorCount": 0,
-      "WarningCount": 99,
+      "WarningCount": 98,
       "Issues": [],
       "EventDetails": [
         {
@@ -7452,6 +7342,19 @@
           ]
         },
         {
+          "EventTitle": "Voil jeanet voor beginners",
+          "EventDate": "2027-01-30",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/voil-jeanet-voor-beginners/7935/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-30'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-30"
+            }
+          ]
+        },
+        {
           "EventTitle": "Ward Dhoore",
           "EventDate": "2027-01-30",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/ward-dhoore/9893/",
@@ -7474,25 +7377,6 @@
               "Description": "Event has no start time — only a date was scraped: '2027-01-31'.",
               "Severity": 1,
               "ActualValue": "2027-01-31"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Voil jeanet voor beginners",
-          "EventDate": "2025-12-01",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/voil-jeanet-voor-beginners/7935/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Date is more than 1 year in the past: 2025-12-01.",
-              "Severity": 1,
-              "ActualValue": "2025-12-01"
-            },
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2025-12-01'.",
-              "Severity": 1,
-              "ActualValue": "2025-12-01"
             }
           ]
         },
@@ -8331,37 +8215,11 @@
       "ScraperId": "CultuurhuisMerelbeke",
       "ScraperName": "CultuurhuisMerelbekeScraper",
       "VenueName": "Cultuurhuis Merelbeke",
-      "TotalEvents": 91,
+      "TotalEvents": 89,
       "ErrorCount": 0,
-      "WarningCount": 98,
+      "WarningCount": 96,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Start voorjaarsverkoop 2027",
-          "EventDate": "2026-12-10",
-          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/start-voorjaarsverkoop-2027",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Maria",
-          "EventDate": "2026-12-10",
-          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/maria",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10"
-            }
-          ]
-        },
         {
           "EventTitle": "The Best of Nele",
           "EventDate": "2026-12-11",
@@ -9567,24 +9425,11 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 56,
+      "TotalEvents": 55,
       "ErrorCount": 0,
-      "WarningCount": 56,
+      "WarningCount": 55,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Dylan LeBlanc + Barbara Forstner",
-          "EventDate": "2026-12-10T00:00:00",
-          "EventUrl": "https://decasino.be/concert/dylan-leblanc-2/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T00:00:00"
-            }
-          ]
-        },
         {
           "EventTitle": "Club Casino",
           "EventDate": "2026-12-11T00:00:00",
@@ -10343,7 +10188,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 134,
+      "TotalEvents": 133,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10455,24 +10300,11 @@
       "ScraperId": "Steenoven",
       "ScraperName": "SteenovenScraper",
       "VenueName": "De Steenoven, Herzele",
-      "TotalEvents": 51,
+      "TotalEvents": 50,
       "ErrorCount": 0,
-      "WarningCount": 51,
+      "WarningCount": 50,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Han Solo | Psycho Solo, Lof Der Zotheid",
-          "EventDate": "2026-12-10T00:00:00.0000000",
-          "EventUrl": "https://steenoven.herzele.be/han-solo--psycho-solo-lof-der-zotheid-te-gast?th=4047",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Côté Coeur | Silvester - Van oud naar nieuw",
           "EventDate": "2026-12-11T00:00:00.0000000",
@@ -12022,19 +11854,6 @@
       "Issues": [],
       "EventDetails": [
         {
-          "EventTitle": "Bright Lights Session",
-          "EventDate": "2026-12-10T00:00:00.0000000",
-          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/bright-lights-session-10-12-26",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T00:00:00.0000000"
-            }
-          ]
-        },
-        {
           "EventTitle": "Tiny Tunes: Hihats In Trees",
           "EventDate": "2026-12-11T00:00:00.0000000",
           "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/tiny-tunes-hihats-in-trees-11-12-26",
@@ -12059,6 +11878,19 @@
               "ActualValue": "2026-12-11T00:00:00.0000000"
             }
           ]
+        },
+        {
+          "EventTitle": "Emmy d'Arc",
+          "EventDate": "2026-12-12T00:00:00.0000000",
+          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/emmy-darc-12-12-26",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-12T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-12T00:00:00.0000000"
+            }
+          ]
         }
       ]
     },
@@ -12066,7 +11898,7 @@
       "ScraperId": "HetDepot",
       "ScraperName": "HetDepotScraper",
       "VenueName": "Het Depot, Leuven",
-      "TotalEvents": 102,
+      "TotalEvents": 101,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12086,7 +11918,7 @@
       "ScraperId": "Kaaitheater",
       "ScraperName": "KaaitheaterScraper",
       "VenueName": "Kaaitheater, Brussel",
-      "TotalEvents": 53,
+      "TotalEvents": 49,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12096,7 +11928,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 152,
+      "TotalEvents": 150,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12106,7 +11938,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 125,
+      "TotalEvents": 124,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12146,7 +11978,7 @@
       "ScraperId": "NtGent",
       "ScraperName": "NtGentScraper",
       "VenueName": "NTGent, Gent",
-      "TotalEvents": 82,
+      "TotalEvents": 81,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12190,7 +12022,7 @@
       "ScraperId": "Trix",
       "ScraperName": "TrixScraper",
       "VenueName": "Trix",
-      "TotalEvents": 114,
+      "TotalEvents": 112,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12205,19 +12037,6 @@
       "WarningCount": 20,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Joshua Idehen",
-          "EventDate": "2026-12-09T23:00:00Z",
-          "EventUrl": "https://www.vaartkapoen.be/activiteiten/joshua-idehen",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-09T23:00:00Z'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-09T23:00:00Z"
-            }
-          ]
-        },
         {
           "EventTitle": "Ernia",
           "EventDate": "2026-12-10T23:00:00Z",
@@ -12453,6 +12272,19 @@
           ]
         },
         {
+          "EventTitle": "Viva Suecia",
+          "EventDate": "2027-11-12T23:00:00Z",
+          "EventUrl": "https://www.vaartkapoen.be/activiteiten/viva-suecia",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-11-12T23:00:00Z'.",
+              "Severity": 1,
+              "ActualValue": "2027-11-12T23:00:00Z"
+            }
+          ]
+        },
+        {
           "EventTitle": "Camel Power Club",
           "EventDate": "2027-12-09T23:00:00Z",
           "EventUrl": "https://www.vaartkapoen.be/activiteiten/camel-power-club",
@@ -12471,7 +12303,7 @@
       "ScraperId": "WildeWesten",
       "ScraperName": "WildeWestenScraper",
       "VenueName": "Wilde Westen, Kortrijk",
-      "TotalEvents": 51,
+      "TotalEvents": 50,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12481,9 +12313,9 @@
       "ScraperId": "Wintercircus",
       "ScraperName": "WintercircusScraper",
       "VenueName": "Wintercircus, Gent",
-      "TotalEvents": 52,
+      "TotalEvents": 50,
       "ErrorCount": 0,
-      "WarningCount": 18,
+      "WarningCount": 17,
       "Issues": [],
       "EventDetails": [
         {
@@ -12704,19 +12536,6 @@
               "Description": "Description is short (55 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Black Flower & Kunde live at Wintercircus - Club, Gent."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Frans Kalf",
-          "EventDate": "2027-04-15T19:30:00",
-          "EventUrl": "https://apps.ticketmatic.com/widgets/democrazy/flow/tickets?event=656217626323&l=nl#!/addtickets",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (45 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Frans Kalf live at Wintercircus - Club, Gent."
             }
           ]
         }
