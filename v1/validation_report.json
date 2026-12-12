@@ -1,16 +1,16 @@
 {
-  "GeneratedAt": "2026-12-11T06:00:00.7595608Z",
-  "ValidatedAt": "2026-12-11T06:00:00.7595609Z",
+  "GeneratedAt": "2026-12-12T06:00:00.6887131Z",
+  "ValidatedAt": "2026-12-12T06:00:00.6887132Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2932,
+  "TotalEvents": 2918,
   "TotalErrors": 0,
-  "TotalWarnings": 937,
+  "TotalWarnings": 938,
   "Results": [
     {
       "ScraperId": "FourAD",
       "ScraperName": "FourADScraper",
       "VenueName": "4AD, Diksmuide",
-      "TotalEvents": 16,
+      "TotalEvents": 17,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -20,24 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 208,
+      "TotalEvents": 214,
       "ErrorCount": 0,
-      "WarningCount": 214,
+      "WarningCount": 220,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Channel Zero",
-          "EventDate": "2026-12-11T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/channel-zero/a10Qw000003bNiMIAU",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Channel Zero",
           "EventDate": "2026-12-12T00:00:00.0000000",
@@ -1908,6 +1895,19 @@
           ]
         },
         {
+          "EventTitle": "Jungle By Night",
+          "EventDate": "2027-04-03T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/jungle-by-night/a10Qw00000RFyIsIAL",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-03T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-03T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Ministry + Die Krupps",
           "EventDate": "2027-04-04T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/ministry/a10Qw00000Htg9hIAB",
@@ -1999,6 +1999,19 @@
           ]
         },
         {
+          "EventTitle": "Otomo Yoshihide & Chris Pitsiokos duo",
+          "EventDate": "2027-04-10T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/otomo-yoshihide-chris-pitsiokos-duo/a10Qw00000S0ZgoIAF",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-10T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-10T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Ninajirachi",
           "EventDate": "2027-04-12T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/ninajirachi/a10Qw00000K4TeDIAV",
@@ -2028,6 +2041,19 @@
           "EventTitle": "Air Traffic",
           "EventDate": "2027-04-15T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/air-traffic/a10Qw00000GttVhIAJ",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-15T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-15T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Kazdoura",
+          "EventDate": "2027-04-15T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/kazdoura/a10Qw00000RlxLFIAZ",
           "Issues": [
             {
               "Field": "DateString",
@@ -2090,6 +2116,19 @@
           ]
         },
         {
+          "EventTitle": "Shovel Dance Collective",
+          "EventDate": "2027-04-19T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/shovel-dance-collective/a10Qu00000b0JoXIAU",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-19T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-19T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Kin'gongolo Kiniata",
           "EventDate": "2027-04-20T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/kingongolo-kiniata/a10Qw00000OxIkgIAF",
@@ -2119,6 +2158,19 @@
           "EventTitle": "The Cinematic Orchestra",
           "EventDate": "2027-04-22T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/the-cinematic-orchestra/a10Qw00000IHx2zIAD",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-22T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-22T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Dez Mona",
+          "EventDate": "2027-04-22T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/dez-mona/a10Qw00000HSt9RIAT",
           "Issues": [
             {
               "Field": "DateString",
@@ -2441,6 +2493,19 @@
           ]
         },
         {
+          "EventTitle": "ROZA",
+          "EventDate": "2027-05-28T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/roza/a10Qw00000SVjn8IAD",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-28T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-28T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Marka solo",
           "EventDate": "2027-05-29T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/marka-solo/a10Qw00000J3yRKIAZ",
@@ -2619,6 +2684,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-09-04T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2027-09-04T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Cannibal Corpse + Deicide, Kataklysm",
+          "EventDate": "2027-09-21T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/cannibal-corpse/a10Qw00000LWZeUIAX",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-09-21T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-09-21T00:00:00.0000000"
             }
           ]
         },
@@ -2845,19 +2923,6 @@
               "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "CROQUE MUSIQUE / FEW BITS at FOYER STADSMAGAZIJN."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Samen Koken december",
-          "EventDate": "2026-12-12T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (34 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Samen Koken december at BLOC 2030."
             }
           ]
         },
@@ -4604,6 +4669,19 @@
           ]
         },
         {
+          "EventTitle": "Samen Koken juni",
+          "EventDate": "2027-06-12T10:00:00.0000000",
+          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
+          "Issues": [
+            {
+              "Field": "Description",
+              "Description": "Description is short (30 chars) or uses a single-line fallback placeholder.",
+              "Severity": 1,
+              "ActualValue": "Samen Koken juni at BLOC 2030."
+            }
+          ]
+        },
+        {
           "EventTitle": "Winter Wonder Weken - Schaatsbaan",
           "EventDate": "2026-11-27T18:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
@@ -4646,7 +4724,7 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 158,
+      "TotalEvents": 159,
       "ErrorCount": 0,
       "WarningCount": 6,
       "Issues": [],
@@ -4735,24 +4813,11 @@
       "ScraperId": "CactusMusic",
       "ScraperName": "CactusMusicScraper",
       "VenueName": "Cactus Muziekcentrum, Brugge",
-      "TotalEvents": 50,
+      "TotalEvents": 49,
       "ErrorCount": 0,
-      "WarningCount": 50,
+      "WarningCount": 49,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Smeltkroeg <Cactus Café Takeover>",
-          "EventDate": "2026-12-11T00:00:00.0000000",
-          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/smeltkroeg",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "DUYSTER. festival - Sophia + This Is The Kit + Jake Xerxes Fussell + Will Samson + Roomer + Camille Camille",
           "EventDate": "2026-12-13T00:00:00.0000000",
@@ -4767,9 +4832,9 @@
           ]
         },
         {
-          "EventTitle": "Whatever! <Cactus Café Takeover>",
+          "EventTitle": "Lean Back Party",
           "EventDate": "2026-12-19T00:00:00.0000000",
-          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/takeover-whatever",
+          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/lean-back-party",
           "Issues": [
             {
               "Field": "DateString",
@@ -4780,9 +4845,9 @@
           ]
         },
         {
-          "EventTitle": "Lean Back Party",
+          "EventTitle": "Whatever! <Cactus Café Takeover>",
           "EventDate": "2026-12-19T00:00:00.0000000",
-          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/lean-back-party",
+          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/takeover-whatever",
           "Issues": [
             {
               "Field": "DateString",
@@ -5222,9 +5287,9 @@
           ]
         },
         {
-          "EventTitle": "Richard Thompson & band + Danny Bradley",
+          "EventTitle": "Oko Yono - We are Stardust, We are golden - Women of the 60's and 70's",
           "EventDate": "2027-04-21T00:00:00.0000000",
-          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/richard-thompson",
+          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/oko-yono-21-04",
           "Issues": [
             {
               "Field": "DateString",
@@ -5235,9 +5300,9 @@
           ]
         },
         {
-          "EventTitle": "Oko Yono - We are Stardust, We are golden - Women of the 60's and 70's",
+          "EventTitle": "Richard Thompson & band + Danny Bradley",
           "EventDate": "2027-04-21T00:00:00.0000000",
-          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/oko-yono-21-04",
+          "EventUrl": "https://www.cactusmusic.be/NL/Concerten/Kalender/richard-thompson",
           "Issues": [
             {
               "Field": "DateString",
@@ -5443,7 +5508,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 107,
+      "TotalEvents": 106,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -5458,19 +5523,6 @@
       "WarningCount": 10,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Tweeklank: Sander Boury, Albumrelease + Support: Wodiwo",
-          "EventDate": "2026-12-11",
-          "EventUrl": "https://www.cchetspoor.be/programmatie?cdbid=41fbdc0e-0dba-45a1-b6b5-ed97556543e7&amp;utm_source=&amp;utm_medium=referral&amp;utm_campaign=widgets",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11"
-            }
-          ]
-        },
         {
           "EventTitle": "Klaas - Tijd voor mij",
           "EventDate": "2027-01-16",
@@ -5587,6 +5639,19 @@
               "ActualValue": "2027-02-06"
             }
           ]
+        },
+        {
+          "EventTitle": "Dag van het Woord - Poëziewandeling 5",
+          "EventDate": "2027-02-06",
+          "EventUrl": "https://www.cchetspoor.be/programmatie?cdbid=b3344ec3-647b-4cdc-a2e4-0a8947e72439&amp;utm_source=&amp;utm_medium=referral&amp;utm_campaign=widgets",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-06'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-06"
+            }
+          ]
         }
       ]
     },
@@ -5594,7 +5659,7 @@
       "ScraperId": "CcNovaWetteren",
       "ScraperName": "CcNovaWetterenScraper",
       "VenueName": "CC Nova, Wetteren",
-      "TotalEvents": 27,
+      "TotalEvents": 26,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -5604,24 +5669,11 @@
       "ScraperId": "CcZoetegem",
       "ScraperName": "CcZoetegemScraper",
       "VenueName": "CC Zoetegem",
-      "TotalEvents": 88,
+      "TotalEvents": 87,
       "ErrorCount": 0,
-      "WarningCount": 88,
+      "WarningCount": 87,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Someone Like Her - A tribute to Adele",
-          "EventDate": "2026-12-11",
-          "EventUrl": "https://cczoetegem.be/programma/someone-like-her-a-tribute-to-adele.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11"
-            }
-          ]
-        },
         {
           "EventTitle": "Ellis Meeusen/Steven Beersmans - Vitrine",
           "EventDate": "2026-12-13",
@@ -5870,7 +5922,7 @@
           ]
         },
         {
-          "EventTitle": "Maät - Try or Train",
+          "EventTitle": "Maät - Try or Train - UITVERKOCHT!",
           "EventDate": "2027-01-23",
           "EventUrl": "https://cczoetegem.be/programma/maat-try-or-train.aspx",
           "Issues": [
@@ -6910,7 +6962,7 @@
       "ScraperId": "CultuurKnokkeHeist",
       "ScraperName": "CultuurKnokkeHeistScraper",
       "VenueName": "Cultuur Knokke-Heist",
-      "TotalEvents": 32,
+      "TotalEvents": 31,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8205,7 +8257,7 @@
       "ScraperId": "Emotia",
       "ScraperName": "EmotiaScraper",
       "VenueName": "Cultuurhuis EMotia, Erpe-Mere",
-      "TotalEvents": 85,
+      "TotalEvents": 84,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8215,24 +8267,11 @@
       "ScraperId": "CultuurhuisMerelbeke",
       "ScraperName": "CultuurhuisMerelbekeScraper",
       "VenueName": "Cultuurhuis Merelbeke",
-      "TotalEvents": 89,
+      "TotalEvents": 88,
       "ErrorCount": 0,
-      "WarningCount": 96,
+      "WarningCount": 95,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "The Best of Nele",
-          "EventDate": "2026-12-11",
-          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/best-nele",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11"
-            }
-          ]
-        },
         {
           "EventTitle": "Tiramisu",
           "EventDate": "2026-12-12",
@@ -9431,32 +9470,6 @@
       "Issues": [],
       "EventDetails": [
         {
-          "EventTitle": "Club Casino",
-          "EventDate": "2026-12-11T00:00:00",
-          "EventUrl": "https://decasino.be/concert/club-casino-4/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Doodseskader + Olga + Kleine Kova",
-          "EventDate": "2026-12-11T00:00:00",
-          "EventUrl": "https://decasino.be/concert/doodseskader/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00"
-            }
-          ]
-        },
-        {
           "EventTitle": "Vosfuif",
           "EventDate": "2026-12-12T00:00:00",
           "EventUrl": "https://decasino.be/concert/vosfuif-6/",
@@ -9535,9 +9548,9 @@
           ]
         },
         {
-          "EventTitle": "Club Kabaal x Family Rave",
+          "EventTitle": "Club Kabaal x Young & Loud",
           "EventDate": "2026-12-19T00:00:00",
-          "EventUrl": "https://decasino.be/concert/club-kabaal-family-rave/",
+          "EventUrl": "https://decasino.be/concert/club-kabaal-x-young-loud/",
           "Issues": [
             {
               "Field": "DateString",
@@ -9548,9 +9561,9 @@
           ]
         },
         {
-          "EventTitle": "Club Kabaal x Young & Loud",
+          "EventTitle": "Club Kabaal x Family Rave",
           "EventDate": "2026-12-19T00:00:00",
-          "EventUrl": "https://decasino.be/concert/club-kabaal-x-young-loud/",
+          "EventUrl": "https://decasino.be/concert/club-kabaal-family-rave/",
           "Issues": [
             {
               "Field": "DateString",
@@ -9977,6 +9990,19 @@
           ]
         },
         {
+          "EventTitle": "Dez Mona + Tommigun",
+          "EventDate": "2027-04-29T00:00:00",
+          "EventUrl": "https://decasino.be/concert/dez-mona-tommigun/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-29T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-29T00:00:00"
+            }
+          ]
+        },
+        {
           "EventTitle": "Suicide Silence + FleshGod Apocalypse + To The Grave + The Gloom In The Corner",
           "EventDate": "2027-05-04T00:00:00",
           "EventUrl": "https://decasino.be/concert/suicide-silence/",
@@ -10012,6 +10038,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-05-18T00:00:00'.",
               "Severity": 1,
               "ActualValue": "2027-05-18T00:00:00"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Dale Watson",
+          "EventDate": "2027-05-20T00:00:00",
+          "EventUrl": "https://decasino.be/concert/dale-watson/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-20T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-20T00:00:00"
             }
           ]
         },
@@ -10300,24 +10339,11 @@
       "ScraperId": "Steenoven",
       "ScraperName": "SteenovenScraper",
       "VenueName": "De Steenoven, Herzele",
-      "TotalEvents": 50,
+      "TotalEvents": 49,
       "ErrorCount": 0,
-      "WarningCount": 50,
+      "WarningCount": 49,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Côté Coeur | Silvester - Van oud naar nieuw",
-          "EventDate": "2026-12-11T00:00:00.0000000",
-          "EventUrl": "https://steenoven.herzele.be/cte-coeur--silvester---van-oud-naar-nieuw-te-gast?th=4047",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Sam Bettens | Coming Home Tour",
           "EventDate": "2026-12-13T00:00:00.0000000",
@@ -11854,32 +11880,6 @@
       "Issues": [],
       "EventDetails": [
         {
-          "EventTitle": "Tiny Tunes: Hihats In Trees",
-          "EventDate": "2026-12-11T00:00:00.0000000",
-          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/tiny-tunes-hihats-in-trees-11-12-26",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Hihats In Trees",
-          "EventDate": "2026-12-11T00:00:00.0000000",
-          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/hihats-in-trees-11-12-26",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T00:00:00.0000000"
-            }
-          ]
-        },
-        {
           "EventTitle": "Emmy d'Arc",
           "EventDate": "2026-12-12T00:00:00.0000000",
           "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/emmy-darc-12-12-26",
@@ -11891,6 +11891,32 @@
               "ActualValue": "2026-12-12T00:00:00.0000000"
             }
           ]
+        },
+        {
+          "EventTitle": "Louis Evrard / Yves De Mey",
+          "EventDate": "2026-12-13T00:00:00.0000000",
+          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/louis-evrard-yves-de-mey-13-12-26",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-13T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-13T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Allez, Chantez! * december",
+          "EventDate": "2026-12-17T00:00:00.0000000",
+          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/allez-chantez-december-17-12-26",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-17T00:00:00.0000000"
+            }
+          ]
         }
       ]
     },
@@ -11898,7 +11924,7 @@
       "ScraperId": "HetDepot",
       "ScraperName": "HetDepotScraper",
       "VenueName": "Het Depot, Leuven",
-      "TotalEvents": 101,
+      "TotalEvents": 100,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11908,7 +11934,7 @@
       "ScraperId": "Hetpaleis",
       "ScraperName": "HetpaleisScraper",
       "VenueName": "HETPALEIS, Antwerpen",
-      "TotalEvents": 81,
+      "TotalEvents": 80,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11918,7 +11944,7 @@
       "ScraperId": "Kaaitheater",
       "ScraperName": "KaaitheaterScraper",
       "VenueName": "Kaaitheater, Brussel",
-      "TotalEvents": 49,
+      "TotalEvents": 47,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11928,7 +11954,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 150,
+      "TotalEvents": 149,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11938,7 +11964,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 124,
+      "TotalEvents": 123,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12012,7 +12038,7 @@
       "ScraperId": "Toneelhuis",
       "ScraperName": "ToneelhuisScraper",
       "VenueName": "Toneelhuis, Antwerpen",
-      "TotalEvents": 137,
+      "TotalEvents": 129,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12032,24 +12058,11 @@
       "ScraperId": "VaartKapoen",
       "ScraperName": "VaartKapoenScraper",
       "VenueName": "Vaartkapoen",
-      "TotalEvents": 20,
+      "TotalEvents": 19,
       "ErrorCount": 0,
-      "WarningCount": 20,
+      "WarningCount": 19,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Ernia",
-          "EventDate": "2026-12-10T23:00:00Z",
-          "EventUrl": "https://www.vaartkapoen.be/activiteiten/ernia",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-10T23:00:00Z'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-10T23:00:00Z"
-            }
-          ]
-        },
         {
           "EventTitle": "V-Ksaar presents ROUGHEURE",
           "EventDate": "2026-12-11T23:00:00Z",
@@ -12103,9 +12116,9 @@
           ]
         },
         {
-          "EventTitle": "Jaune Toujours special 30y on stage + guests",
+          "EventTitle": "[JAUNE TOUJOURS 3.0] + De Ledebirds",
           "EventDate": "2027-01-22T23:00:00Z",
-          "EventUrl": "https://www.vaartkapoen.be/activiteiten/jaune-toujours-special-30y-stage-guests",
+          "EventUrl": "https://www.vaartkapoen.be/activiteiten/jaune-toujours-30-de-ledebirds",
           "Issues": [
             {
               "Field": "DateString",
@@ -12303,7 +12316,7 @@
       "ScraperId": "WildeWesten",
       "ScraperName": "WildeWestenScraper",
       "VenueName": "Wilde Westen, Kortrijk",
-      "TotalEvents": 50,
+      "TotalEvents": 51,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
