@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-12T11:02:40.0033585Z
+**Generated At:** 2026-12-12T15:02:43.6145564Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -13,7 +13,7 @@
 - **KaaitheaterScraper**: Found 47 events across 3 monthly files.
 - **KvsScraper**: Found 149 events across 8 monthly files.
 - **NtGentScraper**: Found 81 events across 7 monthly files.
-- **ToneelhuisScraper**: Found 129 events across 9 monthly files.
+- **ToneelhuisScraper**: Found 130 events across 9 monthly files.
 - **BestKeptSecretScraper**: Found 65 events across 1 monthly files.
 - **LokerseFeestenScraper**: Found 6 events across 1 monthly files.
 - **CcAntwerpenScraper**: Found 141 events across 10 monthly files.
