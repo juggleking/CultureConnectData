@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-12T07:02:42.0468809Z
+**Generated At:** 2026-12-12T11:02:40.0033585Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -33,7 +33,7 @@
 - **LeietheaterScraper**: Found 123 events across 7 monthly files.
 - **SintLievensHoutemScraper**: Found 29 events across 5 monthly files.
 - **AbConcertsScraper**: Found 214 events across 12 monthly files.
-- **AffScraper**: Found 10 events across 4 monthly files.
+- **AffScraper**: Found 9 events across 4 monthly files.
 - **BotaniqueScraper**: Found 159 events across 9 monthly files.
 - **CactusMusicScraper**: Found 49 events across 9 monthly files.
 - **DeCasinoScraper**: Found 55 events across 11 monthly files.
