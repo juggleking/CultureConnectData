@@ -1,16 +1,16 @@
 {
-  "GeneratedAt": "2026-12-12T06:00:00.6887131Z",
-  "ValidatedAt": "2026-12-12T06:00:00.6887132Z",
+  "GeneratedAt": "2026-12-13T06:00:00.5900278Z",
+  "ValidatedAt": "2026-12-13T06:00:00.5900278Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2918,
+  "TotalEvents": 2882,
   "TotalErrors": 0,
-  "TotalWarnings": 938,
+  "TotalWarnings": 930,
   "Results": [
     {
       "ScraperId": "FourAD",
       "ScraperName": "FourADScraper",
       "VenueName": "4AD, Diksmuide",
-      "TotalEvents": 17,
+      "TotalEvents": 16,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -20,24 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 214,
+      "TotalEvents": 213,
       "ErrorCount": 0,
-      "WarningCount": 220,
+      "WarningCount": 219,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Channel Zero",
-          "EventDate": "2026-12-12T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/channel-zero/a10Qw000003bNiNIAU",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-12T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-12T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Deux Chevaux + Namer (fka Lazergazer), Angel Rocket (live), NEK, DJ Bisou & Toirabat",
           "EventDate": "2026-12-12T00:00:00.0000000",
@@ -2849,13 +2836,13 @@
       "ScraperId": "CcAntwerpen",
       "ScraperName": "CcAntwerpenScraper",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
-      "TotalEvents": 141,
+      "TotalEvents": 139,
       "ErrorCount": 0,
-      "WarningCount": 142,
+      "WarningCount": 140,
       "Issues": [
         {
           "Field": "Description",
-          "Description": "More than 50% of events (141/141) have missing, short, or fallback descriptions — check body DOM selector.",
+          "Description": "More than 50% of events (139/139) have missing, short, or fallback descriptions — check body DOM selector.",
           "Severity": 1,
           "ActualValue": null
         }
@@ -2923,32 +2910,6 @@
               "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "CROQUE MUSIQUE / FEW BITS at FOYER STADSMAGAZIJN."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Scheldevondsten",
-          "EventDate": "2026-12-12T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Scheldevondsten at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Storemans",
-          "EventDate": "2026-12-12T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (23 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Storemans at Gravenhof."
             }
           ]
         },
@@ -4724,7 +4685,7 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 159,
+      "TotalEvents": 157,
       "ErrorCount": 0,
       "WarningCount": 6,
       "Issues": [],
@@ -5508,7 +5469,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 106,
+      "TotalEvents": 105,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -5659,7 +5620,7 @@
       "ScraperId": "CcNovaWetteren",
       "ScraperName": "CcNovaWetterenScraper",
       "VenueName": "CC Nova, Wetteren",
-      "TotalEvents": 26,
+      "TotalEvents": 25,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -6811,24 +6772,11 @@
       "ScraperId": "Aff",
       "ScraperName": "AffScraper",
       "VenueName": "Club AFF / Absolutely Free Festival",
-      "TotalEvents": 10,
+      "TotalEvents": 9,
       "ErrorCount": 0,
-      "WarningCount": 10,
+      "WarningCount": 9,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Widowspeak + John Andrews & The Yawns",
-          "EventDate": "2026-12-11",
-          "EventUrl": "https://aff.be/events/widowspeak/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11"
-            }
-          ]
-        },
         {
           "EventTitle": "Sam Bettens",
           "EventDate": "2026-12-12",
@@ -6962,7 +6910,7 @@
       "ScraperId": "CultuurKnokkeHeist",
       "ScraperName": "CultuurKnokkeHeistScraper",
       "VenueName": "Cultuur Knokke-Heist",
-      "TotalEvents": 31,
+      "TotalEvents": 29,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -6972,9 +6920,9 @@
       "ScraperId": "DeWerf",
       "ScraperName": "DeWerfScraper",
       "VenueName": "Cultuurhuis De Werf",
-      "TotalEvents": 98,
+      "TotalEvents": 97,
       "ErrorCount": 0,
-      "WarningCount": 98,
+      "WarningCount": 97,
       "Issues": [],
       "EventDetails": [
         {
@@ -7000,19 +6948,6 @@
               "Description": "Event has no start time — only a date was scraped: '2026-09-23'.",
               "Severity": 1,
               "ActualValue": "2026-09-23"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Moritz Ostruschnjak (DE)",
-          "EventDate": "2026-12-12",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/moritz-ostruschnjak-de/9876/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-12'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-12"
             }
           ]
         },
@@ -7108,6 +7043,19 @@
           ]
         },
         {
+          "EventTitle": "Roiteklasjen voor kinderen (voormiddag)",
+          "EventDate": "2027-01-09",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/roiteklasjen-voor-kinderen-voormiddag/8590/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-09'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-09"
+            }
+          ]
+        },
+        {
           "EventTitle": "Roiteklasjen voor kinderen (namiddag)",
           "EventDate": "2027-01-09",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/roiteklasjen-voor-kinderen-namiddag/7764/",
@@ -7130,19 +7078,6 @@
               "Description": "Event has no start time — only a date was scraped: '2027-01-05'.",
               "Severity": 1,
               "ActualValue": "2027-01-05"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Roiteklasjen voor kinderen (voormiddag)",
-          "EventDate": "2027-01-09",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/roiteklasjen-voor-kinderen-voormiddag/8590/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-01-09'.",
-              "Severity": 1,
-              "ActualValue": "2027-01-09"
             }
           ]
         },
@@ -7433,19 +7368,6 @@
           ]
         },
         {
-          "EventTitle": "Pop-up expo Stuft",
-          "EventDate": "2027-02-02",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-stuft/10173/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-02-02'.",
-              "Severity": 1,
-              "ActualValue": "2027-02-02"
-            }
-          ]
-        },
-        {
           "EventTitle": "Academie voor Podiumkunsten vestiging Denderleeuw",
           "EventDate": "2027-02-03",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/academie-voor-podiumkunsten-vestiging-denderleeuw/9937/",
@@ -7455,6 +7377,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-02-03'.",
               "Severity": 1,
               "ActualValue": "2027-02-03"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Pop-up expo Stuft",
+          "EventDate": "2027-02-02",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-stuft/10173/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-02'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-02"
             }
           ]
         },
@@ -7745,19 +7680,6 @@
           ]
         },
         {
-          "EventTitle": "Pop-up expo Olena Polishchuk",
-          "EventDate": "2027-03-04",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-olena-polishchuk/10204/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-03-04'.",
-              "Severity": 1,
-              "ActualValue": "2027-03-04"
-            }
-          ]
-        },
-        {
           "EventTitle": "hetpaleis & De Nwe Tijd / Suzanne Grotenhuis",
           "EventDate": "2027-03-07",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/hetpaleis-de-nwe-tijd-suzanne-grotenhuis/9903/",
@@ -7767,6 +7689,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-03-07'.",
               "Severity": 1,
               "ActualValue": "2027-03-07"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Pop-up expo Olena Polishchuk",
+          "EventDate": "2027-03-04",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-olena-polishchuk/10204/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-04'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-04"
             }
           ]
         },
@@ -8213,19 +8148,6 @@
           ]
         },
         {
-          "EventTitle": "Pop-up expo Amy To",
-          "EventDate": "2027-05-05",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-amy-to/10110/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-05-05'.",
-              "Severity": 1,
-              "ActualValue": "2027-05-05"
-            }
-          ]
-        },
-        {
           "EventTitle": "Koninklijke Symfonische Kring Aalst 'Door Eendracht Groot'",
           "EventDate": "2027-05-24",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/koninklijke-symfonische-kring-aalst-door-eendracht-groot/9314/",
@@ -8235,6 +8157,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-05-24'.",
               "Severity": 1,
               "ActualValue": "2027-05-24"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Pop-up expo Amy To",
+          "EventDate": "2027-05-05",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-amy-to/10110/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-05'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-05"
             }
           ]
         },
@@ -8257,7 +8192,7 @@
       "ScraperId": "Emotia",
       "ScraperName": "EmotiaScraper",
       "VenueName": "Cultuurhuis EMotia, Erpe-Mere",
-      "TotalEvents": 84,
+      "TotalEvents": 83,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8267,24 +8202,11 @@
       "ScraperId": "CultuurhuisMerelbeke",
       "ScraperName": "CultuurhuisMerelbekeScraper",
       "VenueName": "Cultuurhuis Merelbeke",
-      "TotalEvents": 88,
+      "TotalEvents": 87,
       "ErrorCount": 0,
-      "WarningCount": 95,
+      "WarningCount": 94,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Tiramisu",
-          "EventDate": "2026-12-12",
-          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/tiramisu",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-12'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-12"
-            }
-          ]
-        },
         {
           "EventTitle": "Mother’s Baby",
           "EventDate": "2026-12-16",
@@ -9464,24 +9386,11 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 55,
+      "TotalEvents": 54,
       "ErrorCount": 0,
-      "WarningCount": 55,
+      "WarningCount": 54,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Vosfuif",
-          "EventDate": "2026-12-12T00:00:00",
-          "EventUrl": "https://decasino.be/concert/vosfuif-6/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-12T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-12T00:00:00"
-            }
-          ]
-        },
         {
           "EventTitle": "Strange Encounters",
           "EventDate": "2026-12-13T00:00:00",
@@ -11854,7 +11763,7 @@
       "ScraperId": "DeKluize",
       "ScraperName": "DeKluizeScraper",
       "VenueName": "GC De Kluize, Oosterzele",
-      "TotalEvents": 54,
+      "TotalEvents": 53,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11880,19 +11789,6 @@
       "Issues": [],
       "EventDetails": [
         {
-          "EventTitle": "Emmy d'Arc",
-          "EventDate": "2026-12-12T00:00:00.0000000",
-          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/emmy-darc-12-12-26",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-12T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-12T00:00:00.0000000"
-            }
-          ]
-        },
-        {
           "EventTitle": "Louis Evrard / Yves De Mey",
           "EventDate": "2026-12-13T00:00:00.0000000",
           "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/louis-evrard-yves-de-mey-13-12-26",
@@ -11915,6 +11811,19 @@
               "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2026-12-17T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Re:Context met Pauline Black",
+          "EventDate": "2026-12-18T00:00:00.0000000",
+          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/re-context-met-pauline-black-18-12-26",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-18T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-18T00:00:00.0000000"
             }
           ]
         }
@@ -11944,7 +11853,7 @@
       "ScraperId": "Kaaitheater",
       "ScraperName": "KaaitheaterScraper",
       "VenueName": "Kaaitheater, Brussel",
-      "TotalEvents": 47,
+      "TotalEvents": 45,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11954,7 +11863,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 149,
+      "TotalEvents": 148,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11964,7 +11873,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 123,
+      "TotalEvents": 121,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12004,7 +11913,7 @@
       "ScraperId": "NtGent",
       "ScraperName": "NtGentScraper",
       "VenueName": "NTGent, Gent",
-      "TotalEvents": 81,
+      "TotalEvents": 80,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12038,7 +11947,7 @@
       "ScraperId": "Toneelhuis",
       "ScraperName": "ToneelhuisScraper",
       "VenueName": "Toneelhuis, Antwerpen",
-      "TotalEvents": 129,
+      "TotalEvents": 120,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12048,7 +11957,7 @@
       "ScraperId": "Trix",
       "ScraperName": "TrixScraper",
       "VenueName": "Trix",
-      "TotalEvents": 112,
+      "TotalEvents": 109,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12058,24 +11967,11 @@
       "ScraperId": "VaartKapoen",
       "ScraperName": "VaartKapoenScraper",
       "VenueName": "Vaartkapoen",
-      "TotalEvents": 19,
+      "TotalEvents": 18,
       "ErrorCount": 0,
-      "WarningCount": 19,
+      "WarningCount": 18,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "V-Ksaar presents ROUGHEURE",
-          "EventDate": "2026-12-11T23:00:00Z",
-          "EventUrl": "https://www.vaartkapoen.be/activiteiten/v-ksaar-presents-rougheure",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-11T23:00:00Z'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-11T23:00:00Z"
-            }
-          ]
-        },
         {
           "EventTitle": "V-Kurated #19 - Nsangu, Nicou",
           "EventDate": "2026-12-16T23:00:00Z",
@@ -12316,7 +12212,7 @@
       "ScraperId": "WildeWesten",
       "ScraperName": "WildeWestenScraper",
       "VenueName": "Wilde Westen, Kortrijk",
-      "TotalEvents": 51,
+      "TotalEvents": 50,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
