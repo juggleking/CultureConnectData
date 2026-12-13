@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-13T11:02:38.3633721Z
+**Generated At:** 2026-12-13T15:02:41.0621320Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -12,7 +12,7 @@
 - **HetpaleisScraper**: Found 80 events across 7 monthly files.
 - **KaaitheaterScraper**: Found 45 events across 3 monthly files.
 - **KvsScraper**: Found 148 events across 8 monthly files.
-- **NtGentScraper**: Found 80 events across 7 monthly files.
+- **NtGentScraper**: Found 79 events across 6 monthly files.
 - **ToneelhuisScraper**: Found 120 events across 9 monthly files.
 - **BestKeptSecretScraper**: Found 65 events across 1 monthly files.
 - **LokerseFeestenScraper**: Found 6 events across 1 monthly files.
@@ -22,17 +22,17 @@
 - **CcNovaWetterenScraper**: Found 25 events across 4 monthly files.
 - **CcZoetegemScraper**: Found 87 events across 6 monthly files.
 - **CultuurhuisMerelbekeScraper**: Found 87 events across 6 monthly files.
-- **CultuurKnokkeHeistScraper**: Found 29 events across 6 monthly files.
+- **CultuurKnokkeHeistScraper**: Found 28 events across 6 monthly files.
 - **DeGrotePostScraper**: Found 0 events across 0 monthly files.
 - **DeKluizeScraper**: Found 53 events across 7 monthly files.
 - **DeMeentScraper**: Found 139 events across 6 monthly files.
 - **DeSpilScraper**: Found 0 events across 0 monthly files.
-- **DeWerfScraper**: Found 97 events across 7 monthly files.
+- **DeWerfScraper**: Found 95 events across 7 monthly files.
 - **EmotiaScraper**: Found 83 events across 9 monthly files.
 - **GildhofScraper**: Found 105 events across 7 monthly files.
 - **LeietheaterScraper**: Found 121 events across 7 monthly files.
 - **SintLievensHoutemScraper**: Found 29 events across 5 monthly files.
-- **AbConcertsScraper**: Found 212 events across 12 monthly files.
+- **AbConcertsScraper**: Found 211 events across 12 monthly files.
 - **AffScraper**: Found 8 events across 4 monthly files.
 - **BotaniqueScraper**: Found 157 events across 9 monthly files.
 - **CactusMusicScraper**: Found 49 events across 9 monthly files.
