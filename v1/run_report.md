@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-14T11:02:57.7201670Z
+**Generated At:** 2026-12-14T15:03:06.6236633Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -16,7 +16,7 @@
 - **ToneelhuisScraper**: Found 120 events across 9 monthly files.
 - **BestKeptSecretScraper**: Found 65 events across 1 monthly files.
 - **LokerseFeestenScraper**: Found 6 events across 1 monthly files.
-- **CcAntwerpenScraper**: Found 139 events across 10 monthly files.
+- **CcAntwerpenScraper**: Found 21 events across 9 monthly files.
 - **CcBruggeScraper**: Found 0 events across 0 monthly files.
 - **CCHetSpoorScraper**: Found 10 events across 2 monthly files.
 - **CcNovaWetterenScraper**: Found 24 events across 4 monthly files.
@@ -48,5 +48,5 @@
 - **RivierenhofScraper**: Found 1 events across 1 monthly files.
 - **TrixScraper**: Found 109 events across 10 monthly files.
 - **VaartKapoenScraper**: Found 18 events across 7 monthly files.
-- **WildeWestenScraper**: Found 63 events across 8 monthly files.
-- **WintercircusScraper**: Found 50 events across 13 monthly files.
+- **WildeWestenScraper**: Found 64 events across 8 monthly files.
+- **WintercircusScraper**: Found 46 events across 13 monthly files.
