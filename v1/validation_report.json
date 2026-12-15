@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-14T06:00:00.3955198Z",
-  "ValidatedAt": "2026-12-14T06:00:00.3955198Z",
+  "GeneratedAt": "2026-12-15T06:00:00.4840109Z",
+  "ValidatedAt": "2026-12-15T06:00:00.4840109Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2860,
+  "TotalEvents": 2751,
   "TotalErrors": 0,
-  "TotalWarnings": 918,
+  "TotalWarnings": 798,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -20,43 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 209,
+      "TotalEvents": 212,
       "ErrorCount": 0,
-      "WarningCount": 215,
+      "WarningCount": 218,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "UB40 feat Ali Campbell + Katchafire",
-          "EventDate": "2026-12-14T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/ub40-feat-ali-campbell/a10Qw00000AeW3SIAV",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-14T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-14T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "A beginner's guide to Charles Mingus door Guy Peters",
-          "EventDate": "2026-12-14T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/a-beginners-guide-to-charles-mingus-door-guy-peters/a10Qw00000R46XBIAZ",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (50 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "A fascinating account of one of the greats of jazz"
-            },
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-14T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-14T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Girls In Hawaii presents Eldorado + Coup Dur",
           "EventDate": "2026-12-15T00:00:00.0000000",
@@ -73,13 +41,13 @@
         {
           "EventTitle": "Klassiek met De Keere: Hollywood, here we come! Klassiek op het witte doek",
           "EventDate": "2026-12-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/klassiek-met-de-keere-hollywood-here-we-come-klassiek-op-het-witte-doek/a10Qw00000PJXoJIAX",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/klassiek-met-de-keere-hollywood-here-we-come-klassiek-op-het-witte-doek/a10Qu00000c2WSZIA2",
           "Issues": [
             {
               "Field": "Description",
-              "Description": "Description is short (37 chars) or uses a single-line fallback placeholder.",
+              "Description": "Description is short (36 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
-              "ActualValue": "A fascinating talk on classical music"
+              "ActualValue": "This lecture will be given in Dutch."
             },
             {
               "Field": "DateString",
@@ -1648,6 +1616,25 @@
           ]
         },
         {
+          "EventTitle": "New date: Klassiek met De Keere: Hollywood, here we come! Klassiek op het witte doek",
+          "EventDate": "2027-03-22T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/new-date-klassiek-met-de-keere-hollywood-here-we-come-klassiek-op-het-witte-doek/a10Qw00000PJXoJIAX",
+          "Issues": [
+            {
+              "Field": "Description",
+              "Description": "Description is short (37 chars) or uses a single-line fallback placeholder.",
+              "Severity": 1,
+              "ActualValue": "A fascinating talk on classical music"
+            },
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-22T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-22T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "New date: Hatik",
           "EventDate": "2027-03-23T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/new-date-hatik/a10Qw00000620DQIAY",
@@ -1973,9 +1960,9 @@
           ]
         },
         {
-          "EventTitle": "Air Traffic",
+          "EventTitle": "Kazdoura",
           "EventDate": "2027-04-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/air-traffic/a10Qw00000GttVhIAJ",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/kazdoura/a10Qw00000RlxLFIAZ",
           "Issues": [
             {
               "Field": "DateString",
@@ -1986,9 +1973,9 @@
           ]
         },
         {
-          "EventTitle": "Kazdoura",
+          "EventTitle": "Air Traffic + Goldheart Assembly",
           "EventDate": "2027-04-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/kazdoura/a10Qw00000RlxLFIAZ",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/air-traffic/a10Qw00000GttVhIAJ",
           "Issues": [
             {
               "Field": "DateString",
@@ -2012,7 +1999,7 @@
           ]
         },
         {
-          "EventTitle": "Air Traffic",
+          "EventTitle": "Air Traffic + Goldheart Assembly",
           "EventDate": "2027-04-16T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/air-traffic/a10Qw00000GttYvIAJ",
           "Issues": [
@@ -2080,6 +2067,19 @@
           "EventTitle": "Oriana Ikomo",
           "EventDate": "2027-04-21T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/oriana-ikomo/a10Qw00000Pwid8IAB",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-21T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-21T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Nicky Du Soleil",
+          "EventDate": "2027-04-21T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/nicky-du-soleil/a10Qw00000PsiVXIAZ",
           "Issues": [
             {
               "Field": "DateString",
@@ -2597,6 +2597,19 @@
           ]
         },
         {
+          "EventTitle": "Twisted Teens",
+          "EventDate": "2027-06-23T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/twisted-teens/a10Qw00000ROOWKIA5",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-06-23T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-06-23T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Christopher Cross",
           "EventDate": "2027-07-09T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/christopher-cross/a10Qu00000aMQiIIAW",
@@ -2619,6 +2632,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-09-04T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2027-09-04T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Ultra Vomit",
+          "EventDate": "2027-09-09T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/ultra-vomit/a10Qw00000SNGjtIAH",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-09-09T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-09-09T00:00:00.0000000"
             }
           ]
         },
@@ -2697,6 +2723,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-11-02T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2027-11-02T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Amenra",
+          "EventDate": "2027-11-03T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/amenra/a10Qw00000Hx5zjIAB",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-11-03T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-11-03T00:00:00.0000000"
             }
           ]
         },
@@ -2784,31 +2823,18 @@
       "ScraperId": "CcAntwerpen",
       "ScraperName": "CcAntwerpenScraper",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
-      "TotalEvents": 139,
+      "TotalEvents": 14,
       "ErrorCount": 0,
-      "WarningCount": 140,
+      "WarningCount": 15,
       "Issues": [
         {
           "Field": "Description",
-          "Description": "More than 50% of events (139/139) have missing, short, or fallback descriptions — check body DOM selector.",
+          "Description": "More than 50% of events (14/14) have missing, short, or fallback descriptions — check body DOM selector.",
           "Severity": 1,
           "ActualValue": null
         }
       ],
       "EventDetails": [
-        {
-          "EventTitle": "(H)oops",
-          "EventDate": "2026-12-18T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (21 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "(H)oops at Gravenhof."
-            }
-          ]
-        },
         {
           "EventTitle": "Aanbevelingen voor een beter leven",
           "EventDate": "2026-12-17T20:00:00.0000000",
@@ -2819,45 +2845,6 @@
               "Description": "Description is short (57 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Aanbevelingen voor een beter leven at Auditorium Permeke."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Ann Van den Broeck & Geena Lisa",
-          "EventDate": "2026-12-20T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Ann Van den Broeck & Geena Lisa at Sint-Gertrudiskerk."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Bobbejaanland",
-          "EventDate": "2026-12-19T09:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (28 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Bobbejaanland at Op locatie."
-            }
-          ]
-        },
-        {
-          "EventTitle": "CROQUE MUSIQUE / FEW BITS",
-          "EventDate": "2026-12-18T12:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "CROQUE MUSIQUE / FEW BITS at FOYER STADSMAGAZIJN."
             }
           ]
         },
@@ -2875,604 +2862,6 @@
           ]
         },
         {
-          "EventTitle": "Tussen de sterren (4 - 7 jaar)",
-          "EventDate": "2026-12-22T09:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (44 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Tussen de sterren (4 - 7 jaar) at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Tussen de sterren (8 - 12 jaar)",
-          "EventDate": "2026-12-22T09:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (45 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Tussen de sterren (8 - 12 jaar) at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Winter Wonder Weken - schaatsles 4-7 jaar",
-          "EventDate": "2026-12-22T12:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (77 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Winter Wonder Weken - schaatsles 4-7 jaar at Schaatsbaan Winter Wonder Weken."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Winter Wonder Weken - schaatsles 4-7 jaar",
-          "EventDate": "2026-12-29T12:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (77 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Winter Wonder Weken - schaatsles 4-7 jaar at Schaatsbaan Winter Wonder Weken."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Winter Wonder Weken - schaatsles 8-12 jaar",
-          "EventDate": "2026-12-22T13:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (78 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Winter Wonder Weken - schaatsles 8-12 jaar at Schaatsbaan Winter Wonder Weken."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Winter Wonder Weken - schaatsles 8-12 jaar",
-          "EventDate": "2026-12-29T13:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (78 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Winter Wonder Weken - schaatsles 8-12 jaar at Schaatsbaan Winter Wonder Weken."
-            }
-          ]
-        },
-        {
-          "EventTitle": "A. Claeys, B. Weyters, F. Madou en F. Meulyzer",
-          "EventDate": "2027-01-08T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (74 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "A. Claeys, B. Weyters, F. Madou en F. Meulyzer at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Aan tafel met Esohe Weyden",
-          "EventDate": "2027-01-14T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (40 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Aan tafel met Esohe Weyden at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Appelbollenloop 10 of 5 km lopen / 2 km wandelen",
-          "EventDate": "2027-01-03T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (83 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Appelbollenloop 10 of 5 km lopen / 2 km wandelen at District Ekeren Apelbollenloop."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Baas over eigen gedachten",
-          "EventDate": "2027-01-12T19:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Baas over eigen gedachten at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Bewegen in het ochtendgloren",
-          "EventDate": "2027-01-14T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Bewegen in het ochtendgloren at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cardioboksen",
-          "EventDate": "2027-01-11T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (56 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cardioboksen at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cardioboksen",
-          "EventDate": "2027-01-11T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (56 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cardioboksen at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cross-over poëzie",
-          "EventDate": "2027-01-28T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (42 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cross-over poëzie at Bibliotheek Viswater."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Digitaal met de laptop",
-          "EventDate": "2027-01-21T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Digitaal met de laptop at Computerklas VC De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Gewoon Jazz",
-          "EventDate": "2027-01-16T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (25 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Gewoon Jazz at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "GUNTER LAMOOT | Protpourri | Try Out",
-          "EventDate": "2027-01-15T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (76 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "GUNTER LAMOOT | Protpourri | Try Out at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Iconen - Tutti Fratelli",
-          "EventDate": "2027-01-21T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (43 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Iconen - Tutti Fratelli at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "iPhone & iPad",
-          "EventDate": "2027-01-19T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (44 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "iPhone & iPad at Computerklas VC De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Jelle Cleymans",
-          "EventDate": "2027-01-29T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Jelle Cleymans at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "LOUAI HASHEM | Is het nog ver?",
-          "EventDate": "2027-01-22T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (58 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "LOUAI HASHEM | Is het nog ver? at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Louisaland: De Zandman",
-          "EventDate": "2027-01-31T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (36 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Louisaland: De Zandman at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Mind over body, Body over mind - première",
-          "EventDate": "2027-01-29T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (62 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Mind over body, Body over mind - première at Het Oude Badhuis."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: LANTIS \"De bouw van de Oosterweelverbinding\"",
-          "EventDate": "2027-01-21T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (78 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: LANTIS \"De bouw van de Oosterweelverbinding\" at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Nieuwjaarsconcert Schwung!",
-          "EventDate": "2027-01-10T11:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (40 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Nieuwjaarsconcert Schwung! at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Nuff Said - Get Up Stand Up!",
-          "EventDate": "2027-01-15T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (52 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Nuff Said - Get Up Stand Up! at Cultuurcafé Moretus."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Open Mic | comedy-avond",
-          "EventDate": "2027-01-28T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (51 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Open Mic | comedy-avond at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Poëzielezing • Joke Emmers en Nico Sturm",
-          "EventDate": "2027-01-24T11:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Poëzielezing • Joke Emmers en Nico Sturm at Bib Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Samen Koken januari",
-          "EventDate": "2027-01-16T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (33 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Samen Koken januari at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Scheldevondsten",
-          "EventDate": "2027-01-24T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Scheldevondsten at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Strip- en Boekenplein",
-          "EventDate": "2027-01-17T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Strip- en Boekenplein — cultural event."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Terra Nova Collective",
-          "EventDate": "2027-01-15T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (61 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Terra Nova Collective at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Try-out TABOE",
-          "EventDate": "2027-01-12T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (27 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Try-out TABOE at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Try-out Typisch Thomas",
-          "EventDate": "2027-01-29T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (36 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Try-out Typisch Thomas at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "WARME WINTERWOORDEN",
-          "EventDate": "2027-01-28T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "WARME WINTERWOORDEN at ZAAL ZOLDER STADSMAGAZIJN."
-            }
-          ]
-        },
-        {
-          "EventTitle": "WORKSHOP AQUAREL BEGINNERS & GEVORDERDEN",
-          "EventDate": "2027-01-22T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (75 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "WORKSHOP AQUAREL BEGINNERS & GEVORDERDEN at ZAAL OLIESLAGERS STADSMAGAZIJN."
-            }
-          ]
-        },
-        {
-          "EventTitle": "WORKSHOP AQUAREL semi-gevorderden",
-          "EventDate": "2027-01-20T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (68 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "WORKSHOP AQUAREL semi-gevorderden at ZAAL OLIESLAGERS STADSMAGAZIJN."
-            }
-          ]
-        },
-        {
-          "EventTitle": "workshop Gezonde Start & Lachyoga",
-          "EventDate": "2027-01-14T18:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "workshop Gezonde Start & Lachyoga at Foyer BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Academie woord - beeld - muziekbad",
-          "EventDate": "2026-09-01T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Academie woord - beeld - muziekbad at Nova leslokaal."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Beurtenkaart Dance Fitness",
-          "EventDate": "2026-09-03T11:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (46 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Beurtenkaart Dance Fitness at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Film- en theaterlab",
-          "EventDate": "2026-09-02T17:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Film- en theaterlab at Repetitiekelder."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Het Koor van t Kiel",
-          "EventDate": "2026-09-01T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Het Koor van t Kiel at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Skillslab",
-          "EventDate": "2026-09-02T15:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (29 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Skillslab at Repetitiekelder."
-            }
-          ]
-        },
-        {
-          "EventTitle": "ALINE GOFFIN",
-          "EventDate": "2027-04-30T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (40 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "ALINE GOFFIN at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Digitale mobiliteit",
-          "EventDate": "2027-04-20T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (50 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Digitale mobiliteit at Computerklas VC De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Digitale veiligheid",
-          "EventDate": "2027-04-13T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (50 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Digitale veiligheid at Computerklas VC De Schelde."
-            }
-          ]
-        },
-        {
           "EventTitle": "Filosofisch café • met Gideon Hakker",
           "EventDate": "2027-04-29T20:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
@@ -3482,45 +2871,6 @@
               "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Filosofisch café • met Gideon Hakker at Bib Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "KAMAGURKA | Op een zekere dag",
-          "EventDate": "2027-04-24T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (69 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "KAMAGURKA | Op een zekere dag at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "KARLIJN NIESTEN | Familie O.& N. Geluk | 6+",
-          "EventDate": "2027-04-14T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (71 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "KARLIJN NIESTEN | Familie O.& N. Geluk | 6+ at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "KIZUNA - Tim Oelbrandt & De Studio",
-          "EventDate": "2027-04-15T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "KIZUNA - Tim Oelbrandt & De Studio at grote zaal Nova."
             }
           ]
         },
@@ -3551,84 +2901,6 @@
           ]
         },
         {
-          "EventTitle": "Nele Goossens",
-          "EventDate": "2027-04-17T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Nele Goossens at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: PETER D'HONDT \"Verkeers(on)veiligheid\"",
-          "EventDate": "2027-04-01T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: PETER D'HONDT \"Verkeers(on)veiligheid\" at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Nolanders",
-          "EventDate": "2027-04-24T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Nolanders at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Samen Koken april",
-          "EventDate": "2027-04-03T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (31 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Samen Koken april at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Seminarie Filosofie, waarheidscrisis",
-          "EventDate": "2027-04-13T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (56 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Seminarie Filosofie, waarheidscrisis at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "STAD DER DROMEN | Kunst en Magie",
-          "EventDate": "2027-04-17T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (60 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "STAD DER DROMEN | Kunst en Magie at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
           "EventTitle": "Strip- en Boekenplein",
           "EventDate": "2027-04-18T10:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
@@ -3638,838 +2910,6 @@
               "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Strip- en Boekenplein — cultural event."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Tom De Prest",
-          "EventDate": "2027-04-15T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (37 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Tom De Prest at Bibliotheek Viswater."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Belachelijk - Henk Rijckaert",
-          "EventDate": "2027-02-26T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (48 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Belachelijk - Henk Rijckaert at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Charel en co",
-          "EventDate": "2027-02-10T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (52 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Charel en co at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cinema De Schelde: Jumpers (2026)",
-          "EventDate": "2027-02-27T13:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (77 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cinema De Schelde: Jumpers (2026) at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cinema De Schelde: The Devil Wears Prada 2 (2026)",
-          "EventDate": "2027-02-27T16:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (93 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cinema De Schelde: The Devil Wears Prada 2 (2026) at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cinema De Schelde: Wuthering Heights (2026)",
-          "EventDate": "2027-02-27T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (87 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cinema De Schelde: Wuthering Heights (2026) at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "De Mantel",
-          "EventDate": "2027-02-05T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (23 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "De Mantel at Gravenhof."
-            }
-          ]
-        },
-        {
-          "EventTitle": "De mantel - Vanessa Broes en Johan Petit",
-          "EventDate": "2027-02-04T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (60 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "De mantel - Vanessa Broes en Johan Petit at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "DE SPIEGEL | BATTOE | 1-4J",
-          "EventDate": "2027-02-13T11:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "DE SPIEGEL | BATTOE | 1-4J at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "DE SPIEGEL | BATTOE | 1-4J",
-          "EventDate": "2027-02-13T15:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "DE SPIEGEL | BATTOE | 1-4J at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Foyer Soigné - Patsy's Flying Pitchfork",
-          "EventDate": "2027-02-12T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Foyer Soigné - Patsy's Flying Pitchfork at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Foyer Soigné + maaltijd - Patsy's Flying Pitchfork",
-          "EventDate": "2027-02-12T18:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (64 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Foyer Soigné + maaltijd - Patsy's Flying Pitchfork at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Foyerconcert",
-          "EventDate": "2027-02-19T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (36 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Foyerconcert at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Kleine handjes, grote avonturen",
-          "EventDate": "2027-02-07T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (75 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Kleine handjes, grote avonturen at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Kookworkshop Ramadan",
-          "EventDate": "2027-02-20T15:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (44 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Kookworkshop Ramadan at Kookklas De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: ERIC DE MAERTELEIRE",
-          "EventDate": "2027-02-04T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: ERIC DE MAERTELEIRE at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: 'Het Parlement'",
-          "EventDate": "2027-02-17T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: 'Het Parlement' at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Nic Balthazar",
-          "EventDate": "2027-02-11T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (38 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Nic Balthazar at Bibliotheek Viswater."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NICOLAS DUPONT en ATANERES | Vio-Lone",
-          "EventDate": "2027-02-20T15:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (57 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NICOLAS DUPONT en ATANERES | Vio-Lone at Academie Ekeren."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Piet Verbist | Flamenco Jazz Unit",
-          "EventDate": "2027-02-26T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (61 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Piet Verbist | Flamenco Jazz Unit at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Regel je digitale nalatenschap",
-          "EventDate": "2027-02-16T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Regel je digitale nalatenschap at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Regel je digitale nalatenschap",
-          "EventDate": "2027-02-16T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Regel je digitale nalatenschap at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Samen Koken februari",
-          "EventDate": "2027-02-06T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (34 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Samen Koken februari at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Seminarie Filosofie, vergeten filosofes",
-          "EventDate": "2027-02-02T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (59 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Seminarie Filosofie, vergeten filosofes at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Smartphone en tablet",
-          "EventDate": "2027-02-23T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (51 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Smartphone en tablet at Computerklas VC De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Stad der Dromen | Word een toveropa | Workshop",
-          "EventDate": "2027-02-25T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (74 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Stad der Dromen | Word een toveropa | Workshop at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Strip- en Boekenplein",
-          "EventDate": "2027-02-21T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Strip- en Boekenplein — cultural event."
-            }
-          ]
-        },
-        {
-          "EventTitle": "THOMAS SMITH | Typisch Thomas | Try Out",
-          "EventDate": "2027-02-05T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (79 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "THOMAS SMITH | Typisch Thomas | Try Out at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "THOMAS VAN CAENEGHEM z LANDER SEVERINS | Solo | 4+",
-          "EventDate": "2027-02-24T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (78 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "THOMAS VAN CAENEGHEM z LANDER SEVERINS | Solo | 4+ at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "VANESSA BROES EN JOHAN PETIT | De Mantel",
-          "EventDate": "2027-02-18T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (80 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "VANESSA BROES EN JOHAN PETIT | De Mantel at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "VANESSA BROES EN JOHAN PETIT | De Mantel",
-          "EventDate": "2027-02-19T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (80 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "VANESSA BROES EN JOHAN PETIT | De Mantel at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Vang je dromen",
-          "EventDate": "2027-02-27T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Vang je dromen at Bibliotheek Viswater."
-            }
-          ]
-        },
-        {
-          "EventTitle": "workshop Glas-in-lood raamhanger",
-          "EventDate": "2027-02-18T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (52 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "workshop Glas-in-lood raamhanger at Foyer BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Bewust budgetteren",
-          "EventDate": "2027-03-09T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (42 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Bewust budgetteren at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Bewust budgetteren",
-          "EventDate": "2027-03-09T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (42 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Bewust budgetteren at Foyer Vc De schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Cézanne",
-          "EventDate": "2027-03-26T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (35 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Cézanne at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Er Is Leven Na De Dood: Nina Simone",
-          "EventDate": "2027-03-04T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Er Is Leven Na De Dood: Nina Simone at ZUIDERPERSHUIS."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Foyer Soigné - Mad Pack",
-          "EventDate": "2027-03-12T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (37 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Foyer Soigné - Mad Pack at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Foyer Soigné + maaltijd - Mad Pack",
-          "EventDate": "2027-03-12T18:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (48 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Foyer Soigné + maaltijd - Mad Pack at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Geurkaarsen maken",
-          "EventDate": "2027-03-13T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (47 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Geurkaarsen maken at Knutselatelier De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Gitaarensemble Koninklijk Conservatorium Antwerpen",
-          "EventDate": "2027-03-11T20:15:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (70 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Gitaarensemble Koninklijk Conservatorium Antwerpen at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "JEUGDTHEATER KIP MET KOP | Grasland | 2,5 - 5",
-          "EventDate": "2027-03-20T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (73 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "JEUGDTHEATER KIP MET KOP | Grasland | 2,5 - 5 at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "KATLEEN SCHEIR en JOHN BLEK | Double Bill",
-          "EventDate": "2027-03-06T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (69 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "KATLEEN SCHEIR en JOHN BLEK | Double Bill at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Kids Cleanup Day",
-          "EventDate": "2027-03-24T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (41 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Kids Cleanup Day at Bibliotheek Viswater."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Kus eens een vis",
-          "EventDate": "2027-03-17T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (41 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Kus eens een vis at Bibliotheek Viswater."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Leesclub • De kinderwet • Ian McEwan",
-          "EventDate": "2027-03-04T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Leesclub • De kinderwet • Ian McEwan at Bib Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "LENTEVIERING: Slagtanden op ware grootte",
-          "EventDate": "2027-03-20T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (68 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "LENTEVIERING: Slagtanden op ware grootte at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Lezing • Tijl Nuyts en Annelies Verbeke",
-          "EventDate": "2027-03-11T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (52 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Lezing • Tijl Nuyts en Annelies Verbeke at Bib Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Mattias Devriendt",
-          "EventDate": "2027-03-19T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (61 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Mattias Devriendt at Concertzaal Vc De Schelde - Ongenummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Mobiele fotografie",
-          "EventDate": "2027-03-16T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Mobiele fotografie at Computerklas VC De Schelde."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Nele Bauwens & de Zeven Shlagers",
-          "EventDate": "2027-03-07T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Nele Bauwens & de Zeven Shlagers at VC De Schelde Concertzaal genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: MARIYAM SAFI",
-          "EventDate": "2027-03-04T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (46 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: MARIYAM SAFI at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Open Mic | comedy-avond",
-          "EventDate": "2027-03-04T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (51 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Open Mic | comedy-avond at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "ROBRECHT VANDEN THOREN | Ten minste houdbaar tot",
-          "EventDate": "2027-03-18T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (88 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "ROBRECHT VANDEN THOREN | Ten minste houdbaar tot at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Samen Koken maart",
-          "EventDate": "2027-03-06T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (31 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Samen Koken maart at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Seminarie Filosofie, een beter mens worden",
-          "EventDate": "2027-03-09T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (62 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Seminarie Filosofie, een beter mens worden at grote zaal Nova."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Stad der Dromen | Word een toveropa | Workshop",
-          "EventDate": "2027-03-25T13:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (74 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Stad der Dromen | Word een toveropa | Workshop at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Strip- en Boekenplein",
-          "EventDate": "2027-03-21T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Strip- en Boekenplein — cultural event."
-            }
-          ]
-        },
-        {
-          "EventTitle": "workshop Bundelverven & Ecoprinten",
-          "EventDate": "2027-03-25T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (54 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "workshop Bundelverven & Ecoprinten at Foyer BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Creatief atelier",
-          "EventDate": "2026-10-06T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (35 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Creatief atelier at Nova leslokaal."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Er Is Leven Na De Dood: Doe Maar (Hennie Vrienten)",
-          "EventDate": "2027-05-13T20:30:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (69 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Er Is Leven Na De Dood: Doe Maar (Hennie Vrienten) at ZUIDERPERSHUIS."
-            }
-          ]
-        },
-        {
-          "EventTitle": "HET GEVOLG | Geen oude vrouwtjes",
-          "EventDate": "2027-05-09T16:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "HET GEVOLG | Geen oude vrouwtjes at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "HET GEVOLG | Geen oude vrouwtjes",
-          "EventDate": "2027-05-09T19:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "HET GEVOLG | Geen oude vrouwtjes at Cultuurhuis Hof De Bist - genummerd."
-            }
-          ]
-        },
-        {
-          "EventTitle": "J. MOMBAERTS en J. CNAPELINCKX | Ik ben een boom",
-          "EventDate": "2027-05-20T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (76 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "J. MOMBAERTS en J. CNAPELINCKX | Ik ben een boom at Cultuurhuis Hof De Bist."
             }
           ]
         },
@@ -4487,71 +2927,6 @@
           ]
         },
         {
-          "EventTitle": "MORPHOSE TRIO | Symfonische verhalen",
-          "EventDate": "2027-05-23T11:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (64 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "MORPHOSE TRIO | Symfonische verhalen at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "NEOS: LIEVEN DEBRAUWER | Humor bij Hitchcock",
-          "EventDate": "2027-05-13T14:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (72 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "NEOS: LIEVEN DEBRAUWER | Humor bij Hitchcock at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Open Mic | comedy-avond",
-          "EventDate": "2027-05-05T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (51 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Open Mic | comedy-avond at Cultuurhuis Hof De Bist."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Samen Koken mei",
-          "EventDate": "2027-05-15T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (29 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Samen Koken mei at BLOC 2030."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Seminarie Filosofie, de vrijheid om te blijven",
-          "EventDate": "2027-05-04T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (66 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Seminarie Filosofie, de vrijheid om te blijven at grote zaal Nova."
-            }
-          ]
-        },
-        {
           "EventTitle": "Strip- en Boekenplein",
           "EventDate": "2027-05-16T10:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
@@ -4565,41 +2940,80 @@
           ]
         },
         {
-          "EventTitle": "WARRE VERLINDEN | Zeker Onzeker",
-          "EventDate": "2027-05-13T20:00:00.0000000",
+          "EventTitle": "Leesclub • De kinderwet • Ian McEwan",
+          "EventDate": "2027-03-04T20:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
           "Issues": [
             {
               "Field": "Description",
-              "Description": "Description is short (59 chars) or uses a single-line fallback placeholder.",
+              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
-              "ActualValue": "WARRE VERLINDEN | Zeker Onzeker at Cultuurhuis Hof De Bist."
+              "ActualValue": "Leesclub • De kinderwet • Ian McEwan at Bib Bist."
             }
           ]
         },
         {
-          "EventTitle": "Samen Koken juni",
-          "EventDate": "2027-06-12T10:00:00.0000000",
+          "EventTitle": "Lezing • Tijl Nuyts en Annelies Verbeke",
+          "EventDate": "2027-03-11T20:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
           "Issues": [
             {
               "Field": "Description",
-              "Description": "Description is short (30 chars) or uses a single-line fallback placeholder.",
+              "Description": "Description is short (52 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
-              "ActualValue": "Samen Koken juni at BLOC 2030."
+              "ActualValue": "Lezing • Tijl Nuyts en Annelies Verbeke at Bib Bist."
             }
           ]
         },
         {
-          "EventTitle": "Winter Wonder Weken - Schaatsbaan",
-          "EventDate": "2026-11-27T18:00:00.0000000",
+          "EventTitle": "Strip- en Boekenplein",
+          "EventDate": "2027-03-21T10:00:00.0000000",
           "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
           "Issues": [
             {
               "Field": "Description",
-              "Description": "Description is short (69 chars) or uses a single-line fallback placeholder.",
+              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
-              "ActualValue": "Winter Wonder Weken - Schaatsbaan at Schaatsbaan Winter Wonder Weken."
+              "ActualValue": "Strip- en Boekenplein — cultural event."
+            }
+          ]
+        },
+        {
+          "EventTitle": "Poëzielezing • Joke Emmers en Nico Sturm",
+          "EventDate": "2027-01-24T11:00:00.0000000",
+          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
+          "Issues": [
+            {
+              "Field": "Description",
+              "Description": "Description is short (53 chars) or uses a single-line fallback placeholder.",
+              "Severity": 1,
+              "ActualValue": "Poëzielezing • Joke Emmers en Nico Sturm at Bib Bist."
+            }
+          ]
+        },
+        {
+          "EventTitle": "Strip- en Boekenplein",
+          "EventDate": "2027-01-17T10:00:00.0000000",
+          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
+          "Issues": [
+            {
+              "Field": "Description",
+              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
+              "Severity": 1,
+              "ActualValue": "Strip- en Boekenplein — cultural event."
+            }
+          ]
+        },
+        {
+          "EventTitle": "Strip- en Boekenplein",
+          "EventDate": "2027-02-21T10:00:00.0000000",
+          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
+          "Issues": [
+            {
+              "Field": "Description",
+              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
+              "Severity": 1,
+              "ActualValue": "Strip- en Boekenplein — cultural event."
             }
           ]
         }
@@ -4633,7 +3047,7 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 156,
+      "TotalEvents": 159,
       "ErrorCount": 0,
       "WarningCount": 6,
       "Issues": [],
@@ -5883,7 +4297,7 @@
           ]
         },
         {
-          "EventTitle": "Maät - Try or Train",
+          "EventTitle": "Maät - Try or Train - LAATSTE TICKETS!",
           "EventDate": "2027-01-30",
           "EventUrl": "https://cczoetegem.be/programma/maatindigo-try-or-train.aspx",
           "Issues": [
@@ -5896,7 +4310,7 @@
           ]
         },
         {
-          "EventTitle": "Preuteleute - V (try-out) - LAATSTE KAARTEN!",
+          "EventTitle": "Preuteleute - V (try-out) - LAATSTE TICKETS!",
           "EventDate": "2027-01-30",
           "EventUrl": "https://cczoetegem.be/programma/preuteleute-v-tryout.aspx",
           "Issues": [
@@ -6039,7 +4453,7 @@
           ]
         },
         {
-          "EventTitle": "Pijkenzot - Jan De Lichte - De musical - Première",
+          "EventTitle": "Pijkenzot - Jan De Lichte - De musical - Première - LAATSTE TICKETS!",
           "EventDate": "2027-02-19",
           "EventUrl": "https://cczoetegem.be/programma/pijkenzot-jan-de-lichte-de-musical.aspx",
           "Issues": [
@@ -6338,7 +4752,7 @@
           ]
         },
         {
-          "EventTitle": "Ozark Henry - LAATSTE KAARTEN!",
+          "EventTitle": "Ozark Henry - LAATSTE TICKETS!",
           "EventDate": "2027-03-25",
           "EventUrl": "https://cczoetegem.be/programma/ozark-henry.aspx",
           "Issues": [
@@ -6468,7 +4882,7 @@
           ]
         },
         {
-          "EventTitle": "Guido Belcanto - Paviljoen der Menselijke Driften - LAATSTE KAARTEN!",
+          "EventTitle": "Guido Belcanto - Paviljoen der Menselijke Driften - LAATSTE TICKETS!",
           "EventDate": "2027-04-14",
           "EventUrl": "https://cczoetegem.be/programma/guido-belcanto-paviljoen-der-menselijke-driften.aspx",
           "Issues": [
@@ -6681,9 +5095,9 @@
       "ScraperId": "Aff",
       "ScraperName": "AffScraper",
       "VenueName": "Club AFF / Absolutely Free Festival",
-      "TotalEvents": 8,
+      "TotalEvents": 9,
       "ErrorCount": 0,
-      "WarningCount": 8,
+      "WarningCount": 9,
       "Issues": [],
       "EventDetails": [
         {
@@ -6765,6 +5179,19 @@
           ]
         },
         {
+          "EventTitle": "LeNoise",
+          "EventDate": "2027-03-20",
+          "EventUrl": "https://aff.be/events/lenoise/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-20'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-20"
+            }
+          ]
+        },
+        {
           "EventTitle": "MEROL",
           "EventDate": "2027-04-03",
           "EventUrl": "https://aff.be/events/merol/",
@@ -6796,7 +5223,7 @@
       "ScraperId": "Cecilia",
       "ScraperName": "CeciliaScraper",
       "VenueName": "Compagnie Cecilia, Gent",
-      "TotalEvents": 87,
+      "TotalEvents": 85,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -9256,9 +7683,9 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 53,
+      "TotalEvents": 56,
       "ErrorCount": 0,
-      "WarningCount": 53,
+      "WarningCount": 56,
       "Issues": [],
       "EventDetails": [
         {
@@ -9440,6 +7867,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-02-04T00:00:00'.",
               "Severity": 1,
               "ActualValue": "2027-02-04T00:00:00"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Week van de Belgische muziek / Tsar B + Steve",
+          "EventDate": "2027-02-07T00:00:00",
+          "EventUrl": "https://decasino.be/concert/week-van-de-belgische-muziek-tsar-b-steve/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-07T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-07T00:00:00"
             }
           ]
         },
@@ -9795,6 +8235,19 @@
           ]
         },
         {
+          "EventTitle": "Amani Burnham",
+          "EventDate": "2027-05-13T00:00:00",
+          "EventUrl": "https://decasino.be/concert/amani-burnham/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-13T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-13T00:00:00"
+            }
+          ]
+        },
+        {
           "EventTitle": "Spin Doctors",
           "EventDate": "2027-05-18T00:00:00",
           "EventUrl": "https://decasino.be/concert/spin-doctors/",
@@ -9856,6 +8309,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-06-12T00:00:00'.",
               "Severity": 1,
               "ActualValue": "2027-06-12T00:00:00"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Great Gigs in the Park / Jan De Wilde",
+          "EventDate": "2027-06-30T00:00:00",
+          "EventUrl": "https://decasino.be/concert/great-gigs-in-the-park-jan-de-wilde/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-06-30T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-06-30T00:00:00"
             }
           ]
         },
@@ -11607,7 +10073,7 @@
       "ScraperId": "DeKluize",
       "ScraperName": "DeKluizeScraper",
       "VenueName": "GC De Kluize, Oosterzele",
-      "TotalEvents": 53,
+      "TotalEvents": 51,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11677,7 +10143,7 @@
       "ScraperId": "HetDepot",
       "ScraperName": "HetDepotScraper",
       "VenueName": "Het Depot, Leuven",
-      "TotalEvents": 100,
+      "TotalEvents": 99,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -11791,7 +10257,7 @@
       "ScraperId": "Toneelhuis",
       "ScraperName": "ToneelhuisScraper",
       "VenueName": "Toneelhuis, Antwerpen",
-      "TotalEvents": 120,
+      "TotalEvents": 121,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12056,7 +10522,7 @@
       "ScraperId": "WildeWesten",
       "ScraperName": "WildeWestenScraper",
       "VenueName": "Wilde Westen, Kortrijk",
-      "TotalEvents": 49,
+      "TotalEvents": 63,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -12066,9 +10532,9 @@
       "ScraperId": "Wintercircus",
       "ScraperName": "WintercircusScraper",
       "VenueName": "Wintercircus, Gent",
-      "TotalEvents": 50,
+      "TotalEvents": 46,
       "ErrorCount": 0,
-      "WarningCount": 17,
+      "WarningCount": 15,
       "Issues": [],
       "EventDetails": [
         {
@@ -12176,19 +10642,6 @@
           ]
         },
         {
-          "EventTitle": "FROM DUSK TILL DAWN x CLOSER - VINYL ONLY",
-          "EventDate": "2026-12-12T23:00:00",
-          "EventUrl": "https://tickets.geestdrift.be/9f22d741e6b540d0b6e8d5e5b3fd6a57?fbclid=IwY2xjawVazrVleHRuA2FlbQIxMABwZG9mAWJyaWQRMWRCeFF6OUZhMUZ3dGtTdUZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfJEAmQahXn5hOlxvhFInHE-Xz2AYW9bwYO4qaWpmuzgPdtKooOmrm2F7oT5g_aem_gOOKv6abU5jZMJhKa3EJXA",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (76 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "FROM DUSK TILL DAWN x CLOSER - VINYL ONLY live at Wintercircus - Club, Gent."
-            }
-          ]
-        },
-        {
           "EventTitle": "Ana Lua Caiano",
           "EventDate": "2027-02-09T19:30:00",
           "EventUrl": "https://tinyurl.com/AnaLuaCaianoTix",
@@ -12276,19 +10729,6 @@
               "Description": "Description is short (46 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "Other Lives live at Wintercircus - Club, Gent."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Black Flower & Kunde",
-          "EventDate": "2027-04-14T19:30:00",
-          "EventUrl": "https://apps.ticketmatic.com/widgets/democrazy/flow/tickets?event=906431752967&l=nl#!/addtickets",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (55 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Black Flower & Kunde live at Wintercircus - Club, Gent."
             }
           ]
         }
