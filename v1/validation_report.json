@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-15T06:00:00.4840109Z",
-  "ValidatedAt": "2026-12-15T06:00:00.4840109Z",
+  "GeneratedAt": "2026-12-16T06:00:00.5566865Z",
+  "ValidatedAt": "2026-12-16T06:00:00.5566865Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2751,
+  "TotalEvents": 2749,
   "TotalErrors": 0,
-  "TotalWarnings": 798,
+  "TotalWarnings": 797,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -20,43 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 212,
+      "TotalEvents": 215,
       "ErrorCount": 0,
-      "WarningCount": 218,
+      "WarningCount": 220,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Girls In Hawaii presents Eldorado + Coup Dur",
-          "EventDate": "2026-12-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/girls-in-hawaii-presents-eldorado/a10Qw00000F1TKHIA3",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-15T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-15T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Klassiek met De Keere: Hollywood, here we come! Klassiek op het witte doek",
-          "EventDate": "2026-12-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/klassiek-met-de-keere-hollywood-here-we-come-klassiek-op-het-witte-doek/a10Qu00000c2WSZIA2",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (36 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "This lecture will be given in Dutch."
-            },
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-15T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-15T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "KETCLUB: Girls in Hawaï present ELDORADO",
           "EventDate": "2026-12-16T00:00:00.0000000",
@@ -162,7 +130,7 @@
           ]
         },
         {
-          "EventTitle": "Passi & Neg' Marrons + DJ Vega, K.ZIA",
+          "EventTitle": "Passi & Neg' Marrons + DJ Vega, K.ZIA, Bonnet Sumo",
           "EventDate": "2026-12-19T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/passi-neg-marrons/a10Qw00000HQ1rWIAT",
           "Issues": [
@@ -295,6 +263,19 @@
           "EventTitle": "The Music Of Hans Zimmer & Others",
           "EventDate": "2027-01-16T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/the-music-of-hans-zimmer-others/a10Qw00000Fj0mPIAR",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-16T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-16T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "QUEER TRIBES + King Kovaci, House of Gabbana, Rachid, Lily Demay, Jhayance, DJ Blacksapho",
+          "EventDate": "2027-01-16T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/queer-tribes/a10Qw00000S2gaxIAB",
           "Issues": [
             {
               "Field": "DateString",
@@ -642,9 +623,9 @@
           ]
         },
         {
-          "EventTitle": "Camille Yembe",
+          "EventTitle": "Gabbro in Gabbro screening + concert",
           "EventDate": "2027-02-03T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/camille-yembe/a10Qw00000HGxgfIAD",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/gabbro-in-gabbro-screening-concert/a10Qu00000bNenRIAS",
           "Issues": [
             {
               "Field": "DateString",
@@ -655,9 +636,9 @@
           ]
         },
         {
-          "EventTitle": "Gabbro in Gabbro screening + concert",
+          "EventTitle": "Camille Yembe",
           "EventDate": "2027-02-03T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/gabbro-in-gabbro-screening-concert/a10Qu00000bNenRIAS",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/camille-yembe/a10Qw00000HGxgfIAD",
           "Issues": [
             {
               "Field": "DateString",
@@ -707,6 +688,19 @@
           ]
         },
         {
+          "EventTitle": "Eosine + Gender Reveal Atomic Bomb",
+          "EventDate": "2027-02-05T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/eosine/a10Qw00000GZBaTIAX",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-05T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-05T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "DIKKE",
           "EventDate": "2027-02-05T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/dikke/a10Qw00000HdWmDIAV",
@@ -717,19 +711,6 @@
               "Severity": 1,
               "ActualValue": "Heavyweight in the Belgian rapscene"
             },
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-02-05T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2027-02-05T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Eosine + Gender Reveal Atomic Bomb",
-          "EventDate": "2027-02-05T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/eosine/a10Qw00000GZBaTIAX",
-          "Issues": [
             {
               "Field": "DateString",
               "Description": "Event has no start time — only a date was scraped: '2027-02-05T00:00:00.0000000'.",
@@ -1486,7 +1467,7 @@
           ]
         },
         {
-          "EventTitle": "TeddyBear",
+          "EventTitle": "TeddyBear + Camillusonly",
           "EventDate": "2027-03-15T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/teddybear/a10Qw00000Hlo9FIAR",
           "Issues": [
@@ -1960,6 +1941,19 @@
           ]
         },
         {
+          "EventTitle": "Double bill: Setting & Whitney Johnson, Lia Kohl , Macie Stewart trio + Whitney Johnson, Macie Stewart, Lia Kohl",
+          "EventDate": "2027-04-13T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/double-bill-setting-whitney-johnson-lia-kohl-macie-stewart-trio/a10Qw00000M4RucIAF",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-13T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-13T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Kazdoura",
           "EventDate": "2027-04-15T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/kazdoura/a10Qw00000RlxLFIAZ",
@@ -2220,7 +2214,7 @@
           ]
         },
         {
-          "EventTitle": "Orbital",
+          "EventTitle": "Orbital + Haaji Ka Halva",
           "EventDate": "2027-05-01T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/orbital/a10Qw00000QzVWAIA3",
           "Issues": [
@@ -2545,6 +2539,19 @@
           ]
         },
         {
+          "EventTitle": "Noordkaap x De Mens + De Mens, Noordkaap",
+          "EventDate": "2027-06-10T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/noordkaap-x-de-mens/a10Qw00000RX56DIAT",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-06-10T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-06-10T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Poulycroc",
           "EventDate": "2027-06-12T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/poulycroc/a10Qw00000ELlv9IAD",
@@ -2675,6 +2682,19 @@
           ]
         },
         {
+          "EventTitle": "Bon Entendeur",
+          "EventDate": "2027-10-01T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/bon-entendeur/a10Qw00000H1Jq1IAF",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-10-01T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-10-01T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "The Chats",
           "EventDate": "2027-10-03T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/the-chats/a10Qw00000IMsYrIAL",
@@ -2684,6 +2704,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-10-03T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2027-10-03T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "SKÀLD",
+          "EventDate": "2027-10-09T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/skald/a10Qw00000IgHmrIAF",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-10-09T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-10-09T00:00:00.0000000"
             }
           ]
         },
@@ -3047,24 +3080,11 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 159,
+      "TotalEvents": 158,
       "ErrorCount": 0,
-      "WarningCount": 6,
+      "WarningCount": 5,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Fanny + Kid Sophie",
-          "EventDate": "2026-12-16T00:00:00.0000000",
-          "EventUrl": "https://botanique.be/nl/concert/fanny-kid-sophie-2026",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-16T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-16T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Elia Rose",
           "EventDate": "2027-02-03T00:00:00.0000000",
@@ -3979,24 +3999,11 @@
       "ScraperId": "CcZoetegem",
       "ScraperName": "CcZoetegemScraper",
       "VenueName": "CC Zoetegem",
-      "TotalEvents": 85,
+      "TotalEvents": 84,
       "ErrorCount": 0,
-      "WarningCount": 85,
+      "WarningCount": 84,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Ciné Local: The History of Sound",
-          "EventDate": "2026-12-15",
-          "EventUrl": "https://cczoetegem.be/programma/cine-local-the-history-of-sound.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-15'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-15"
-            }
-          ]
-        },
         {
           "EventTitle": "Ciné Local voor Kinderen: Shaun het schaap ‘Het Beest op de boerderij’",
           "EventDate": "2026-12-16",
@@ -7683,24 +7690,11 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 56,
+      "TotalEvents": 55,
       "ErrorCount": 0,
-      "WarningCount": 56,
+      "WarningCount": 55,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Sin City Burning / My Lennis",
-          "EventDate": "2026-12-15T00:00:00",
-          "EventUrl": "https://decasino.be/concert/sin-city-burning-my-lennis/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-15T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-15T00:00:00"
-            }
-          ]
-        },
         {
           "EventTitle": "Carte Blanche / Andreas Smet invites",
           "EventDate": "2026-12-16T00:00:00",
@@ -8459,7 +8453,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 132,
+      "TotalEvents": 131,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10143,7 +10137,7 @@
       "ScraperId": "HetDepot",
       "ScraperName": "HetDepotScraper",
       "VenueName": "Het Depot, Leuven",
-      "TotalEvents": 99,
+      "TotalEvents": 98,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10153,7 +10147,7 @@
       "ScraperId": "Hetpaleis",
       "ScraperName": "HetpaleisScraper",
       "VenueName": "HETPALEIS, Antwerpen",
-      "TotalEvents": 80,
+      "TotalEvents": 81,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10173,7 +10167,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 148,
+      "TotalEvents": 147,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10257,7 +10251,7 @@
       "ScraperId": "Toneelhuis",
       "ScraperName": "ToneelhuisScraper",
       "VenueName": "Toneelhuis, Antwerpen",
-      "TotalEvents": 121,
+      "TotalEvents": 122,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10267,7 +10261,7 @@
       "ScraperId": "Trix",
       "ScraperName": "TrixScraper",
       "VenueName": "Trix",
-      "TotalEvents": 109,
+      "TotalEvents": 108,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
