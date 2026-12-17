@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-17T07:03:05.2258744Z
+**Generated At:** 2026-12-17T11:03:04.1585004Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -25,16 +25,16 @@
 - **CultuurKnokkeHeistScraper**: Found 28 events across 6 monthly files.
 - **DeGrotePostScraper**: Found 0 events across 0 monthly files.
 - **DeKluizeScraper**: Found 51 events across 7 monthly files.
-- **DeMeentScraper**: Found 139 events across 6 monthly files.
+- **DeMeentScraper**: Found 135 events across 6 monthly files.
 - **DeSpilScraper**: Found 0 events across 0 monthly files.
 - **DeWerfScraper**: Found 95 events across 7 monthly files.
 - **EmotiaScraper**: Found 80 events across 9 monthly files.
 - **GildhofScraper**: Found 103 events across 7 monthly files.
 - **LeietheaterScraper**: Found 117 events across 7 monthly files.
 - **SintLievensHoutemScraper**: Found 28 events across 6 monthly files.
-- **AbConcertsScraper**: Found 215 events across 12 monthly files.
-- **AffScraper**: Found 10 events across 5 monthly files.
-- **BotaniqueScraper**: Found 159 events across 9 monthly files.
+- **AbConcertsScraper**: Found 214 events across 12 monthly files.
+- **AffScraper**: Found 11 events across 5 monthly files.
+- **BotaniqueScraper**: Found 160 events across 9 monthly files.
 - **CactusMusicScraper**: Found 50 events across 9 monthly files.
 - **DeCasinoScraper**: Found 63 events across 12 monthly files.
 - **DemocrazyScraper**: Found 0 events across 0 monthly files.
@@ -46,7 +46,7 @@
 - **HetDepotScraper**: Found 100 events across 10 monthly files.
 - **N9Scraper**: Found 0 events across 0 monthly files.
 - **RivierenhofScraper**: Found 1 events across 1 monthly files.
-- **TrixScraper**: Found 108 events across 10 monthly files.
+- **TrixScraper**: Found 109 events across 10 monthly files.
 - **VaartKapoenScraper**: Found 19 events across 7 monthly files.
 - **WildeWestenScraper**: Found 65 events across 7 monthly files.
 - **WintercircusScraper**: Found 46 events across 13 monthly files.
