@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-16T19:03:06.5329517Z
+**Generated At:** 2026-12-16T23:03:00.2868068Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -11,7 +11,7 @@
 - **CeciliaScraper**: Found 85 events across 7 monthly files.
 - **HetpaleisScraper**: Found 81 events across 7 monthly files.
 - **KaaitheaterScraper**: Found 45 events across 3 monthly files.
-- **KvsScraper**: Found 145 events across 8 monthly files.
+- **KvsScraper**: Found 144 events across 8 monthly files.
 - **NtGentScraper**: Found 79 events across 6 monthly files.
 - **ToneelhuisScraper**: Found 123 events across 9 monthly files.
 - **BestKeptSecretScraper**: Found 65 events across 1 monthly files.
@@ -21,29 +21,29 @@
 - **CCHetSpoorScraper**: Found 10 events across 2 monthly files.
 - **CcNovaWetterenScraper**: Found 23 events across 4 monthly files.
 - **CcZoetegemScraper**: Found 83 events across 6 monthly files.
-- **CultuurhuisMerelbekeScraper**: Found 89 events across 7 monthly files.
+- **CultuurhuisMerelbekeScraper**: Found 88 events across 7 monthly files.
 - **CultuurKnokkeHeistScraper**: Found 28 events across 6 monthly files.
 - **DeGrotePostScraper**: Found 0 events across 0 monthly files.
 - **DeKluizeScraper**: Found 51 events across 7 monthly files.
 - **DeMeentScraper**: Found 139 events across 6 monthly files.
 - **DeSpilScraper**: Found 0 events across 0 monthly files.
 - **DeWerfScraper**: Found 95 events across 7 monthly files.
-- **EmotiaScraper**: Found 81 events across 9 monthly files.
-- **GildhofScraper**: Found 104 events across 7 monthly files.
-- **LeietheaterScraper**: Found 118 events across 7 monthly files.
-- **SintLievensHoutemScraper**: Found 27 events across 5 monthly files.
-- **AbConcertsScraper**: Found 216 events across 12 monthly files.
+- **EmotiaScraper**: Found 80 events across 9 monthly files.
+- **GildhofScraper**: Found 103 events across 7 monthly files.
+- **LeietheaterScraper**: Found 117 events across 7 monthly files.
+- **SintLievensHoutemScraper**: Found 28 events across 6 monthly files.
+- **AbConcertsScraper**: Found 207 events across 12 monthly files.
 - **AffScraper**: Found 10 events across 5 monthly files.
-- **BotaniqueScraper**: Found 162 events across 9 monthly files.
+- **BotaniqueScraper**: Found 159 events across 9 monthly files.
 - **CactusMusicScraper**: Found 50 events across 9 monthly files.
 - **DeCasinoScraper**: Found 64 events across 12 monthly files.
 - **DemocrazyScraper**: Found 0 events across 0 monthly files.
-- **DeRomaScraper**: Found 136 events across 10 monthly files.
-- **DeSteenovenScraper**: Found 48 events across 8 monthly files.
+- **DeRomaScraper**: Found 135 events across 10 monthly files.
+- **DeSteenovenScraper**: Found 47 events across 8 monthly files.
 - **DeZwerverScraper**: Found 0 events across 0 monthly files.
 - **FourAdScraper**: Found 16 events across 6 monthly files.
 - **HaConcertsScraper**: Found 3 events across 1 monthly files.
-- **HetDepotScraper**: Found 101 events across 10 monthly files.
+- **HetDepotScraper**: Found 100 events across 10 monthly files.
 - **N9Scraper**: Found 0 events across 0 monthly files.
 - **RivierenhofScraper**: Found 1 events across 1 monthly files.
 - **TrixScraper**: Found 108 events across 10 monthly files.
