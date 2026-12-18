@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-17T06:00:00.7708781Z",
-  "ValidatedAt": "2026-12-17T06:00:00.7708781Z",
+  "GeneratedAt": "2026-12-18T06:00:00.6683309Z",
+  "ValidatedAt": "2026-12-18T06:00:00.6683309Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2757,
+  "TotalEvents": 2745,
   "TotalErrors": 0,
-  "TotalWarnings": 808,
+  "TotalWarnings": 805,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -20,50 +20,11 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 215,
+      "TotalEvents": 216,
       "ErrorCount": 0,
-      "WarningCount": 220,
+      "WarningCount": 221,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "De Kleine Boterhammen presenteert Michiel Libberecht (Mooneye)",
-          "EventDate": "2026-12-17T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/de-kleine-boterhammen-presenteert-michiel-libberecht-mooneye/a10Qw00000HSSSgIAP",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "75th Birthday Party with Horace Andy & Dub Asante Band, Matic Horns & Youth + Roots Warriors, YOUTH",
-          "EventDate": "2026-12-17T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/75th-birthday-party-with-horace-andy-dub-asante-band-matic-horns-youth/a10Qw00000I9LCXIA3",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17T00:00:00.0000000"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Plain Jane",
-          "EventDate": "2026-12-17T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/plain-jane/a10Qw00000IAirpIAD",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "braindance_2026: DJ HEARTSTRING + echofarmer, Effy, BOY&GIRL, KŌMA, Fafi Abdel Nour, Helena Lauwaert, offcircuit, Saidah, JEKKAMAÏ",
           "EventDate": "2026-12-18T00:00:00.0000000",
@@ -195,9 +156,9 @@
           ]
         },
         {
-          "EventTitle": "Bellaire",
+          "EventTitle": "Imminence + August Burns Red",
           "EventDate": "2027-01-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/bellaire/a10Qw00000HoT6fIAF",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/imminence/a10Qw00000FCUrJIAX",
           "Issues": [
             {
               "Field": "DateString",
@@ -208,9 +169,9 @@
           ]
         },
         {
-          "EventTitle": "Imminence + August Burns Red",
+          "EventTitle": "Bellaire",
           "EventDate": "2027-01-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/imminence/a10Qw00000FCUrJIAX",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/bellaire/a10Qw00000HoT6fIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -662,19 +623,6 @@
           ]
         },
         {
-          "EventTitle": "Eosine + Gender Reveal Atomic Bomb",
-          "EventDate": "2027-02-05T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/eosine/a10Qw00000GZBaTIAX",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-02-05T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2027-02-05T00:00:00.0000000"
-            }
-          ]
-        },
-        {
           "EventTitle": "DIKKE",
           "EventDate": "2027-02-05T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/dikke/a10Qw00000HdWmDIAV",
@@ -685,6 +633,19 @@
               "Severity": 1,
               "ActualValue": "Heavyweight in the Belgian rapscene"
             },
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-05T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-05T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Eosine + Gender Reveal Atomic Bomb",
+          "EventDate": "2027-02-05T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/eosine/a10Qw00000GZBaTIAX",
+          "Issues": [
             {
               "Field": "DateString",
               "Description": "Event has no start time — only a date was scraped: '2027-02-05T00:00:00.0000000'.",
@@ -762,6 +723,19 @@
           "EventTitle": "Pomme + Bells Larsen",
           "EventDate": "2027-02-09T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/pomme/a10Qw00000FrT03IAF",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-09T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-09T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Double Bill: Corsano/Zimmermann + Hanne De Backer & Yves De Mey",
+          "EventDate": "2027-02-09T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/double-bill-corsanozimmermann-hanne-de-backer-yves-de-mey/a10Qu00000a4or8IAA",
           "Issues": [
             {
               "Field": "DateString",
@@ -1142,6 +1116,19 @@
           ]
         },
         {
+          "EventTitle": "Taranta Fest with Canzoniere Grecanico Salentino, Alessia Tondo & more + Canzoniere Grecanico Salentino, Alessia Tondo",
+          "EventDate": "2027-02-27T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/taranta-fest-with-canzoniere-grecanico-salentino-alessia-tondo-more/a10Qu00000a97yPIAQ",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-27T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-27T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Thylacine",
           "EventDate": "2027-02-27T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/thylacine/a10Qw00000EvBJhIAN",
@@ -1194,9 +1181,9 @@
           ]
         },
         {
-          "EventTitle": "Eivør + Rabbitology",
+          "EventTitle": "Muireann Bradley",
           "EventDate": "2027-03-02T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/eivor/a10Qw00000FXvy9IAD",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/muireann-bradley/a10Qw00000QAzb7IAD",
           "Issues": [
             {
               "Field": "DateString",
@@ -1207,9 +1194,9 @@
           ]
         },
         {
-          "EventTitle": "Muireann Bradley",
+          "EventTitle": "Eivør + Rabbitology",
           "EventDate": "2027-03-02T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/muireann-bradley/a10Qw00000QAzb7IAD",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/eivor/a10Qw00000FXvy9IAD",
           "Issues": [
             {
               "Field": "DateString",
@@ -1311,9 +1298,9 @@
           ]
         },
         {
-          "EventTitle": "BUNT.",
+          "EventTitle": "Kojaque",
           "EventDate": "2027-03-09T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/bunt/a10Qw00000PxdTcIAJ",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/kojaque/a10Qw00000ILAObIAP",
           "Issues": [
             {
               "Field": "DateString",
@@ -1324,9 +1311,9 @@
           ]
         },
         {
-          "EventTitle": "Kojaque",
+          "EventTitle": "BUNT.",
           "EventDate": "2027-03-09T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/kojaque/a10Qw00000ILAObIAP",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/bunt/a10Qw00000PxdTcIAJ",
           "Issues": [
             {
               "Field": "DateString",
@@ -1483,6 +1470,19 @@
           "EventTitle": "Meltheads",
           "EventDate": "2027-03-18T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/meltheads/a10Qw00000GoQR9IAN",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-18T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-18T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "OSAYUKI",
+          "EventDate": "2027-03-18T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/osayuki/a10Qu00000bjlv7IAA",
           "Issues": [
             {
               "Field": "DateString",
@@ -1853,6 +1853,19 @@
           "EventTitle": "Charles",
           "EventDate": "2027-04-08T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/charles/a10Qw00000AhvLRIAZ",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-08T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-08T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Termal Raison",
+          "EventDate": "2027-04-08T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/termal-raison/a10Qw00000RgVvtIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -2856,44 +2869,18 @@
       "ScraperId": "CcAntwerpen",
       "ScraperName": "CcAntwerpenScraper",
       "VenueName": "Antwerpse Cultuurcentra, Antwerpen",
-      "TotalEvents": 14,
+      "TotalEvents": 12,
       "ErrorCount": 0,
-      "WarningCount": 15,
+      "WarningCount": 13,
       "Issues": [
         {
           "Field": "Description",
-          "Description": "More than 50% of events (14/14) have missing, short, or fallback descriptions — check body DOM selector.",
+          "Description": "More than 50% of events (12/12) have missing, short, or fallback descriptions — check body DOM selector.",
           "Severity": 1,
           "ActualValue": null
         }
       ],
       "EventDetails": [
-        {
-          "EventTitle": "Aanbevelingen voor een beter leven",
-          "EventDate": "2026-12-17T20:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (57 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Aanbevelingen voor een beter leven at Auditorium Permeke."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Strip- en Boekenplein",
-          "EventDate": "2026-12-20T10:00:00.0000000",
-          "EventUrl": "https://cid.recreatex.be/Tickets/Overview",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (39 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Strip- en Boekenplein — cultural event."
-            }
-          ]
-        },
         {
           "EventTitle": "Filosofisch café • met Gideon Hakker",
           "EventDate": "2027-04-29T20:00:00.0000000",
@@ -3080,7 +3067,7 @@
       "ScraperId": "Botanique",
       "ScraperName": "BotaniqueScraper",
       "VenueName": "Botanique, Brussels",
-      "TotalEvents": 159,
+      "TotalEvents": 160,
       "ErrorCount": 0,
       "WarningCount": 5,
       "Issues": [],
@@ -3827,7 +3814,7 @@
       "ScraperId": "SintLievensHoutem",
       "ScraperName": "SintLievensHoutemScraper",
       "VenueName": "CC De Fabriek, Sint-Lievens-Houtem",
-      "TotalEvents": 28,
+      "TotalEvents": 27,
       "ErrorCount": 0,
       "WarningCount": 2,
       "Issues": [],
@@ -3864,7 +3851,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 103,
+      "TotalEvents": 101,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -4025,37 +4012,11 @@
       "ScraperId": "CcZoetegem",
       "ScraperName": "CcZoetegemScraper",
       "VenueName": "CC Zoetegem",
-      "TotalEvents": 83,
+      "TotalEvents": 81,
       "ErrorCount": 0,
-      "WarningCount": 83,
+      "WarningCount": 81,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "De Warmste Tafel van Zottegem",
-          "EventDate": "2026-12-17",
-          "EventUrl": "https://cczoetegem.be/programma/de-warmste-tafel-van-zottegem.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17"
-            }
-          ]
-        },
-        {
-          "EventTitle": "Veerle Baetens en Bo Spaenc - Hier, Ik als Keizerin - Molenstraat 103/Bus 5",
-          "EventDate": "2026-12-17",
-          "EventUrl": "https://cczoetegem.be/programma/veerle-baetens-en-bo-spaenc-hier--ik-als-keizerin.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17"
-            }
-          ]
-        },
         {
           "EventTitle": "Gregory Frateur - Sings Billie Holiday and then some",
           "EventDate": "2026-12-18",
@@ -5115,9 +5076,9 @@
       "ScraperId": "Aff",
       "ScraperName": "AffScraper",
       "VenueName": "Club AFF / Absolutely Free Festival",
-      "TotalEvents": 10,
+      "TotalEvents": 11,
       "ErrorCount": 0,
-      "WarningCount": 10,
+      "WarningCount": 11,
       "Issues": [],
       "EventDetails": [
         {
@@ -5143,6 +5104,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-02-11'.",
               "Severity": 1,
               "ActualValue": "2027-02-11"
+            }
+          ]
+        },
+        {
+          "EventTitle": "BOENKBOENK",
+          "EventDate": "2027-02-18",
+          "EventUrl": "https://aff.be/events/boenkboenk/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-18'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-18"
             }
           ]
         },
@@ -5276,9 +5250,9 @@
       "ScraperId": "DeWerf",
       "ScraperName": "DeWerfScraper",
       "VenueName": "Cultuurhuis De Werf",
-      "TotalEvents": 95,
+      "TotalEvents": 94,
       "ErrorCount": 0,
-      "WarningCount": 95,
+      "WarningCount": 94,
       "Issues": [],
       "EventDetails": [
         {
@@ -5304,19 +5278,6 @@
               "Description": "Event has no start time — only a date was scraped: '2026-09-23'.",
               "Severity": 1,
               "ActualValue": "2026-09-23"
-            }
-          ]
-        },
-        {
-          "EventTitle": "William Boeva",
-          "EventDate": "2026-12-16",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/william-boeva/9878/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-16'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-16"
             }
           ]
         },
@@ -5425,19 +5386,6 @@
           ]
         },
         {
-          "EventTitle": "Pop-up expo Anja Deilgat",
-          "EventDate": "2027-01-05",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-anja-deilgat/10141/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-01-05'.",
-              "Severity": 1,
-              "ActualValue": "2027-01-05"
-            }
-          ]
-        },
-        {
           "EventTitle": "Guido Belcanto",
           "EventDate": "2027-01-13",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/guido-belcanto/9881/",
@@ -5447,6 +5395,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-01-13'.",
               "Severity": 1,
               "ActualValue": "2027-01-13"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Pop-up expo Anja Deilgat",
+          "EventDate": "2027-01-05",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-anja-deilgat/10141/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-01-05'.",
+              "Severity": 1,
+              "ActualValue": "2027-01-05"
             }
           ]
         },
@@ -5737,19 +5698,6 @@
           ]
         },
         {
-          "EventTitle": "Pop-up expo Stuft",
-          "EventDate": "2027-02-02",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-stuft/10173/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-02-02'.",
-              "Severity": 1,
-              "ActualValue": "2027-02-02"
-            }
-          ]
-        },
-        {
           "EventTitle": "Daan",
           "EventDate": "2027-02-11",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/daan/9897/",
@@ -5759,6 +5707,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-02-11'.",
               "Severity": 1,
               "ActualValue": "2027-02-11"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Pop-up expo Stuft",
+          "EventDate": "2027-02-02",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-stuft/10173/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-02'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-02"
             }
           ]
         },
@@ -6049,19 +6010,6 @@
           ]
         },
         {
-          "EventTitle": "Pop-up expo Olena Polishchuk",
-          "EventDate": "2027-03-04",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-olena-polishchuk/10204/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-03-04'.",
-              "Severity": 1,
-              "ActualValue": "2027-03-04"
-            }
-          ]
-        },
-        {
           "EventTitle": "Not Standing / Alexander Vantournhout",
           "EventDate": "2027-03-11",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/not-standing-alexander-vantournhout/9904/",
@@ -6071,6 +6019,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-03-11'.",
               "Severity": 1,
               "ActualValue": "2027-03-11"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Pop-up expo Olena Polishchuk",
+          "EventDate": "2027-03-04",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-olena-polishchuk/10204/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-04'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-04"
             }
           ]
         },
@@ -6387,6 +6348,19 @@
           ]
         },
         {
+          "EventTitle": "Pop-up expo Amy To",
+          "EventDate": "2027-05-05",
+          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-amy-to/10110/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-05-05'.",
+              "Severity": 1,
+              "ActualValue": "2027-05-05"
+            }
+          ]
+        },
+        {
           "EventTitle": "Acteren voor de camera",
           "EventDate": "2027-05-12",
           "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/acteren-voor-de-camera/8901/",
@@ -6502,19 +6476,6 @@
               "ActualValue": "2027-05-26"
             }
           ]
-        },
-        {
-          "EventTitle": "Pop-up expo Amy To",
-          "EventDate": "2027-05-05",
-          "EventUrl": "https://www.dewerfcultuurhuis.be/nl/programma/detail/pop-up-expo-amy-to/10110/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2027-05-05'.",
-              "Severity": 1,
-              "ActualValue": "2027-05-05"
-            }
-          ]
         }
       ]
     },
@@ -6522,7 +6483,7 @@
       "ScraperId": "Emotia",
       "ScraperName": "EmotiaScraper",
       "VenueName": "Cultuurhuis EMotia, Erpe-Mere",
-      "TotalEvents": 80,
+      "TotalEvents": 79,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -7735,19 +7696,6 @@
       "Issues": [],
       "EventDetails": [
         {
-          "EventTitle": "School's Out!",
-          "EventDate": "2026-12-17T00:00:00",
-          "EventUrl": "https://decasino.be/concert/schools-out-3/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17T00:00:00"
-            }
-          ]
-        },
-        {
           "EventTitle": "Club Casino",
           "EventDate": "2026-12-18T00:00:00",
           "EventUrl": "https://decasino.be/concert/club-casino-18-december/",
@@ -8229,6 +8177,19 @@
           ]
         },
         {
+          "EventTitle": "Shudder To Think",
+          "EventDate": "2027-04-18T00:00:00",
+          "EventUrl": "https://decasino.be/concert/shudder-to-think/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-04-18T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-04-18T00:00:00"
+            }
+          ]
+        },
+        {
           "EventTitle": "Sietepè / Gabriel Rios + Augusto Bracho + Ruben Samama",
           "EventDate": "2027-04-21T00:00:00",
           "EventUrl": "https://decasino.be/concert/sietepe-gabriel-rios-augusto-bracho-ruben-samama/",
@@ -8596,7 +8557,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 133,
+      "TotalEvents": 132,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10207,7 +10168,7 @@
       "ScraperId": "DeMeent",
       "ScraperName": "DeMeentScraper",
       "VenueName": "GC De Meent",
-      "TotalEvents": 139,
+      "TotalEvents": 135,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10222,19 +10183,6 @@
       "WarningCount": 3,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Allez, Chantez! * december",
-          "EventDate": "2026-12-17T00:00:00.0000000",
-          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/allez-chantez-december-17-12-26",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-17T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-17T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "Re:Context met Pauline Black",
           "EventDate": "2026-12-18T00:00:00.0000000",
@@ -10258,6 +10206,19 @@
               "Description": "Event has no start time — only a date was scraped: '2026-12-18T00:00:00.0000000'.",
               "Severity": 1,
               "ActualValue": "2026-12-18T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Portland (albumrelease)",
+          "EventDate": "2026-12-19T00:00:00.0000000",
+          "EventUrl": "https://www.haconcerts.be/nl/concertagenda/concerten/portland-albumrelease-19-12-26",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2026-12-19T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2026-12-19T00:00:00.0000000"
             }
           ]
         }
@@ -10287,7 +10248,7 @@
       "ScraperId": "Kaaitheater",
       "ScraperName": "KaaitheaterScraper",
       "VenueName": "Kaaitheater, Brussel",
-      "TotalEvents": 44,
+      "TotalEvents": 42,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10297,7 +10258,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 144,
+      "TotalEvents": 146,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10307,7 +10268,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 117,
+      "TotalEvents": 116,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10407,19 +10368,6 @@
       "Issues": [],
       "EventDetails": [
         {
-          "EventTitle": "V-Kurated #19 - Nsangu, Nicou",
-          "EventDate": "2026-12-16T23:00:00Z",
-          "EventUrl": "https://www.vaartkapoen.be/activiteiten/v-kurated-19-nsangu-nicou",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-16T23:00:00Z'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-16T23:00:00Z"
-            }
-          ]
-        },
-        {
           "EventTitle": "Siloé",
           "EventDate": "2026-12-18T23:00:00Z",
           "EventUrl": "https://www.vaartkapoen.be/activiteiten/siloe",
@@ -10494,6 +10442,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-02-11T23:00:00Z'.",
               "Severity": 1,
               "ActualValue": "2027-02-11T23:00:00Z"
+            }
+          ]
+        },
+        {
+          "EventTitle": "BabyDaiz",
+          "EventDate": "2027-02-19T23:00:00Z",
+          "EventUrl": "https://www.vaartkapoen.be/activiteiten/babydaiz",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-19T23:00:00Z'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-19T23:00:00Z"
             }
           ]
         },
