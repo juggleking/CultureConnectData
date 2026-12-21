@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-20T06:00:00.4667373Z",
-  "ValidatedAt": "2026-12-20T06:00:00.4667804Z",
+  "GeneratedAt": "2026-12-21T06:00:00.6686793Z",
+  "ValidatedAt": "2026-12-21T06:00:00.6687351Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2729,
+  "TotalEvents": 2715,
   "TotalErrors": 0,
-  "TotalWarnings": 802,
+  "TotalWarnings": 798,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -3853,7 +3853,7 @@
       "ScraperId": "SintLievensHoutem",
       "ScraperName": "SintLievensHoutemScraper",
       "VenueName": "CC De Fabriek, Sint-Lievens-Houtem",
-      "TotalEvents": 27,
+      "TotalEvents": 26,
       "ErrorCount": 0,
       "WarningCount": 2,
       "Issues": [],
@@ -3890,7 +3890,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 98,
+      "TotalEvents": 96,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -4051,24 +4051,11 @@
       "ScraperId": "CcZoetegem",
       "ScraperName": "CcZoetegemScraper",
       "VenueName": "CC Zoetegem",
-      "TotalEvents": 79,
+      "TotalEvents": 78,
       "ErrorCount": 0,
-      "WarningCount": 79,
+      "WarningCount": 78,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "KerstZING",
-          "EventDate": "2026-12-20",
-          "EventUrl": "https://cczoetegem.be/programma/-kerstzing.aspx",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-20'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-20"
-            }
-          ]
-        },
         {
           "EventTitle": "Openingsfilm Ciné Local: Coward",
           "EventDate": "2027-01-05",
@@ -5089,24 +5076,11 @@
       "ScraperId": "Aff",
       "ScraperName": "AffScraper",
       "VenueName": "Club AFF / Absolutely Free Festival",
-      "TotalEvents": 11,
+      "TotalEvents": 10,
       "ErrorCount": 0,
-      "WarningCount": 11,
+      "WarningCount": 10,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Bearwolf - tape recording i.s.m. PXL music",
-          "EventDate": "2026-12-19",
-          "EventUrl": "https://aff.be/events/bearwolf_recording/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-19'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-19"
-            }
-          ]
-        },
         {
           "EventTitle": "Tramhaus",
           "EventDate": "2027-02-11",
@@ -6480,24 +6454,11 @@
       "ScraperId": "CultuurhuisMerelbeke",
       "ScraperName": "CultuurhuisMerelbekeScraper",
       "VenueName": "Cultuurhuis Merelbeke",
-      "TotalEvents": 85,
+      "TotalEvents": 84,
       "ErrorCount": 0,
-      "WarningCount": 92,
+      "WarningCount": 91,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Het geheim van de meesjes 6+",
-          "EventDate": "2026-12-20",
-          "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/het-geheim-van-de-meesjes-6",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-20'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-20"
-            }
-          ]
-        },
         {
           "EventTitle": "SCHOONBEEST",
           "EventDate": "2027-01-07",
@@ -6797,7 +6758,7 @@
           ]
         },
         {
-          "EventTitle": "KAMP",
+          "EventTitle": "Pending Title",
           "EventDate": "2027-02-03",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/kamp",
           "Issues": [
@@ -6901,7 +6862,7 @@
           ]
         },
         {
-          "EventTitle": "La vie de ma mère",
+          "EventTitle": "Pending Title",
           "EventDate": "2027-02-18",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/la-vie-de-ma-mere",
           "Issues": [
@@ -6940,7 +6901,7 @@
           ]
         },
         {
-          "EventTitle": "Jonas van Geel bedenkt de titel",
+          "EventTitle": "Pending Title",
           "EventDate": "2027-02-19",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/jonas-van-geel-bedenkt-de-titel",
           "Issues": [
@@ -7186,7 +7147,7 @@
           ]
         },
         {
-          "EventTitle": "Liegen 6+",
+          "EventTitle": "Pending Title",
           "EventDate": "2027-03-14",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/liegen-6",
           "Issues": [
@@ -8505,7 +8466,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 135,
+      "TotalEvents": 134,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8617,24 +8578,11 @@
       "ScraperId": "Steenoven",
       "ScraperName": "SteenovenScraper",
       "VenueName": "De Steenoven, Herzele",
-      "TotalEvents": 46,
+      "TotalEvents": 45,
       "ErrorCount": 0,
-      "WarningCount": 46,
+      "WarningCount": 45,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "The Battery Family - Christmas Gospel Night",
-          "EventDate": "2026-12-20T00:00:00.0000000",
-          "EventUrl": "https://steenoven.herzele.be/the-battery-family---christmas-gospel-night?th=4047",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-20T00:00:00.0000000'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-20T00:00:00.0000000"
-            }
-          ]
-        },
         {
           "EventTitle": "SHARING THE BLUES Vol.2",
           "EventDate": "2027-01-07T00:00:00.0000000",
@@ -10093,7 +10041,7 @@
       "ScraperId": "DeKluize",
       "ScraperName": "DeKluizeScraper",
       "VenueName": "GC De Kluize, Oosterzele",
-      "TotalEvents": 50,
+      "TotalEvents": 49,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10103,7 +10051,7 @@
       "ScraperId": "DeMeent",
       "ScraperName": "DeMeentScraper",
       "VenueName": "GC De Meent",
-      "TotalEvents": 133,
+      "TotalEvents": 131,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10163,7 +10111,7 @@
       "ScraperId": "HetDepot",
       "ScraperName": "HetDepotScraper",
       "VenueName": "Het Depot, Leuven",
-      "TotalEvents": 99,
+      "TotalEvents": 98,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10203,7 +10151,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 114,
+      "TotalEvents": 113,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10277,7 +10225,7 @@
       "ScraperId": "Toneelhuis",
       "ScraperName": "ToneelhuisScraper",
       "VenueName": "Toneelhuis, Antwerpen",
-      "TotalEvents": 121,
+      "TotalEvents": 120,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
