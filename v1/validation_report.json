@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-21T06:00:00.6686793Z",
-  "ValidatedAt": "2026-12-21T06:00:00.6687351Z",
+  "GeneratedAt": "2026-12-22T06:00:00.7733621Z",
+  "ValidatedAt": "2026-12-22T06:00:00.7733623Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2715,
+  "TotalEvents": 2702,
   "TotalErrors": 0,
-  "TotalWarnings": 798,
+  "TotalWarnings": 799,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -20,9 +20,9 @@
       "ScraperId": "AbConcerts",
       "ScraperName": "AbConcertsScraper",
       "VenueName": "Anspachlaan 110, 1000 Brussel",
-      "TotalEvents": 220,
+      "TotalEvents": 222,
       "ErrorCount": 0,
-      "WarningCount": 225,
+      "WarningCount": 227,
       "Issues": [],
       "EventDetails": [
         {
@@ -104,9 +104,9 @@
           ]
         },
         {
-          "EventTitle": "Imminence + August Burns Red",
+          "EventTitle": "Bellaire",
           "EventDate": "2027-01-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/imminence/a10Qw00000FCUrJIAX",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/bellaire/a10Qw00000HoT6fIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -117,9 +117,9 @@
           ]
         },
         {
-          "EventTitle": "Bellaire",
+          "EventTitle": "Imminence + August Burns Red",
           "EventDate": "2027-01-15T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/bellaire/a10Qw00000HoT6fIAF",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/imminence/a10Qw00000FCUrJIAX",
           "Issues": [
             {
               "Field": "DateString",
@@ -681,6 +681,19 @@
           ]
         },
         {
+          "EventTitle": "Sounds from a Listening Body: 3-day workshop by dumama",
+          "EventDate": "2027-02-09T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/sounds-from-a-listening-body-3-day-workshop-by-dumama/a10Qw00000QXLl3IAH",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-09T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-09T00:00:00.0000000"
+            }
+          ]
+        },
+        {
           "EventTitle": "Pomme + Bells Larsen",
           "EventDate": "2027-02-09T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/pomme/a10Qw00000FrT03IAF",
@@ -762,6 +775,19 @@
           "EventTitle": "Uncle Acid & The Deadbeats + Conan, Earth Tongue",
           "EventDate": "2027-02-12T00:00:00.0000000",
           "EventUrl": "https://www.abconcerts.be/en/agenda/uncle-acid-the-deadbeats/a10Qw00000FPW45IAH",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-12T00:00:00.0000000'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-12T00:00:00.0000000"
+            }
+          ]
+        },
+        {
+          "EventTitle": "dumama",
+          "EventDate": "2027-02-12T00:00:00.0000000",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/dumama/a10Qw00000QVb17IAD",
           "Issues": [
             {
               "Field": "DateString",
@@ -1064,9 +1090,9 @@
           ]
         },
         {
-          "EventTitle": "Thylacine + Cécile Lacharme",
+          "EventTitle": "Sulaf",
           "EventDate": "2027-02-26T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/thylacine/a10Qw00000EvBJgIAN",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/sulaf/a10Qu00000ZfA5iIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -1077,9 +1103,9 @@
           ]
         },
         {
-          "EventTitle": "Sulaf",
+          "EventTitle": "Thylacine + Cécile Lacharme",
           "EventDate": "2027-02-26T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/sulaf/a10Qu00000ZfA5iIAF",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/thylacine/a10Qw00000EvBJgIAN",
           "Issues": [
             {
               "Field": "DateString",
@@ -1389,9 +1415,9 @@
           ]
         },
         {
-          "EventTitle": "Roosbeef + Awkward i",
+          "EventTitle": "NTO",
           "EventDate": "2027-03-13T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/roosbeef/a10Qw00000Fp0i5IAB",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/nto/a10Qw00000HyV3xIAF",
           "Issues": [
             {
               "Field": "DateString",
@@ -1402,9 +1428,9 @@
           ]
         },
         {
-          "EventTitle": "NTO",
+          "EventTitle": "Roosbeef + Awkward i",
           "EventDate": "2027-03-13T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/nto/a10Qw00000HyV3xIAF",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/roosbeef/a10Qw00000Fp0i5IAB",
           "Issues": [
             {
               "Field": "DateString",
@@ -2539,9 +2565,9 @@
           ]
         },
         {
-          "EventTitle": "Clément Kasili Band",
+          "EventTitle": "Clément Kasili",
           "EventDate": "2027-06-04T00:00:00.0000000",
-          "EventUrl": "https://www.abconcerts.be/en/agenda/clement-kasili-band/a10Qw00000SrYHxIAN",
+          "EventUrl": "https://www.abconcerts.be/en/agenda/clement-kasili/a10Qw00000SrYHxIAN",
           "Issues": [
             {
               "Field": "DateString",
@@ -6758,7 +6784,7 @@
           ]
         },
         {
-          "EventTitle": "Pending Title",
+          "EventTitle": "KAMP",
           "EventDate": "2027-02-03",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/kamp",
           "Issues": [
@@ -6862,7 +6888,7 @@
           ]
         },
         {
-          "EventTitle": "Pending Title",
+          "EventTitle": "La vie de ma mère",
           "EventDate": "2027-02-18",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/la-vie-de-ma-mere",
           "Issues": [
@@ -6901,7 +6927,7 @@
           ]
         },
         {
-          "EventTitle": "Pending Title",
+          "EventTitle": "Jonas van Geel bedenkt de titel",
           "EventDate": "2027-02-19",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/jonas-van-geel-bedenkt-de-titel",
           "Issues": [
@@ -7147,7 +7173,7 @@
           ]
         },
         {
-          "EventTitle": "Pending Title",
+          "EventTitle": "Liegen 6+",
           "EventDate": "2027-03-14",
           "EventUrl": "https://www.cultuurhuis.merelbeke-melle.be/aanbod/liegen-6",
           "Issues": [
@@ -7599,24 +7625,11 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 63,
+      "TotalEvents": 62,
       "ErrorCount": 0,
-      "WarningCount": 63,
+      "WarningCount": 62,
       "Issues": [],
       "EventDetails": [
-        {
-          "EventTitle": "Warhaus plays Ha Ha Heartbeats",
-          "EventDate": "2026-12-21T00:00:00",
-          "EventUrl": "https://decasino.be/concert/warhaus-benefiet-de-warmste-week/",
-          "Issues": [
-            {
-              "Field": "DateString",
-              "Description": "Event has no start time — only a date was scraped: '2026-12-21T00:00:00'.",
-              "Severity": 1,
-              "ActualValue": "2026-12-21T00:00:00"
-            }
-          ]
-        },
         {
           "EventTitle": "Big Bang 2027",
           "EventDate": "2027-01-01T00:00:00",
@@ -8466,7 +8479,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 134,
+      "TotalEvents": 133,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10051,7 +10064,7 @@
       "ScraperId": "DeMeent",
       "ScraperName": "DeMeentScraper",
       "VenueName": "GC De Meent",
-      "TotalEvents": 131,
+      "TotalEvents": 127,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10121,7 +10134,7 @@
       "ScraperId": "Hetpaleis",
       "ScraperName": "HetpaleisScraper",
       "VenueName": "HETPALEIS, Antwerpen",
-      "TotalEvents": 81,
+      "TotalEvents": 77,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10235,7 +10248,7 @@
       "ScraperId": "Trix",
       "ScraperName": "TrixScraper",
       "VenueName": "Trix",
-      "TotalEvents": 108,
+      "TotalEvents": 107,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10500,7 +10513,7 @@
       "ScraperId": "Wintercircus",
       "ScraperName": "WintercircusScraper",
       "VenueName": "Wintercircus, Gent",
-      "TotalEvents": 51,
+      "TotalEvents": 47,
       "ErrorCount": 0,
       "WarningCount": 18,
       "Issues": [],
