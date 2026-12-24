@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-23T06:00:00.5834724Z",
-  "ValidatedAt": "2026-12-23T06:00:00.5834725Z",
+  "GeneratedAt": "2026-12-24T06:00:00.6693042Z",
+  "ValidatedAt": "2026-12-24T06:00:00.6693042Z",
   "TotalScrapers": 43,
-  "TotalEvents": 2702,
+  "TotalEvents": 2695,
   "TotalErrors": 0,
-  "TotalWarnings": 801,
+  "TotalWarnings": 802,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -3916,7 +3916,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 95,
+      "TotalEvents": 94,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -7625,9 +7625,9 @@
       "ScraperId": "DeCasino",
       "ScraperName": "DeCasinoScraper",
       "VenueName": "De Casino",
-      "TotalEvents": 62,
+      "TotalEvents": 63,
       "ErrorCount": 0,
-      "WarningCount": 62,
+      "WarningCount": 63,
       "Issues": [],
       "EventDetails": [
         {
@@ -7978,6 +7978,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-03-19T00:00:00'.",
               "Severity": 1,
               "ActualValue": "2027-03-19T00:00:00"
+            }
+          ]
+        },
+        {
+          "EventTitle": "D12",
+          "EventDate": "2027-03-22T00:00:00",
+          "EventUrl": "https://decasino.be/concert/d12/",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-03-22T00:00:00'.",
+              "Severity": 1,
+              "ActualValue": "2027-03-22T00:00:00"
             }
           ]
         },
@@ -10134,7 +10147,7 @@
       "ScraperId": "Hetpaleis",
       "ScraperName": "HetpaleisScraper",
       "VenueName": "HETPALEIS, Antwerpen",
-      "TotalEvents": 72,
+      "TotalEvents": 68,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10154,7 +10167,7 @@
       "ScraperId": "Kvs",
       "ScraperName": "KvsScraper",
       "VenueName": "KVS, Brussel",
-      "TotalEvents": 144,
+      "TotalEvents": 143,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10164,7 +10177,7 @@
       "ScraperId": "Leietheater",
       "ScraperName": "LeietheaterScraper",
       "VenueName": "Leietheater, Deinze",
-      "TotalEvents": 117,
+      "TotalEvents": 115,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -10258,9 +10271,9 @@
       "ScraperId": "VaartKapoen",
       "ScraperName": "VaartKapoenScraper",
       "VenueName": "Vaartkapoen",
-      "TotalEvents": 20,
+      "TotalEvents": 21,
       "ErrorCount": 0,
-      "WarningCount": 20,
+      "WarningCount": 21,
       "Issues": [],
       "EventDetails": [
         {
@@ -10299,6 +10312,19 @@
               "Description": "Event has no start time — only a date was scraped: '2027-01-28T23:00:00Z'.",
               "Severity": 1,
               "ActualValue": "2027-01-28T23:00:00Z"
+            }
+          ]
+        },
+        {
+          "EventTitle": "Evidencia - EP release show | Week van de Belgische Muziek",
+          "EventDate": "2027-02-04T23:00:00Z",
+          "EventUrl": "https://www.vaartkapoen.be/activiteiten/evidencia-ep-release-show-week-van-de-belgische-muziek",
+          "Issues": [
+            {
+              "Field": "DateString",
+              "Description": "Event has no start time — only a date was scraped: '2027-02-04T23:00:00Z'.",
+              "Severity": 1,
+              "ActualValue": "2027-02-04T23:00:00Z"
             }
           ]
         },
@@ -10539,9 +10565,9 @@
       "ScraperId": "Wintercircus",
       "ScraperName": "WintercircusScraper",
       "VenueName": "Wintercircus, Gent",
-      "TotalEvents": 47,
+      "TotalEvents": 46,
       "ErrorCount": 0,
-      "WarningCount": 18,
+      "WarningCount": 17,
       "Issues": [],
       "EventDetails": [
         {
@@ -10762,19 +10788,6 @@
               "Description": "Description is short (55 chars) or uses a single-line fallback placeholder.",
               "Severity": 1,
               "ActualValue": "GANK w/ Oscar Mulero live at Wintercircus - Club, Gent."
-            }
-          ]
-        },
-        {
-          "EventTitle": "Kids With Buns",
-          "EventDate": "2027-04-21T19:30:00",
-          "EventUrl": "https://apps.ticketmatic.com/widgets/democrazy/flow/tickets?event=228999270175&l=nl#!/addtickets",
-          "Issues": [
-            {
-              "Field": "Description",
-              "Description": "Description is short (49 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "Kids With Buns live at Wintercircus - Club, Gent."
             }
           ]
         }
