@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-23T19:03:19.0454989Z
+**Generated At:** 2026-12-23T23:03:19.5642792Z
 **Total Scrapers Run:** 43
 
 ## ⚠️ Failed Scrapers
@@ -11,7 +11,7 @@
 - **CeciliaScraper**: Found 85 events across 7 monthly files.
 - **HetpaleisScraper**: Found 68 events across 7 monthly files.
 - **KaaitheaterScraper**: Found 39 events across 2 monthly files.
-- **KvsScraper**: Found 144 events across 9 monthly files.
+- **KvsScraper**: Found 143 events across 8 monthly files.
 - **NtGentScraper**: Found 79 events across 6 monthly files.
 - **ToneelhuisScraper**: Found 120 events across 8 monthly files.
 - **BestKeptSecretScraper**: Found 65 events across 1 monthly files.
@@ -28,9 +28,9 @@
 - **DeMeentScraper**: Found 125 events across 5 monthly files.
 - **DeSpilScraper**: Found 0 events across 0 monthly files.
 - **DeWerfScraper**: Found 91 events across 6 monthly files.
-- **EmotiaScraper**: Found 78 events across 10 monthly files.
-- **GildhofScraper**: Found 95 events across 6 monthly files.
-- **LeietheaterScraper**: Found 116 events across 7 monthly files.
+- **EmotiaScraper**: Found 78 events across 9 monthly files.
+- **GildhofScraper**: Found 94 events across 6 monthly files.
+- **LeietheaterScraper**: Found 115 events across 6 monthly files.
 - **SintLievensHoutemScraper**: Found 26 events across 5 monthly files.
 - **AbConcertsScraper**: Found 220 events across 11 monthly files.
 - **AffScraper**: Found 10 events across 4 monthly files.
@@ -46,7 +46,7 @@
 - **HetDepotScraper**: Found 98 events across 9 monthly files.
 - **N9Scraper**: Found 0 events across 0 monthly files.
 - **RivierenhofScraper**: Found 1 events across 1 monthly files.
-- **TrixScraper**: Found 108 events across 9 monthly files.
+- **TrixScraper**: Found 107 events across 9 monthly files.
 - **VaartKapoenScraper**: Found 21 events across 6 monthly files.
 - **WildeWestenScraper**: Found 65 events across 7 monthly files.
 - **WintercircusScraper**: Found 46 events across 13 monthly files.
