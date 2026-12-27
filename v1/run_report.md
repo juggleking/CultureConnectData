@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-26T23:03:20.8718955Z
+**Generated At:** 2026-12-27T03:03:23.0953997Z
 **Total Scrapers Run:** 36
 
 ## ✅ Successful Scrapers
@@ -30,7 +30,7 @@
 - **BotaniqueScraper**: Found 160 events across 8 monthly files.
 - **CactusMusicScraper**: Found 48 events across 8 monthly files.
 - **DeCasinoScraper**: Found 63 events across 11 monthly files.
-- **DeRomaScraper**: Found 132 events across 10 monthly files.
+- **DeRomaScraper**: Found 133 events across 10 monthly files.
 - **DeSteenovenScraper**: Found 45 events across 7 monthly files.
 - **FourAdScraper**: Found 16 events across 6 monthly files.
 - **HaConcertsScraper**: Found 3 events across 1 monthly files.
