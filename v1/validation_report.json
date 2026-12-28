@@ -1,10 +1,10 @@
 {
-  "GeneratedAt": "2026-12-27T06:00:00.5799784Z",
-  "ValidatedAt": "2026-12-27T06:00:00.5800241Z",
+  "GeneratedAt": "2026-12-28T06:00:00.5795546Z",
+  "ValidatedAt": "2026-12-28T06:00:00.5796037Z",
   "TotalScrapers": 36,
-  "TotalEvents": 2458,
+  "TotalEvents": 2419,
   "TotalErrors": 0,
-  "TotalWarnings": 729,
+  "TotalWarnings": 728,
   "Results": [
     {
       "ScraperId": "FourAD",
@@ -3906,7 +3906,7 @@
       "ScraperId": "Gildhof",
       "ScraperName": "GildhofScraper",
       "VenueName": "CC Gildhof, Tielt",
-      "TotalEvents": 94,
+      "TotalEvents": 93,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -4879,7 +4879,7 @@
           ]
         },
         {
-          "EventTitle": "Guido Belcanto - Paviljoen der Menselijke Driften - LAATSTE TICKETS!",
+          "EventTitle": "Guido Belcanto - Paviljoen der Menselijke Driften - UITVERKOCHT!",
           "EventDate": "2027-04-14",
           "EventUrl": "https://cczoetegem.be/programma/guido-belcanto-paviljoen-der-menselijke-driften.aspx",
           "Issues": [
@@ -4983,7 +4983,7 @@
           ]
         },
         {
-          "EventTitle": "Kommil Foo - BABEL",
+          "EventTitle": "Kommil Foo - BABEL - LAATSTE TICKETS!",
           "EventDate": "2027-04-28",
           "EventUrl": "https://cczoetegem.be/programma/kommil-foo-babel-2.aspx",
           "Issues": [
@@ -5094,7 +5094,7 @@
       "VenueName": "Club AFF / Absolutely Free Festival",
       "TotalEvents": 10,
       "ErrorCount": 0,
-      "WarningCount": 11,
+      "WarningCount": 10,
       "Issues": [],
       "EventDetails": [
         {
@@ -5207,12 +5207,6 @@
           "EventUrl": "https://aff.be/events/revocation/",
           "Issues": [
             {
-              "Field": "Description",
-              "Description": "Description is short (61 chars) or uses a single-line fallback placeholder.",
-              "Severity": 1,
-              "ActualValue": "REVOCATION + DEFEATED SANITY + GOROD + CARNOSUS live at Genk."
-            },
-            {
               "Field": "DateString",
               "Description": "Event has no start time — only a date was scraped: '2027-04-30'.",
               "Severity": 1,
@@ -5249,7 +5243,7 @@
       "ScraperId": "CultuurKnokkeHeist",
       "ScraperName": "CultuurKnokkeHeistScraper",
       "VenueName": "Cultuur Knokke-Heist",
-      "TotalEvents": 27,
+      "TotalEvents": 26,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
@@ -8451,7 +8445,7 @@
       "ScraperId": "DeRoma",
       "ScraperName": "DeRomaScraper",
       "VenueName": "De Roma",
-      "TotalEvents": 133,
+      "TotalEvents": 96,
       "ErrorCount": 0,
       "WarningCount": 0,
       "Issues": [],
