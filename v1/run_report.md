@@ -1,6 +1,6 @@
 # CultureConnect Scraper Run Report
 
-**Generated At:** 2026-12-28T23:04:14.1557130Z
+**Generated At:** 2026-12-29T03:04:15.1577724Z
 **Total Scrapers Run:** 36
 
 ## ⚠️ Failed Scrapers
